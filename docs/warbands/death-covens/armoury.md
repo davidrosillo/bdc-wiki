@@ -1,0 +1,239 @@
+---
+sidebar_position: 2
+---
+
+# Coven Armoury
+
+## Equipment Lists
+
+### Main List
+
+**Melee Weapons**
+
+| Item | Cost |
+| :--- | :---: |
+| Axe | 16s |
+| Club/Mace/Hammer | 14s |
+| Dagger | 10s |
+| Flail | 14s |
+| Halberd | 34s |
+| Spear | 16s |
+| Sword | 18s |
+
+**Armour**
+
+| Item | Cost |
+| :--- | :---: |
+| Cuirass | 20s |
+
+**Items**
+
+| Item | Cost |
+| :--- | :---: |
+| Shield | 10s |
+
+---
+
+### Champion List
+
+**Melee Weapons**
+
+| Item | Cost |
+| :--- | :---: |
+| Cursed Blade | 40s |
+| Great Mace | 38s |
+| Heavy Axe | 40s |
+
+**Armour**
+
+| Item | Cost |
+| :--- | :---: |
+| Full-plate | 40s |
+
+**Items**
+
+| Item | Cost |
+| :--- | :---: |
+| Ancient Banner | 25s |
+| Bestial Companion | 30s |
+| Spirit Guardian | 45s |
+| Winged Familiar | 12s |
+
+---
+
+### Practitioner List
+
+**Melee Weapons**
+
+| Item | Cost |
+| :--- | :---: |
+| Arcane Staff | 10s |
+| Ensorcelled Weapon | 26s |
+| Sword | 18s |
+| Cursed Blade | 40s |
+
+:::note Designer's Note
+You can use any weapon to represent the Ensorcelled Weapon.
+:::
+
+**Armour**
+
+| Item | Cost |
+| :--- | :---: |
+| Warded Robes | 10s |
+
+**Items**
+
+| Item | Cost |
+| :--- | :---: |
+| Grimoire | 15s |
+| Bestial Companion | 30s |
+| Winged Familiar | 12s |
+| Spirit Guardian | 45s |
+
+---
+
+### Skeleton Warrior List
+
+**Ranged Weapons**
+
+| Item | Cost |
+| :--- | :---: |
+| Longbow | 26s |
+| Shortbow | 16s |
+
+**Items**
+
+| Item | Cost |
+| :--- | :---: |
+| Ancient Banner | 25s |
+
+---
+
+### Zombie Ogre List
+
+**Melee Weapons**
+
+| Item | Cost |
+| :--- | :---: |
+| Ogre Blade | 36s |
+| Ogre Great Weapon | 50s |
+| Ogre Mace | 38s |
+
+**Items**
+
+| Item | Cost |
+| :--- | :---: |
+| Shield | 10s |
+
+---
+
+## Coven Armoury - Melee Weapons
+
+| Name | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
+| :--- | :---: | :---: | :---: | :---: | :--- | :---: |
+| Arcane Staff | 2 | - | 1 | d3 | Arcane, Off-hand | 10s |
+| Axe | 3 | -1 | 1 | d3 | Off-hand | 16s |
+| Club/Mace/Hammer | 3 | - | 1 | d3 | Bludgeon, Off-hand | 14s |
+| Cursed Blade | 3 | -1 | 1 | d3 | Arcane, Guard, Off-hand, Poison | 40s |
+| Dagger | 3 | - | 1 | d3 | Off-hand | 10s |
+| Ensorcelled Weapon | 3 | -1 | 1 | d3 | Arcane | 26s |
+| Flail | 3 | - | 1 | d3 | Off-hand, Wrap | 14s |
+| Great Mace | 3 | -1 | 2 | d3+1 | Bludgeon, Two-handed, Unwieldy | 38s |
+| Halberd | 3 | -1 | 1 | d3+1 | Brace, Polearm, Two-handed | 34s |
+| Heavy Axe | 3 | -2 | 2 | d3+1 | Two-handed, Unwieldy | 40s |
+| Ogre Blade | 3 | -1 | 2 | d3+1 | Off-hand | 36s |
+| Ogre Great Weapon | 3 | -2 | 3 | d3+2 | Two-handed | 50s |
+| Ogre Mace | 3 | -1 | 2 | d3+1 | Bludgeon, Off-hand | 38s |
+| Spear | 3 | - | 1 | d3 | Brace, Polearm, Two-handed | 16s |
+| Sword | 3 | - | 1 | d3 | Guard, Off-hand | 18s |
+
+---
+
+## Coven Armoury - Ranged Weapons
+
+| Name | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| Longbow | 28" | 1 | -1 | d3 | d6 | Heavy, Two-handed | 26s |
+| Shortbow | 16" | 1 | - | 1 | d6 | Two-handed | 16s |
+
+---
+
+## Weapon Trait Reminders
+
+See the full rules in the Core Rules.
+
+| Trait | Reminder |
+| :--- | :--- |
+| **Arcane** | Critical hits on 5+ |
+| **Bludgeon** | Critical hits deal 1 damage when saved |
+| **Brace** | Initiative vs charging fighters |
+| **Guard** | 1 miss can parry a hit |
+| **Heavy** | Move or Attack |
+| **Natural Weapon** | Cannot parry |
+| **Off-hand** | Can be used off-hand: 1 attack |
+| **Poison** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
+| **Polearm** | Can be equipped with a Held Item, gains Unwieldy |
+| **Two-handed** | 1 per fighter. No off-hand attack |
+| **Unwieldy** | -1 to attack rolls |
+| **Wrap** | Cannot parry or be parried |
+
+---
+
+## Coven Armoury - Armour & Items
+
+### Armour
+
+**Cuirass** — *Armour value 5+, 20 silver*
+
+**Full-Plate** — *Armour value 4+, 40 silver*
+
+Fighters equipped with this armour cannot be equipped with two-handed ranged weapons with the exception of a Brace of Pistols.
+
+**Warded Robes** — *Armour value 6+, 10 silver*
+
+Roll a dice each time a fighter equipped with this armour is targeted by a spell cast by an enemy fighter. On a 4+, the spell has no effect on this fighter.
+
+### Items
+
+**Ancient Banner** — *Held Item, Rare: 0-1, 25 silver*
+
+While this fighter is on the battlefield, you can re-roll flee tests.
+
+You can re-roll Willpower tests made by friendly fighters while they are within 12" of this fighter and this fighter is visible to them.
+
+**Bestial Companion** — *Item, Rare: 0-1, 30 silver*
+
+Each time this fighter makes a melee attack, they can make 1 additional attack with the following weapon:
+
+| Rend | Damage | Critical Damage | Weapon Traits |
+| :---: | :---: | :---: | :--- |
+| -1 | 2 | d3+1 | Natural Weapon |
+
+:::note Designer's Note
+This item is designed for miniatures that feature other creatures such as dire wolves on the same base. The Bestial Companion is not considered a separate fighter for any rules.
+:::
+
+**Grimoire** — *Item, Rare: 0-1, 15 silver*
+
+Once per battle, after this fighter has made a casting roll, you can re-roll the casting roll.
+
+**Spirit Guardian** — *Item, Rare: 0-1, 45 silver*
+
+Once per battle this fighter can use the following bonus action:
+
+- **Invoke Ethereal Protection [Bonus Action]:** Until the end of the round, this fighter ignores Rend for attacks that target them. In addition, each time they make a successful armour roll against a melee attack, the attacking fighter suffers 1 damage.
+
+:::note Designer's Note
+This item is designed for miniatures that feature other creatures such as spirits and ghosts on the same base. The Spirit Guardian is not considered a separate fighter for any rules.
+:::
+
+**Shield** — *Held Item, 10 silver*
+
+Improve this fighter's Armour value by 1, to a maximum of 2+. (For example, 6+ becomes 5+).
+
+**Winged Familiar** — *Item, Rare: 0-1, 12 silver*
+
+Once per battle fighter can use the following bonus action:
+
+- **Harry [Bonus Action]:** Pick a visible enemy fighter within 24". Until the end of the round, that enemy fighter is harried. While a fighter is harried, each time they make a Move or Action they must pass a Willpower test, else they lose that Move or Action.

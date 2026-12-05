@@ -1,0 +1,188 @@
+@font-face {
+  font-family: 'OldCeltiberian';
+  src: url('/fonts/OldCeltiberians.otf') format('opentype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'UnifrakturMaguntia';
+  src: url('/fonts/UnifrakturMaguntia.ttf') format('truetype');
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+  --ifm-color-primary: #7c1d1d;
+  --ifm-color-primary-dark: #6b1818;
+  --ifm-color-primary-darker: #5c1414;
+  --ifm-color-primary-darkest: #470f0f;
+  --ifm-color-primary-light: #932525;
+  --ifm-color-primary-lighter: #a42d2d;
+  --ifm-color-primary-lightest: #be3b3b;
+  --ifm-background-color: #f4efe6;
+  --ifm-background-surface-color: #ebe3d5;
+  --ifm-font-family-base: Georgia, 'Times New Roman', serif;
+  --ifm-heading-font-family: Georgia, 'Times New Roman', serif;
+  --ifm-code-font-size: 92%;
+  --bdc-border: #c5b8a2;
+  --bdc-table-stripe: rgba(0, 0, 0, 0.04);
+  --bdc-table-head-bg: #1e1c1a;
+  --bdc-table-head-fg: #f5f0e6;
+  --bdc-card-bg: #f9f5ee;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #d14b4b;
+  --ifm-color-primary-dark: #c53434;
+  --ifm-color-primary-darker: #b62d2d;
+  --ifm-color-primary-darkest: #962525;
+  --ifm-color-primary-light: #d76363;
+  --ifm-color-primary-lighter: #dc7272;
+  --ifm-color-primary-lightest: #e69797;
+  --ifm-background-color: #141312;
+  --ifm-background-surface-color: #1d1b19;
+  --bdc-border: #3a3530;
+  --bdc-table-stripe: rgba(255, 255, 255, 0.04);
+  --bdc-table-head-bg: #2a2622;
+  --bdc-table-head-fg: #f2ece1;
+  --bdc-card-bg: #1b1917;
+  --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.08);
+}
+
+.markdown h1:first-child,
+.hero__title {
+  font-family: 'OldCeltiberian', Georgia, serif;
+  letter-spacing: 0.02em;
+}
+
+/* Responsive accessible tables */
+.markdown table {
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-block: 1.25rem;
+}
+
+.markdown table thead th {
+  position: sticky;
+  inset-block-start: 0;
+  background-color: var(--bdc-table-head-bg);
+  color: var(--bdc-table-head-fg);
+  border-color: var(--bdc-border);
+  white-space: nowrap;
+}
+
+.markdown table tbody tr:nth-child(even) {
+  background-color: var(--bdc-table-stripe);
+}
+
+.markdown table td,
+.markdown table th {
+  border: 1px solid var(--bdc-border);
+  padding: 0.5rem 0.75rem;
+}
+
+/* Fighter Scroll card */
+.bdc-scroll {
+  background-color: var(--bdc-card-bg);
+  border: 2px solid var(--bdc-border);
+  border-radius: 6px;
+  padding: 1.15rem 1.25rem;
+  margin-block: 1.25rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.bdc-scroll__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--bdc-border);
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.bdc-scroll__name {
+  font-family: 'OldCeltiberian', Georgia, serif;
+  font-size: 1.65rem;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.bdc-scroll__cost {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--ifm-color-primary);
+}
+
+.bdc-scroll__keywords {
+  font-style: italic;
+  opacity: 0.85;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.bdc-scroll__stats {
+  width: 100%;
+  display: table !important;
+  text-align: center;
+  margin-block: 0.75rem !important;
+}
+
+.bdc-scroll__quote {
+  font-family: 'UnifrakturMaguntia', Georgia, serif;
+  font-size: 1.15rem;
+  text-align: center;
+  margin-top: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--bdc-border);
+  opacity: 0.9;
+}
+
+/* Hero banner */
+.bdc-hero {
+  padding: 3.5rem 1.5rem;
+  text-align: center;
+  background: radial-gradient(circle at top, rgba(124, 29, 29, 0.18), transparent 70%);
+  border-bottom: 1px solid var(--bdc-border);
+}
+
+.bdc-hero__crest {
+  max-width: 150px;
+  height: auto;
+  margin-bottom: 1rem;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.45));
+}
+
+.bdc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  padding: 2.5rem 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.bdc-card {
+  background-color: var(--bdc-card-bg);
+  border: 1px solid var(--bdc-border);
+  border-radius: 6px;
+  padding: 1.25rem;
+  text-decoration: none !important;
+  color: inherit !important;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.bdc-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--ifm-color-primary);
+}
+
+.bdc-card h3 {
+  margin-top: 0;
+  color: var(--ifm-color-primary);
+}
