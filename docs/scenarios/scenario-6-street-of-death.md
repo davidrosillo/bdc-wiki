@@ -42,6 +42,9 @@ The other battle group starts in reserve.
 
 *(Map notes: Street runs vertically down the middle. The Escape Battlefield Edge is at one end of the street (6 on the reinforcement edge map). The opposite end is edge 1, and the two side edges are 2-3 and 4-5. The Hit and accompanying fighters deploy on the street more than 18" from the Escape Battlefield Edge.)*
 
+
+![Scenario 6 - Street of Death Map](/img/diagrams/scenario-6-map.png)
+
 ## During the Battle
 
 ### Arriving Reinforcements

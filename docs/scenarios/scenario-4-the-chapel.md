@@ -34,6 +34,9 @@ The other battle groups start in reserve.
 
 *(Map notes: Four Entry Points at the corners, 9" horizontal deployment zones from the chosen entry points, and The Chapel 12" by 16" in the centre.)*
 
+
+![Scenario 4 - The Chapel Map](/img/diagrams/scenario-4-map.png)
+
 ## During the Battle
 
 ### Arriving Reinforcements

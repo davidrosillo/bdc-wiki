@@ -26,6 +26,9 @@ When measuring between two fighters, use the closest points of the bases of the 
 
 > *The distance between these two fighters is 5". The vertical distance is 3" and the horizontal distance is 4".*
 
+
+![Measuring horizontal and vertical distances](/img/diagrams/measuring-distances.png)
+
 ## The Battlefield
 
 Battles are intended to be fought on a battlefield either 36" by 36" in size (3 foot by 3 foot), or 30" by 44" in size.
@@ -93,6 +96,9 @@ If the only parts of a fighter visible to the observing fighter are its weapons,
 Sometimes the rules for visibility will refer to a point on the battlefield (eg. “Pick a visible point on the battlefield”). This is determined in the same manner; a point on the battlefield is visible to a fighter if a straight line can be drawn from it to the observing fighter’s head, without the line passing through solid terrain or another fighter.
 
 Lastly, fighters are visible to themselves, (for example, if a rule says, “Pick a visible fighter within 6" of this fighter.” The fighter the rule is referring to could be picked).
+
+
+![Visibility and obscured fighters diagram](/img/diagrams/visibility.png)
 
 ### Obscured
 

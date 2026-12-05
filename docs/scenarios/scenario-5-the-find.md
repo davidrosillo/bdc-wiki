@@ -42,6 +42,9 @@ The other battle groups start in reserve.
 
 *(Map notes: Four Entry Points at the corners, 6" horizontal deployment zone from the Attacker's entry point, and The Holding 8" by 8" in the centre.)*
 
+
+![Scenario 5 - The Find Map](/img/diagrams/scenario-5-map.png)
+
 ## During the Battle
 
 ### Arriving Reinforcements

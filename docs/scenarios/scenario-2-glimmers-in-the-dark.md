@@ -34,6 +34,9 @@ The other battle groups start in reserve.
 
 *(Map notes: Four Entry Points at the corners, 12" horizontal deployment zones from the chosen entry points, and an 8" horizontal Treasure zone around the centre of the battlefield.)*
 
+
+![Scenario 2 - Glimmers in the Dark Map](/img/diagrams/scenario-2-map.png)
+
 ## During the Battle
 
 ### Arriving Reinforcements

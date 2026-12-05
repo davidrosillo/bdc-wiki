@@ -186,3 +186,15 @@
   margin-top: 0;
   color: var(--ifm-color-primary);
 }
+
+/* Rulebook diagrams & scenario maps */
+.markdown img[src*="/img/diagrams/"] {
+  display: block;
+  margin: 1.25rem auto;
+  max-width: min(100%, 660px);
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid var(--bdc-border);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  background: #f4efe6;
+}

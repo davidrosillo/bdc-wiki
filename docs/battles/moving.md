@@ -67,6 +67,9 @@ Fighters can move across low terrain (such as rubble and low walls - see pg xx) 
 A fighter has a Move value of 5". They make a normal move and move across low terrain. The maximum distance they can move is 4".
 :::
 
+
+![Moving across low terrain diagram](/img/diagrams/moving-impact-or-low.png)
+
 ### Moving Through Doors and Windows
 
 In a similar manner, a fighter can move through open windows and doorways even if the space is not physically big enough for the miniature to move through. If they do so, subtract 1" from the maximum distance they can move for each window and doorway they move through.

@@ -20,6 +20,9 @@ A fighter can be equipped with up to **2 melee weapons, 1 ranged weapon, 1 set o
 
 ---
 
+
+![Wargear carrying limit diagram](/img/diagrams/carrying-limit.png)
+
 ## Weapons
 
 Every weapon has a profile which details its values and weapon traits. Examples of some melee weapons and ranged weapons are shown below:

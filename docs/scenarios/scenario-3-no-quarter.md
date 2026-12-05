@@ -28,6 +28,9 @@ The other battle groups start in reserve.
 
 *(Map notes: Four Entry Points at the corners, 9" horizontal deployment zones from the chosen entry points, battlefield divided into 4 quarters by 2 central streets, and a 6" No Control Area at the centre.)*
 
+
+![Scenario 3 - No Quarter Map](/img/diagrams/scenario-3-map.png)
+
 ## During the Battle
 
 ### Arriving Reinforcements

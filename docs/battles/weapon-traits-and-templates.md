@@ -128,6 +128,11 @@ This page details the rules for the blast template and the flame template. These
 
 ### Blast Template
 
+
+![Blast template visibility diagram](/img/diagrams/blast-template-vis.png)
+
+![Blast template scatter diagram](/img/diagrams/blast-template-scatter.png)
+
 #### Making an Attack
 
 When making an attack that uses the blast template, the template is placed before the attack roll is made (see below).
@@ -177,6 +182,9 @@ Blast templates will often scatter. If the blast template is being placed as par
 ---
 
 ### Flame Template
+
+
+![Flame template diagram](/img/diagrams/flame-template.png)
 
 #### Making an Attack
 

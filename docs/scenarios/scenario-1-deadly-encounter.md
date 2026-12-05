@@ -28,6 +28,9 @@ The other battle groups start in reserve.
 
 *(Map notes: Four Entry Points at the corners, 12" horizontal deployment zones from the chosen entry points, and a 6" Hold the Centre zone at the centre of the battlefield.)*
 
+
+![Scenario 1 - A Deadly Encounter Map](/img/diagrams/scenario-1-map.png)
+
 ## During the Battle
 
 ### Arriving Reinforcements

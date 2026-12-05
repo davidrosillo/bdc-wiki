@@ -16,6 +16,9 @@ A fighter engaged in melee can make a melee attack action. When a fighter makes 
 4. Make Attack Rolls
 5. Alternate Attacks and Parries
 
+
+![Melee engagement diagram](/img/diagrams/melee-engagement.png)
+
 ### 1. Pick a Target
 
 The commanding player picks an enemy fighter engaged in melee with the activating fighter to be the target.
@@ -186,6 +189,9 @@ The fighter moves up behind the wall and uses the hide action. As they are obscu
 :::
 
 ---
+
+
+![Hide action and visibility diagram](/img/diagrams/hide-action.png)
 
 ## Ranged Attack Action
 

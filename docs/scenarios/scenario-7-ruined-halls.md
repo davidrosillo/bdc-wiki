@@ -30,6 +30,9 @@ The other battle groups start in reserve.
 
 *(Map notes: Four Entry Points at the corners, 6" horizontal deployment zones from the chosen entry points, a central Courtyard 12" by 12", and 4 Halls each 8" by 8" connected to the four sides of the Courtyard.)*
 
+
+![Scenario 7 - Ruined Halls Map](/img/diagrams/scenario-7-map.png)
+
 ## During the Battle
 
 ### Arriving Reinforcements
