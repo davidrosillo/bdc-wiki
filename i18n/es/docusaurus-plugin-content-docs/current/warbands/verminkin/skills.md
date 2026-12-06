@@ -1,0 +1,67 @@
+---
+sidebar_position: 4
+---
+
+# Habilidades de las Alimañas
+
+## Planes maestros
+
+*Solo Líderes y Campeones de las Alimañas*
+
+### Proveedor de venenos
+
+Las armas cuerpo a cuerpo de este guerrero ganan el rasgo de arma Veneno. Si un arma ya tiene el rasgo de arma Veneno, mejora el valor de Penetración de esa arma en 1 en su lugar.
+
+### Luchador sucio
+
+Resta 1 a las tiradas de parada realizadas por guerreros enemigos contra ataques realizados por este guerrero. Además, cada vez que un guerrero enemigo falle una de esas tiradas de parada, ese guerrero enemigo sufre 1 de daño.
+
+### ¡Atacad! ¡Atacad!
+
+Una vez por batalla, este guerrero puede usar la siguiente acción adicional:
+
+**¡Atacad! ¡Atacad! [Acción adicional]:** Hasta el final de la ronda, suma 1 a las tiradas de ataque para los ataques cuerpo a cuerpo realizados por guerreros amigos mientras estén a 9" o menos de este guerrero.
+
+### Demasiado astuto para morir
+
+Cada vez que tires en la tabla de Heridas para este guerrero, puedes tirar dos veces y elegir cualquiera de los resultados.
+
+### Maestro de la ciencia oscura
+
+Suma 3" al valor de Alcance de las armas a distancia con las que estén equipados los guerreros amigos mientras se encuentren a 6" o menos de este guerrero. Además, puedes repetir las tiradas de encasquillamiento realizadas para guerreros amigos mientras estén a 6" o menos de este guerrero.
+
+### Desde un flanco oculto
+
+Si este guerrero comienza la batalla en reserva, cuando se despliegue en el campo de batalla por primera vez puede desplegarse en cualquier lugar del campo de batalla a más de 9" de todos los guerreros enemigos. Después, hasta 2 Secuaces amigos que también estén en reserva y vayan a desplegarse en la misma ronda pueden desplegarse en cualquier lugar del campo de batalla que esté a 3" o menos de este guerrero y a más de 9" de todos los guerreros enemigos.
+
+---
+
+## Corredores de túneles
+
+*Cualquier guerrero Alimaña*
+
+### Impetuoso
+
+La primera vez que este guerrero realice un Movimiento en la batalla, puede mover d6" adicionales.
+
+### Trepamuros
+
+Este guerrero puede escalar terreno elevado de la misma forma que las escaleras. Además, puede saltar hasta su distancia máxima de movimiento.
+
+### Emboscada
+
+Suma 1 al valor de Ataques de las armas cuerpo a cuerpo de este guerrero mientras haya realizado un Movimiento de carga en la misma activación.
+
+### Artista del escape
+
+Una vez por batalla, si este guerrero está trabado en combate cuerpo a cuerpo, puede usar la siguiente acción adicional:
+
+**Artista del escape [Acción adicional]:** Retira a este guerrero del campo de batalla y vuelve a desplegarlo completamente a 2d6" o menos de su posición anterior y sin estar trabado en combate cuerpo a cuerpo.
+
+### Apuñalador por la espalda
+
+Mejora el valor de Penetración de las armas cuerpo a cuerpo de este guerrero en 1 mientras esté trabado en combate cuerpo a cuerpo con un guerrero enemigo que esté trabado en combate cuerpo a cuerpo con múltiples guerreros.
+
+### Acechador de las sombras
+
+Mientras este guerrero esté a ½" o menos de cualquier elemento de terreno, no es visible para los guerreros enemigos que estén a más de 9".

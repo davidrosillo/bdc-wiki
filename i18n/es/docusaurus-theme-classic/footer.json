@@ -1,0 +1,66 @@
+{
+  "link.title.Rulebook": {
+    "message": "Manual de reglas",
+    "description": "The title of the footer links column with title=Rulebook in the footer"
+  },
+  "link.title.Warbands & Campaigns": {
+    "message": "Bandas y campañas",
+    "description": "The title of the footer links column with title=Warbands & Campaigns in the footer"
+  },
+  "link.title.Community": {
+    "message": "Comunidad",
+    "description": "The title of the footer links column with title=Community in the footer"
+  },
+  "link.item.label.Introduction": {
+    "message": "Introducción",
+    "description": "The label of footer link with label=Introduction linking to /docs/introduction"
+  },
+  "link.item.label.Core Concepts": {
+    "message": "Conceptos básicos",
+    "description": "The label of footer link with label=Core Concepts linking to /docs/core-concepts"
+  },
+  "link.item.label.Battles": {
+    "message": "Batallas",
+    "description": "The label of footer link with label=Battles linking to /docs/battles"
+  },
+  "link.item.label.Scenarios": {
+    "message": "Escenarios",
+    "description": "The label of footer link with label=Scenarios linking to /docs/scenarios"
+  },
+  "link.item.label.Warbands Overview": {
+    "message": "Resumen de bandas",
+    "description": "The label of footer link with label=Warbands Overview linking to /docs/warbands"
+  },
+  "link.item.label.Guild Mercenaries": {
+    "message": "Gremio de Mercenarios",
+    "description": "The label of footer link with label=Guild Mercenaries linking to /docs/warbands/guild-mercenaries"
+  },
+  "link.item.label.Verminkin": {
+    "message": "Las Alimañas",
+    "description": "The label of footer link with label=Verminkin linking to /docs/warbands/verminkin"
+  },
+  "link.item.label.Death Covens": {
+    "message": "Aquelarres de la Muerte",
+    "description": "The label of footer link with label=Death Covens linking to /docs/warbands/death-covens"
+  },
+  "link.item.label.The Blighted Cloister": {
+    "message": "El Claustro Corrompido",
+    "description": "The label of footer link with label=The Blighted Cloister linking to /docs/warbands/blighted-cloister"
+  },
+  "link.item.label.Campaigns": {
+    "message": "Campañas",
+    "description": "The label of footer link with label=Campaigns linking to /docs/campaigns"
+  },
+  "link.item.label.Official Website": {
+    "message": "Sitio web oficial",
+    "description": "The label of footer link with label=Official Website linking to https://www.BlackDeathCity.com"
+  },
+  "link.item.label.Version & Changelog (v1.11)": {
+    "message": "Versión y cambios (v1.11)",
+    "description": "The label of footer link with label=Version & Changelog (v1.11) linking to /docs/changelog"
+  },
+  "copyright": {
+    "message": "Black Death City por Sam Pearson (Prueba de juego v1.11). Wiki comunitaria alojada en bdc-wiki.palanka.org.",
+    "description": "The footer copyright"
+  }
+}

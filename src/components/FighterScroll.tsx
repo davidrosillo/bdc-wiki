@@ -1,4 +1,5 @@
 import React from 'react';
+import Translate from '@docusaurus/Translate';
 
 export interface FighterScrollProps {
   name: string;
@@ -40,13 +41,13 @@ export default function FighterScroll({
         <table className="bdc-scroll__stats">
           <thead>
             <tr>
-              <th>Move</th>
-              <th>Blade</th>
-              <th>Bow</th>
-              <th>Armour</th>
-              <th>Initiative</th>
-              <th>Willpower</th>
-              <th>Life</th>
+              <th><Translate id="scroll.stat.move">Move</Translate></th>
+              <th><Translate id="scroll.stat.blade">Blade</Translate></th>
+              <th><Translate id="scroll.stat.bow">Bow</Translate></th>
+              <th><Translate id="scroll.stat.armour">Armour</Translate></th>
+              <th><Translate id="scroll.stat.initiative">Initiative</Translate></th>
+              <th><Translate id="scroll.stat.willpower">Willpower</Translate></th>
+              <th><Translate id="scroll.stat.life">Life</Translate></th>
             </tr>
           </thead>
           <tbody>

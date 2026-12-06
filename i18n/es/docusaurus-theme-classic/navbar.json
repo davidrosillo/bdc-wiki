@@ -1,0 +1,30 @@
+{
+  "title": {
+    "message": "Black Death City",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Escudo de Black Death City",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Rules": {
+    "message": "Reglas",
+    "description": "Navbar item with label Rules"
+  },
+  "item.label.Warbands": {
+    "message": "Bandas",
+    "description": "Navbar item with label Warbands"
+  },
+  "item.label.Scenarios": {
+    "message": "Escenarios",
+    "description": "Navbar item with label Scenarios"
+  },
+  "item.label.Campaigns": {
+    "message": "Campañas",
+    "description": "Navbar item with label Campaigns"
+  },
+  "item.label.v1.11": {
+    "message": "v1.11",
+    "description": "Navbar item with label v1.11"
+  }
+}

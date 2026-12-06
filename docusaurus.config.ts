@@ -27,16 +27,16 @@ const config: Config = {
   // 3. Run `npm run write-translations -- --locale es` and place translated docs in `i18n/es/docusaurus-plugin-content-docs/current/`.
   i18n: {
     defaultLocale: 'en',
-    locales: ['en'],
+    locales: ['en', 'es'],
     localeConfigs: {
       en: {
         label: 'English',
         htmlLang: 'en-US',
       },
-      // es: {
-      //   label: 'Español',
-      //   htmlLang: 'es-ES',
-      // },
+      es: {
+        label: 'Español',
+        htmlLang: 'es-ES',
+      },
     },
   },
 
@@ -71,7 +71,7 @@ const config: Config = {
       require.resolve('@easyops-cn/docusaurus-search-local'),
       {
         hashed: true,
-        language: ['en'],
+        language: ['en', 'es'],
         indexDocs: true,
         indexBlog: false,
         docsRouteBasePath: '/docs',
@@ -127,11 +127,10 @@ const config: Config = {
           label: 'v1.11',
           position: 'right',
         },
-        // Uncomment when additional locales are enabled in i18n.locales:
-        // {
-        //   type: 'localeDropdown',
-        //   position: 'right',
-        // },
+        {
+          type: 'localeDropdown',
+          position: 'right',
+        },
       ],
     },
     footer: {

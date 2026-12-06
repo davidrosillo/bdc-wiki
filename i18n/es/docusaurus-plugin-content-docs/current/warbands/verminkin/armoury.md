@@ -1,0 +1,356 @@
+---
+sidebar_position: 2
+---
+
+# Armería de las Alimañas
+
+## Listas de equipo
+
+### Lista principal
+
+**Armas cuerpo a cuerpo**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Hacha | 16p |
+| Garrote / Maza / Martillo | 14p |
+| Daga / Daga de puño | 10p |
+| Mangual | 14p |
+| Alabarda | 34p |
+| Lanza | 16p |
+| Espada | 18p |
+
+**Armas a distancia**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Honda | 12p |
+| Estrellas arrojadizas | 10p |
+
+**Objetos**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Máscara de gas | 10p |
+| Gancho de escalada | 5p |
+| Escudo | 10p |
+| Bomba de humo | 20p |
+
+### Lista de campeón
+
+**Armas cuerpo a cuerpo**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Alabarda hechizada | 48p |
+| Hoja envenenada | 20p |
+
+**Armas a distancia**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Pistola de pólvora negra | 18p |
+| Pistola de repetición | 30p |
+
+**Armaduras**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Armadura completa | 40p |
+
+**Objetos**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Estandarte de clan | 25p |
+| Rata bomba | 25p |
+| Red | 30p |
+
+### Lista de artefacto
+
+**Armas cuerpo a cuerpo**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Daga / Daga de puño | 10p |
+| Mangual pesado | 38p |
+| Garra de hierro | 12p |
+
+**Armas a distancia**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Cañón de arco eléctrico | 90p |
+| Lanzallamas portátil | 50p |
+| Bombas orbe | 32p |
+
+**Objetos**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Pinchos de rueda | 50p |
+
+### Lista de Vidente de la Chispa
+
+**Armas cuerpo a cuerpo**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Taladro de chispa | 62p |
+
+**Armas a distancia**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Cañón de arco eléctrico | 90p |
+| Lanzacohetes | 75p |
+| Lanzallamas portátil | 50p |
+| Rifle largo | 70p |
+
+**Objetos**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Periscopio | 20p |
+
+### Lista de practicante
+
+**Armas cuerpo a cuerpo**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Bastón arcano | 10p |
+| Arma hechizada | 26p |
+
+:::note Nota del diseñador
+Puedes usar cualquier arma para representar el Arma hechizada.
+:::
+
+**Armaduras**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Túnicas protegidas | 10p |
+
+**Objetos**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Grimorio | 15p |
+| Campana hechizada | 10p |
+
+### Lista de Rata Mutante
+
+**Armas cuerpo a cuerpo**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Hoja de Rata Mutante | 36p |
+| Puños potenciados por chispa | 60p |
+
+**Armas a distancia**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Ametralladora pesada | 110p |
+| Lanzador de orbes | 100p |
+| Lanzallamas portátil | 50p |
+
+**Armaduras**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Blindaje pesado | 30p |
+
+---
+
+## Armería de las Alimañas - Armas cuerpo a cuerpo
+
+| Nombre | Ataques | Pen. | Daño | Daño crítico | Rasgos de arma | Plata |
+| :--- | :---: | :---: | :---: | :---: | :--- | :---: |
+| Bastón arcano | 2 | - | 1 | d3 | Arcana, Mano torpe | 10p |
+| Hacha | 3 | -1 | 1 | d3 | Mano torpe | 16p |
+| Garrote / Maza / Martillo | 3 | - | 1 | d3 | Contundente, Mano torpe | 14p |
+| Mole aplastante | 3 | -1 | 2 | d3+1 | Contundente, Arma natural | - |
+| Daga / Daga de puño | 3 | - | 1 | d3 | Mano torpe | 10p |
+| Alabarda hechizada | 3 | -1 | 1 | d3+1 | Arcana, Preparada, Arma de asta, A dos manos | 48p |
+| Arma hechizada | 3 | -1 | 1 | d3 | Arcana | 26p |
+| Mangual | 3 | - | 1 | d3 | Mano torpe, Envolvente | 14p |
+| Alabarda | 3 | -1 | 1 | d3+1 | Preparada, Arma de asta, A dos manos | 34p |
+| Mangual pesado | 3 | -1 | 2 | d3+1 | A dos manos, Aparatosa, Envolvente | 38p |
+| Garra de hierro | 4 | - | 1 | 1 | Mano torpe | 12p |
+| Mordisco infecto | 4 | - | 1 | 1 | Arma natural, Veneno | - |
+| Garra descomunal | 3 | - | 2 | d3+1 | Contundente, Arma natural | - |
+| Hoja envenenada | 3 | -1 | 1 | d3 | Guardia, Mano torpe, Veneno | 20p |
+| Hoja de Rata Mutante | 3 | -1 | 2 | d3+1 | Mano torpe | 36p |
+| Taladro de chispa | 3 | -3 | 1 | d3+1 | Arcana, A dos manos | 62p |
+| Puños potenciados por chispa | 3 | -2 | 2 | d3+1 | Arcana, Contundente, A dos manos | 60p |
+| Lanza | 3 | - | 1 | d3 | Preparada, Arma de asta, A dos manos | 16p |
+| Espada | 3 | - | 1 | d3 | Guardia, Mano torpe | 18p |
+
+### Recordatorios de rasgos de arma (cuerpo a cuerpo)
+
+Consulta las reglas completas en las Reglas básicas.
+
+| Rasgo | Efecto |
+| :--- | :--- |
+| **Arcana** | Impactos críticos con 5+ |
+| **Contundente** | Los impactos críticos infligen 1 de daño aunque se salven |
+| **Preparada** | Iniciativa contra guerreros que cargan |
+| **Guardia** | 1 fallo puede parar un impacto |
+| **Arma natural** | No puede parar |
+| **Mano torpe** | Puede usarse con la mano torpe: 1 ataque |
+| **Veneno** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o si queda 1 de vida |
+| **Arma de asta** | Puede equiparse con un Objeto sostenido, gana Aparatosa |
+| **A dos manos** | 1 por guerrero. Sin ataque con la mano torpe |
+| **Aparatosa** | -1 a las tiradas de ataque |
+| **Envolvente** | No puede parar ni ser parada |
+
+---
+
+## Armería de las Alimañas - Armas a distancia
+
+| Nombre | Alcance | Ataques | Pen. | Daño | Daño crítico | Rasgos de arma | Plata |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| Cañón de arco eléctrico | 18" | 6 | - | 1 | d3 | Arcana, Pesada, Encasquillamiento, Rara 0-1, A dos manos, Descarga | 90p |
+| Pistola de pólvora negra | 12" | 1 | -1 | 2 | d6+1 | Encasquillamiento, Recarga | 18p |
+| Lanzallamas portátil | Llamas | 1 | - | d3+1 | - | Llamas, Un solo uso, Rara 0-2, Miedo | 50p |
+| Ametralladora pesada | 16" | 3 | -1 | 2 | d6+1 | Pesada, Encasquillamiento, Rara 0-1, A dos manos, Descarga | 110p |
+| Rifle largo | 30" | 1 | -2 | 2 | d6+2 | Pesada, Encasquillamiento, A dos manos | 70p |
+| Bombas orbe | 8" | 1 | - | d3+1 | - | Explosión, Un solo uso, Rara 0-5 | 32p |
+| Lanzador de orbes | 20" | 1 | - | d3+1 | - | Explosión, Encasquillamiento, Rara 0-1, Recarga, A dos manos | 100p |
+| Pistola de repetición | 12" | 1 | -1 | 2 | d6+1 | Encasquillamiento | 30p |
+| Lanzacohetes | 30" | 1 | -1 | d6+1 | - | Explosión, Pesada, Encasquillamiento, Un solo uso, Rara 0-1, A dos manos | 75p |
+| Honda | 16" | 1 | - | 1 | d3 | - | 12p |
+| Estrellas arrojadizas | 8" | 1 | - | 1 | d3 | Veneno | 10p |
+
+### Recordatorios de rasgos de arma (a distancia)
+
+Consulta las reglas completas en las Reglas básicas.
+
+| Rasgo | Efecto |
+| :--- | :--- |
+| **Arcana** | Impactos críticos con 5+ |
+| **Explosión** | Plantilla de explosión. El fallo se desvía d6x2" |
+| **Llamas** | Plantilla de llamas. Impacta automáticamente |
+| **Pesada** | Mover o Atacar |
+| **Encasquillamiento** | Con un 1 natural |
+| **Un solo uso** | 1 ataque por batalla |
+| **Veneno** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o si queda 1 de vida |
+| **Rara** | Limitada al número indicado |
+| **Recarga** | Renuncia a un Movimiento o Acción para recargar |
+| **Miedo** | Los guerreros no trabados deben superar un chequeo de Voluntad o desviarse d6" |
+| **A dos manos** | 1 por guerrero. Sin ataque con la mano torpe |
+| **Descarga** | Múltiples objetivos en un radio de 3" |
+
+---
+
+## Armería de las Alimañas - Armaduras y objetos
+
+### Blindaje pesado
+
+*Armadura (5+), 30 de plata*
+
+Resta 1 al valor de Movimiento de los guerreros equipados con esta armadura.
+
+### Armadura completa
+
+*Armadura (4+), 40 de plata*
+
+Los guerreros equipados con esta armadura no pueden equiparse con armas a distancia a dos manos, a excepción de un Par de pistolas.
+
+### Túnicas protegidas
+
+*Armadura (6+), 10 de plata*
+
+Tira un dado cada vez que un guerrero equipado con esta armadura sea objetivo de un hechizo lanzado por un guerrero enemigo. Con un 4+, el hechizo no tiene efecto sobre este guerrero.
+
+### Rata bomba
+
+*Objeto, Rara 0-1, 25 de plata*
+
+Una vez por batalla, mientras este guerrero no esté trabado en combate cuerpo a cuerpo, puede realizar la siguiente acción adicional:
+
+**Desplegar Rata bomba [Acción adicional]:** Se invoca una Rata Gigante y se añade a la banda del jugador que la controla. Coloca el guerrero Rata Gigante a 3" o menos del guerrero y elige un número entre 1 y 6. Ese número es la longitud de la mecha. Usa un dado colocado junto a la Rata Gigante para llevar la cuenta de la longitud de la mecha.
+
+Cada vez que esa Rata Gigante se active, tira un dado. Si el resultado es mayor que la longitud de la mecha, la bomba detona. Si el resultado es igual o menor que la longitud de la mecha, la Rata Gigante se activa de forma normal y la longitud de la mecha se reduce en 1 (hasta un mínimo de 1).
+
+Cuando la bomba detona, la plantilla de explosión se centra en la Rata Gigante. Cada otro guerrero dentro de la plantilla recibe el siguiente ataque, y después la Rata Gigante es abatida (no cuenta para los chequeos de huida):
+
+| Pen. | Daño |
+| :---: | :---: |
+| -2 | d3 |
+
+Si la Rata Gigante es abatida y la bomba aún no ha detonado, tira un dado como se indica arriba para ver si detona o no.
+
+### Estandarte de clan
+
+*Objeto sostenido, Raro: 0-1, 25 de plata*
+
+Mientras este guerrero esté en el campo de batalla, puedes repetir los chequeos de huida.
+
+Puedes repetir los chequeos de Voluntad realizados por guerreros amigos mientras estén a 12" o menos de este guerrero y este guerrero sea visible para ellos.
+
+### Campana hechizada
+
+*Objeto, Raro: 0-1, 10 de plata*
+
+Una vez por batalla, puedes repetir una tirada de disfunción mágica realizada para este guerrero.
+
+### Máscara de gas
+
+*Objeto, Rara: 0-6, 10 de plata*
+
+Este guerrero no puede ser envenenado.
+
+### Gancho de escalada
+
+*Objeto, Raro: 0-2, 5 de plata*
+
+Este guerrero puede escalar muros altos de la misma forma que las escaleras.
+
+### Grimorio
+
+*Objeto, Raro: 0-1, 15 de plata*
+
+Una vez por batalla, después de que este guerrero haya realizado una tirada de lanzamiento, puedes repetir la tirada de lanzamiento.
+
+### Red
+
+*Objeto sostenido, Rara: 0-3, 30 de plata*
+
+Una vez por batalla, al inicio de una acción de ataque cuerpo a cuerpo en la que este guerrero sea el atacante o el defensor, puede lanzar la red. Para ello, realiza un chequeo de Iniciativa. Si lo supera, el guerrero enemigo queda enredado.
+
+Mientras un guerrero esté enredado, resta 1 al valor de Ataques de sus armas cuerpo a cuerpo (los ataques con la mano torpe no se ven afectados). Cada vez que un guerrero enredado se active, puede realizar un chequeo de Iniciativa; si lo supera, deja de estar enredado.
+
+### Periscopio
+
+*Objeto, Raro: 0-1, 20 de plata*
+
+Mientras este guerrero no haya realizado ningún movimiento en la misma activación, suma 5" al valor de Alcance de sus armas a distancia a dos manos (excluyendo las que tengan el rasgo de arma Llamas).
+
+### Escudo
+
+*Objeto sostenido, 10 de plata*
+
+Mejora el valor de Armadura de este guerrero en 1, hasta un máximo de 2+. (Por ejemplo, 6+ pasa a ser 5+).
+
+### Bomba de humo
+
+*Objeto, Rara: 0-3, 20 de plata*
+
+Una vez por batalla, mientras este guerrero esté trabado en combate cuerpo a cuerpo, puede usar la siguiente acción adicional:
+
+**Soltar Bomba de humo [Acción adicional]:** Retira a este guerrero del campo de batalla y vuelve a desplegarlo completamente a 6" o menos de su posición anterior y sin estar trabado en combate cuerpo a cuerpo.
+
+### Pinchos de rueda
+
+*Objeto, 50 de plata*
+
+Mejora el valor de Penetración en 1 en el arma cuerpo a cuerpo Mole aplastante de este guerrero y en el ataque infligido por la regla especial «¡Chaf!».
+
+:::note Objetos sostenidos
+Algunos objetos tienen la palabra clave Objeto sostenido (p. ej. Escudos). Estos objetos cuentan para el número de armas cuerpo a cuerpo con las que puede equiparse un guerrero en lugar de para el número de objetos. Además, tienen la siguiente regla:
+
+**Armas a dos manos y Objetos sostenidos:** Un guerrero no puede equiparse con un objeto sostenido y un arma a dos manos, a menos que el arma sea un arma de asta (p. ej. una Lanza y un Escudo).
+:::
