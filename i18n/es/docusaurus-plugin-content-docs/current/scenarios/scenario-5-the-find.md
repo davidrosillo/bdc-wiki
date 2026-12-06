@@ -43,7 +43,7 @@ Los demás grupos de batalla comienzan en reserva.
 *(Notas del mapa: Cuatro puntos de entrada en las esquinas, zona de despliegue de 6" en horizontal desde el punto de entrada del Atacante y La Posesión de 8" por 8" en el centro).*
 
 
-![Mapa del Escenario 5 - El hallazgo](/img/diagrams/scenario-5-map.png)
+![Mapa del Escenario 5 - El hallazgo](/img/diagrams/es/scenario-5-map.png)
 
 ## Durante la batalla
 

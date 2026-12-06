@@ -129,9 +129,9 @@ Esta página detalla las reglas para la plantilla de explosión y la plantilla d
 ### Plantilla de explosión
 
 
-![Diagrama de visibilidad de plantilla de explosión](/img/diagrams/blast-template-vis.png)
+![Diagrama de visibilidad de plantilla de explosión](/img/diagrams/es/blast-template-vis.png)
 
-![Diagrama de dispersión de plantilla de explosión](/img/diagrams/blast-template-scatter.png)
+![Diagrama de dispersión de plantilla de explosión](/img/diagrams/es/blast-template-scatter.png)
 
 #### Realizar un ataque
 
@@ -184,7 +184,7 @@ Las plantillas de explosión a menudo se dispersan. Si la plantilla de explosió
 ### Plantilla de llamas
 
 
-![Diagrama de plantilla de llamas](/img/diagrams/flame-template.png)
+![Diagrama de plantilla de llamas](/img/diagrams/es/flame-template.png)
 
 #### Realizar un ataque
 

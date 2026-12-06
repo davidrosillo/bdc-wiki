@@ -31,7 +31,7 @@ Los demás grupos de batalla comienzan en reserva.
 *(Notas del mapa: Cuatro puntos de entrada en las esquinas, zonas de despliegue de 6" en horizontal desde los puntos de entrada elegidos, un Patio central de 12" por 12" y 4 Salones de 8" por 8" cada uno conectados a los cuatro lados del Patio).*
 
 
-![Mapa del Escenario 7 - Salones en ruinas](/img/diagrams/scenario-7-map.png)
+![Mapa del Escenario 7 - Salones en ruinas](/img/diagrams/es/scenario-7-map.png)
 
 ## Durante la batalla
 

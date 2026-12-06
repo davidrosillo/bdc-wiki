@@ -27,7 +27,7 @@ Al medir entre dos guerreros, utiliza los puntos más cercanos de las peanas de 
 > *La distancia entre estos dos guerreros es de 5". La distancia vertical es de 3" y la distancia horizontal es de 4".*
 
 
-![Medición de distancias horizontales y verticales](/img/diagrams/measuring-distances.png)
+![Medición de distancias horizontales y verticales](/img/diagrams/es/measuring-distances.png)
 
 ## El campo de batalla
 
@@ -98,7 +98,7 @@ A veces las reglas de visibilidad harán referencia a un punto del campo de bata
 Por último, los guerreros son visibles para sí mismos (por ejemplo, si una regla dice: «Elige un guerrero visible a 6" o menos de este guerrero», se podría elegir al propio guerrero al que se refiere la regla).
 
 
-![Diagrama de visibilidad y guerreros parcialmente ocultos](/img/diagrams/visibility.png)
+![Diagrama de visibilidad y guerreros parcialmente ocultos](/img/diagrams/es/visibility.png)
 
 ### Parcialmente oculto
 

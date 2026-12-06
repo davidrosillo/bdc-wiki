@@ -68,7 +68,7 @@ Un guerrero tiene un valor de Movimiento de 5". Realiza un movimiento normal y c
 :::
 
 
-![Diagrama de movimiento sobre terreno bajo](/img/diagrams/moving-impact-or-low.png)
+![Diagrama de movimiento sobre terreno bajo](/img/diagrams/es/moving-impact-or-low.png)
 
 ### Moverse a través de puertas y ventanas
 

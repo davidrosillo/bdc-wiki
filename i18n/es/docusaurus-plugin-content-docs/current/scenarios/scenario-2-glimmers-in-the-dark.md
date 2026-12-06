@@ -35,7 +35,7 @@ Los demás grupos de batalla comienzan en reserva.
 *(Notas del mapa: Cuatro puntos de entrada en las esquinas, zonas de despliegue de 12" en horizontal desde los puntos de entrada elegidos y una zona de Tesoro de 8" en horizontal alrededor del centro del campo de batalla).*
 
 
-![Mapa del Escenario 2 - Destellos en la oscuridad](/img/diagrams/scenario-2-map.png)
+![Mapa del Escenario 2 - Destellos en la oscuridad](/img/diagrams/es/scenario-2-map.png)
 
 ## Durante la batalla
 

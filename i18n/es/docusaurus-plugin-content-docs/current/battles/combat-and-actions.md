@@ -17,7 +17,7 @@ Un guerrero trabado en cuerpo a cuerpo puede realizar una acción de ataque cuer
 5. Alternar ataques y paradas
 
 
-![Diagrama de combate cuerpo a cuerpo](/img/diagrams/melee-engagement.png)
+![Diagrama de combate cuerpo a cuerpo](/img/diagrams/es/melee-engagement.png)
 
 ### 1. Elegir un objetivo
 
@@ -189,7 +189,7 @@ El guerrero se mueve tras el muro y usa la acción de ocultarse. Como está obst
 :::
 
 
-![Diagrama de acción de ocultarse y visibilidad](/img/diagrams/hide-action.png)
+![Diagrama de acción de ocultarse y visibilidad](/img/diagrams/es/hide-action.png)
 
 ## Acción de ataque a distancia
 

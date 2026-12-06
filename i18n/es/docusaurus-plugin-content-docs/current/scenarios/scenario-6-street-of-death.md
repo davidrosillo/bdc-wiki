@@ -43,7 +43,7 @@ El otro grupo de batalla comienza en reserva.
 *(Notas del mapa: La calle discurre verticalmente por el centro. El borde de huida del campo de batalla está en un extremo de la calle (6 en el mapa de bordes de refuerzo). El extremo opuesto es el borde 1, y los dos bordes laterales son 2-3 y 4-5. El Blanco y los guerreros acompañantes despliegan en la calle a más de 18" del borde de huida del campo de batalla).*
 
 
-![Mapa del Escenario 6 - La calle de la muerte](/img/diagrams/scenario-6-map.png)
+![Mapa del Escenario 6 - La calle de la muerte](/img/diagrams/es/scenario-6-map.png)
 
 ## Durante la batalla
 

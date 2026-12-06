@@ -29,7 +29,7 @@ Los demás grupos de batalla comienzan en reserva.
 *(Notas del mapa: Cuatro puntos de entrada en las esquinas, zonas de despliegue de 9" en horizontal desde los puntos de entrada elegidos, campo de batalla dividido en 4 cuadrantes por 2 calles centrales y un Área sin control de 6" en el centro).*
 
 
-![Mapa del Escenario 3 - Sin cuartel](/img/diagrams/scenario-3-map.png)
+![Mapa del Escenario 3 - Sin cuartel](/img/diagrams/es/scenario-3-map.png)
 
 ## Durante la batalla
 

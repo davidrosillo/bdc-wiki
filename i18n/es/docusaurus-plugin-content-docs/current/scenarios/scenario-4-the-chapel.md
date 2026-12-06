@@ -35,7 +35,7 @@ Los demás grupos de batalla comienzan en reserva.
 *(Notas del mapa: Cuatro puntos de entrada en las esquinas, zonas de despliegue de 9" en horizontal desde los puntos de entrada elegidos y La Capilla de 12" por 16" en el centro).*
 
 
-![Mapa del Escenario 4 - La capilla](/img/diagrams/scenario-4-map.png)
+![Mapa del Escenario 4 - La capilla](/img/diagrams/es/scenario-4-map.png)
 
 ## Durante la batalla
 

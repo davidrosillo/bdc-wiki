@@ -21,7 +21,7 @@ Un guerrero puede equiparse con hasta **2 armas cuerpo a cuerpo, 1 arma a distan
 ---
 
 
-![Diagrama de límite de carga de equipo](/img/diagrams/carrying-limit.png)
+![Diagrama de límite de carga de equipo](/img/diagrams/es/carrying-limit.png)
 
 ## Armas
 
