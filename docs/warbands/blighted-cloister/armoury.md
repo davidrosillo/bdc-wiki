@@ -20,14 +20,14 @@ sidebar_position: 2
 | Spear | 16s |
 | Sword | 18s |
 | Great Club | 38s |
-| Heavy Axe | 40s |
+| Heavy Axe | 42s |
 
 **Items**
 
 | Item | Cost |
 | :--- | :--- |
 | Shield | 10s |
-| Cloister Icon | 25s |
+| Cloister Icon | 15s |
 
 ### Champion List
 
@@ -51,7 +51,7 @@ sidebar_position: 2
 | Weapon | Cost |
 | :--- | :--- |
 | Blowpipe | 16s |
-| Sling | 14s |
+| Sling | 12s |
 
 ### Practitioner List
 
@@ -102,7 +102,7 @@ You can use any weapon to represent the Ensorcelled Weapon.
 | Great Demonic Rot Blade | 3 | -2 | 3 | d3+2 | Arcane, Bludgeon, Poison, Two-handed, Unwieldy | 70s |
 | Great Club | 3 | -1 | 2 | d3+1 | Bludgeon, Two-handed, Unwieldy | 38s |
 | Halberd | 3 | -1 | 1 | d3+1 | Brace, Polearm, Two-handed | 34s |
-| Heavy Axe | 3 | -2 | 2 | d3+1 | Two-handed, Unwieldy | 40s |
+| Heavy Axe | 3 | -2 | 2 | d3+1 | Two-handed, Unwieldy | 42s |
 | Proboscis | 3 | - | 1 | 1 | Natural Weapon, Poison | - |
 | Spear | 3 | - | 1 | d3 | Brace, Polearm, Two-handed | 16s |
 | Sword | 3 | - | 1 | d3 | Guard, Off-hand | 18s |
@@ -113,7 +113,7 @@ You can use any weapon to represent the Ensorcelled Weapon.
 
 | Name | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| Sling | 16" | 1 | - | 1 | d3 | - | 14s |
+| Sling | 16" | 1 | - | 1 | d3 | - | 12s |
 | Blowpipe | 12" | 1 | - | 1 | d3 | Poison | 16s |
 
 ---
@@ -141,10 +141,6 @@ See the full rules in the Core Rules.
 
 ## Cloister Armoury - Armour & Items
 
-### Cuirass
-
-Armour value 5+, 20 silver
-
 ### Full-Plate
 
 Armour value 4+, 40 silver
@@ -165,7 +161,7 @@ Held Item, Rare: 0-1, 40 silver
 
 ### Cloister Icon
 
-Held Item, Rare: 0-1, 25 silver
+Held Item, Rare: 0-1, 15 silver
 
 While this fighter is on the battlefield, you can re-roll flee tests.
 

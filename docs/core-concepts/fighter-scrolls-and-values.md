@@ -52,7 +52,7 @@ Most fighters will have an Armour value of `6+` when recruited to your warband. 
 
 #### Improving and Worsening Armour
 
-If a rule states the Armour value is improved by 1, the number is decreased by the amount (eg. `6+` becomes `5+`). Likewise if it is worsened by 1, the number is increased by the amount (eg. `5+` becomes `6+`).
+If a rule states the Armour value is improved by 1, the number is decreased by that amount (eg. `6+` becomes `5+`). Likewise if it is worsened by 1, the number is increased by that amount (eg. `5+` becomes `6+`).
 
 An Armour value of `2+` cannot be improved further. If an Armour value of `6+` is worsened it becomes `'-'` (which means no armour roll is made, pg xx). An Armour value of `'-'` cannot be worsened further.
 
@@ -62,11 +62,11 @@ A fighter’s Initiative value determines how quickly they can think on their fe
 
 ### Willpower
 
-A fighter’s Willpower value determines their mental fortitude, grit and determination. It also determines their skills with the arcane, their piety and their faith. The higher the number the better. This value is often used in conjunction with casting spells.
+A fighter’s Willpower value determines their mental fortitude, grit and determination. It also determines their skills with the arcane, their piety and their faith. The higher the number the better. This value is used to cast spells.
 
 #### Initiative & Willpower Tests
 
-Sometimes the rules will require a test to be made against a fighter’s Initiative or Willpower value. To do so, the commanding player rolls a dice hoping for a low number. If the score is equal or less than the value being tested, the fighter passes the test. Otherwise they fail.
+Sometimes the rules will require a test to be made against a fighter’s Initiative or Willpower value. To do so, the commanding player rolls a dice hoping for a low number. If the result is equal or less than the value being tested, the fighter passes the test. Otherwise they fail.
 
 ### Life
 
@@ -106,15 +106,15 @@ A rule might only apply to fighters with a certain keyword, for example if a rul
 
 ### Special Rules
 
-Powerful fighters will often have 1 or more special rules on their fighter profile. For example, the Guild Wizard is able to cast spells from the Sanctioned Magic spell lore.
+Powerful fighters will often have one or more special rules on their scroll. For example, the Guild Wizard is able to cast spells from the Lore of Sanctioned Magic.
 
 ### Limits
 
-Some fighters are limited in your warband as indicated by a number next to their title. A warband cannot have more than 1 Guild Wizard in it as indicated by the “0-1”.
+Some fighters are limited in your warband as indicated by a number next to their title. A warband cannot have more than one Guild Wizard in it as indicated by the “0-1”.
 
 ### Recruit Cost
 
-Every fighter requires a number of silver to be spent to be hired to a warband. The more skilled the fighter, the higher the cost.
+Every fighter requires an amount of silver to be spent to be recruited to a warband. The more skilled the fighter, the higher the amount.
 
 ### Wargear
 
@@ -122,6 +122,6 @@ Every fighter is limited in what wargear they can be equipped with. Wargear is c
 
 ### Starting Experience
 
-During the campaign, every fighter in a warband starts with a certain amount of experience as noted.
+When a fighter is recruited to your warband, they have an amount of experience as noted.
 
 > *The City hungers for hubris...*

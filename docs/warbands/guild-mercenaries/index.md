@@ -5,6 +5,8 @@ title: Guild Mercenaries
 
 # Guild Mercenaries
 
+![Guild Mercenaries](/img/art/guild-mercenaries.png)
+
 > *There is no shortage of mercenary warbands willing to brave the cursed streets of the City in search of fortune. Financed by wealthy patrons or risking silver of their own, these adventurers seek riches, relics, and renown amidst its ruins.*
 >
 > *Few return, but those who do often emerge wealthy far beyond what one could hope for living a mundane life, ensuring there is never a shortage of those willing to take the place of the fallen.*
@@ -122,7 +124,7 @@ During the campaign, Guild Mercenaries warbands will be able to upgrade their st
 
 *You construct a small yard to house and train the warband's dogs. With sturdy pens and a place to exercise, the animals are kept ready for the hunt.*
 
-- **Raised Canine:** In step 6 of the aftermath sequence, you can roll a dice. On a 5+, you can recruit 1 Hunting Dog to your warband for 0 silver.
+- **Raised Canines:** Keep a kennels tally on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to the tally. Then, if the tally is 5 or more, you can recruit 1 Hunting Dog to your warband for 0 silver and reset the tally to zero.
 
 ### Gunsmith's Workshop
 
@@ -141,6 +143,7 @@ During the campaign, Guild Mercenaries warbands will be able to upgrade their st
 *You employ an armourer to keep the warband's equipment in good condition. A small forge is built at the rear of the stronghold, and day and night you hear the ringing of their hammer.*
 
 - **Heavy Infantry:** Up to 3 Henchmen in your warband can be equipped with Full-plate Armour.
+  In addition, keep an armourer tally on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to the tally. Then, if the tally is 10 or more, you can add a set of Full-plate armour to your stash and reset the tally to zero.
 
 ---
 

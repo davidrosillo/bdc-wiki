@@ -42,7 +42,7 @@ sidebar_position: 2
 | :--- | :---: |
 | Cursed Blade | 40s |
 | Great Mace | 38s |
-| Heavy Axe | 40s |
+| Heavy Axe | 42s |
 
 **Armour**
 
@@ -54,7 +54,7 @@ sidebar_position: 2
 
 | Item | Cost |
 | :--- | :---: |
-| Ancient Banner | 25s |
+| Ancient Banner | 15s |
 | Bestial Companion | 30s |
 | Spirit Guardian | 45s |
 | Winged Familiar | 12s |
@@ -106,7 +106,7 @@ You can use any weapon to represent the Ensorcelled Weapon.
 
 | Item | Cost |
 | :--- | :---: |
-| Ancient Banner | 25s |
+| Ancient Banner | 15s |
 
 ---
 
@@ -141,7 +141,7 @@ You can use any weapon to represent the Ensorcelled Weapon.
 | Flail | 3 | - | 1 | d3 | Off-hand, Wrap | 14s |
 | Great Mace | 3 | -1 | 2 | d3+1 | Bludgeon, Two-handed, Unwieldy | 38s |
 | Halberd | 3 | -1 | 1 | d3+1 | Brace, Polearm, Two-handed | 34s |
-| Heavy Axe | 3 | -2 | 2 | d3+1 | Two-handed, Unwieldy | 40s |
+| Heavy Axe | 3 | -2 | 2 | d3+1 | Two-handed, Unwieldy | 42s |
 | Ogre Blade | 3 | -1 | 2 | d3+1 | Off-hand | 36s |
 | Ogre Great Weapon | 3 | -2 | 3 | d3+2 | Two-handed | 50s |
 | Ogre Mace | 3 | -1 | 2 | d3+1 | Bludgeon, Off-hand | 38s |
@@ -196,7 +196,7 @@ Roll a dice each time a fighter equipped with this armour is targeted by a spell
 
 ### Items
 
-**Ancient Banner** — *Held Item, Rare: 0-1, 25 silver*
+**Ancient Banner** — *Held Item, Rare: 0-1, 15 silver*
 
 While this fighter is on the battlefield, you can re-roll flee tests.
 
@@ -222,7 +222,7 @@ Once per battle, after this fighter has made a casting roll, you can re-roll the
 
 Once per battle this fighter can use the following bonus action:
 
-- **Invoke Ethereal Protection [Bonus Action]:** Until the end of the round, this fighter ignores Rend for attacks that target them. In addition, each time they make a successful armour roll against a melee attack, the attacking fighter suffers 1 damage.
+- **Invoke Ethereal Protection [Bonus Action]:** Until the end of the round, ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait. In addition, each time they make a successful armour roll against a melee attack, the attacking fighter suffers 1 damage.
 
 :::note Designer's Note
 This item is designed for miniatures that feature other creatures such as spirits and ghosts on the same base. The Spirit Guardian is not considered a separate fighter for any rules.

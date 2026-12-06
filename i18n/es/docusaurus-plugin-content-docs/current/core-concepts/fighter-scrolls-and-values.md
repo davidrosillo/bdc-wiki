@@ -62,7 +62,7 @@ El valor de Iniciativa de un guerrero determina la rapidez con la que reacciona 
 
 ### Voluntad
 
-El valor de Voluntad de un guerrero determina su fortaleza mental, temple y determinación. También determina su habilidad con lo arcano, su piedad y su fe. Cuanto mayor sea el número, mejor. Este valor se utiliza a menudo en combinación con el lanzamiento de hechizos.
+El valor de Voluntad de un guerrero determina su fortaleza mental, temple y determinación. También determina su habilidad con lo arcano, su piedad y su fe. Cuanto mayor sea el número, mejor. Este valor se utiliza para lanzar hechizos.
 
 #### Chequeos de Iniciativa y Voluntad
 
@@ -106,7 +106,7 @@ Una regla puede aplicarse únicamente a guerreros con una palabra clave determin
 
 ### Reglas especiales
 
-Los guerreros poderosos suelen tener 1 o más reglas especiales en su perfil de guerrero. Por ejemplo, el Hechicero del Gremio es capaz de lanzar hechizos del Saber de la Magia Autorizada.
+Los guerreros poderosos suelen tener 1 o más reglas especiales en su pergamino. Por ejemplo, el Hechicero del Gremio es capaz de lanzar hechizos del Saber de la Magia Autorizada.
 
 ### Límites
 
@@ -122,6 +122,6 @@ Cada guerrero está limitado en cuanto al equipo con el que puede equiparse. El 
 
 ### Experiencia inicial
 
-Durante la campaña, cada guerrero de una banda comienza con una cantidad determinada de experiencia según se indica.
+Cuando un guerrero es reclutado en tu banda, tiene la cantidad de experiencia indicada.
 
 > *La Ciudad tiene hambre de soberbia...*

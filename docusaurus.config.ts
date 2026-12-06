@@ -4,7 +4,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'Black Death City',
-  tagline: 'A miniatures-agnostic narrative skirmish game set in a city ruined by plague (Playtest v1.11)',
+  tagline: 'A miniatures-agnostic narrative skirmish game set in a city ruined by plague (Playtest v1.20)',
   favicon: 'img/favicon.png',
 
   future: {
@@ -124,7 +124,7 @@ const config: Config = {
         },
         {
           to: '/docs/changelog',
-          label: 'v1.11',
+          label: 'v1.20',
           position: 'right',
         },
         {
@@ -143,6 +143,7 @@ const config: Config = {
             { label: 'Core Concepts', to: '/docs/core-concepts' },
             { label: 'Battles', to: '/docs/battles' },
             { label: 'Scenarios', to: '/docs/scenarios' },
+            { label: 'Reference', to: '/docs/reference' },
           ],
         },
         {
@@ -153,6 +154,7 @@ const config: Config = {
             { label: 'Verminkin', to: '/docs/warbands/verminkin' },
             { label: 'Death Covens', to: '/docs/warbands/death-covens' },
             { label: 'The Blighted Cloister', to: '/docs/warbands/blighted-cloister' },
+            { label: 'Nachtwraiths', to: '/docs/warbands/nachtwraiths' },
             { label: 'Campaigns', to: '/docs/campaigns' },
           ],
         },
@@ -160,11 +162,11 @@ const config: Config = {
           title: 'Community',
           items: [
             { label: 'Official Website', href: 'https://www.BlackDeathCity.com' },
-            { label: 'Version & Changelog (v1.11)', to: '/docs/changelog' },
+            { label: 'Version & Changelog (v1.20)', to: '/docs/changelog' },
           ],
         },
       ],
-      copyright: `Black Death City by Sam Pearson (Playtest v1.11). Community Rules Wiki hosted on bdc-wiki.palanka.org.`,
+      copyright: `Black Death City by Sam Pearson (Playtest v1.20). Community Rules Wiki hosted on bdc-wiki.palanka.org.`,
     },
     prism: {
       theme: prismThemes.github,

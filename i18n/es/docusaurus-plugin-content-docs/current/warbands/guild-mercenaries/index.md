@@ -5,6 +5,8 @@ title: Gremio de Mercenarios
 
 # Gremio de Mercenarios
 
+![Gremio de Mercenarios](/img/art/guild-mercenaries.png)
+
 > *No faltan bandas de mercenarios dispuestas a desafiar las calles malditas de la Ciudad en busca de fortuna. Financiados por mecenas adinerados o arriesgando su propia plata, estos aventureros buscan riquezas, reliquias y renombre entre sus ruinas.*
 >
 > *Pocos regresan, pero quienes lo hacen suelen emerger con una riqueza muy superior a la que cualquiera podría aspirar en una vida mundana, lo que garantiza que nunca falte quien ocupe el lugar de los caídos.*
@@ -122,7 +124,7 @@ Durante la campaña, las bandas del Gremio de Mercenarios podrán mejorar su bas
 
 *Construyes un pequeño patio para alojar y adiestrar a los perros de la banda. Con recintos robustos y espacio para ejercitarse, los animales se mantienen listos para la caza.*
 
-- **Cánido criado:** En el paso 6 de la secuencia posterior a la batalla puedes tirar un dado. Con un 5+, puedes reclutar 1 Perro de Caza para tu banda por 0 monedas de plata.
+- **Cánidos criados:** Lleva un registro de perreras en tu lista de banda. En el paso 6 de la secuencia posterior a la batalla, tira un dado y súmalo al registro. Luego, si el registro es de 5 o más, puedes reclutar 1 Perro de Caza para tu banda por 0 monedas de plata y reiniciar el registro a cero.
 
 ### Taller de armero de pólvora
 
@@ -141,6 +143,7 @@ Durante la campaña, las bandas del Gremio de Mercenarios podrán mejorar su bas
 *Contratas a un armero para mantener el equipo de la banda en buen estado. Se construye una pequeña fragua en la parte trasera del bastión, y día y noche se escucha el repicar de su martillo.*
 
 - **Infantería pesada:** Hasta 3 Secuaces de tu banda pueden equiparse con Armadura completa de placas.
+  Además, lleva un registro de armero en tu lista de banda. En el paso 6 de la secuencia posterior a la batalla, tira un dado y súmalo al registro. Luego, si el registro es de 10 o más, puedes añadir una armadura de Placas completas a tu alijo y reiniciar el registro a cero.
 
 ---
 

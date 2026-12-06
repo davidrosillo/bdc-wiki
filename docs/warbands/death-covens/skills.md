@@ -16,7 +16,7 @@ Once per battle, this fighter can use the following bonus action:
 
 ### Mesmeric Gaze
 
-Once per battle, when this fighter makes a Melee Attack action, it can attempt to mesmerise the defending fighter. If they do so, the commanding players each roll a dice and add their fighter's Willpower value to the score. If this fighter's total exceeds the defending fighter's total, they are mesmerised for that action. While they are mesmerised, subtract 1 from the Attacks value of their melee weapons (off-hand attacks are not affected).
+While this fighter is the defending fighter and the attacking fighter has not charged in the same activation, subtract 1 from the Attacks value of the attacking fighter's melee weapons (off-hand attacks are not affected).
 
 ### Unholy Strength
 
@@ -46,9 +46,7 @@ Subtract 1 from parry rolls made against attacks made by this fighter.
 
 ### Death March
 
-Once per battle, this fighter can use the following bonus action:
-
-- **Death March [Bonus Action]:** Until the end of the round, add 2 to the Move value of friendly Thralls who begin a move while they are within 9" of this fighter.
+You can re-roll run rolls made for friendly Skeletons while they are within 12" of this fighter.
 
 ### Rise Again
 

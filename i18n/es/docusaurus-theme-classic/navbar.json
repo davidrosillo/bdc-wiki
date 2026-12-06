@@ -26,5 +26,9 @@
   "item.label.v1.11": {
     "message": "v1.11",
     "description": "Navbar item with label v1.11"
+  },
+  "item.label.v1.20": {
+    "message": "v1.20",
+    "description": "Navbar item with label v1.20"
   }
 }

@@ -17,7 +17,7 @@ const SECTIONS = [
     title: <Translate id="home.card.scenarios.title">Scenarios</Translate>,
     desc: (
       <Translate id="home.card.scenarios.desc">
-        Deployment, battle groups, reserves, treasure, and all 7 scenarios with their Twist tables.
+        Deployment, battle groups, reserves, treasure, and all 9 scenarios with their Twist tables.
       </Translate>
     ),
     to: '/docs/scenarios',
@@ -26,7 +26,7 @@ const SECTIONS = [
     title: <Translate id="home.card.warbands.title">Warbands & Factions</Translate>,
     desc: (
       <Translate id="home.card.warbands.desc">
-        Guild Mercenaries, Verminkin, Death Covens, and The Blighted Cloister — armouries, lores, skills, and scrolls.
+        Guild Mercenaries, Verminkin, Death Covens, The Blighted Cloister, and Nachtwraiths — armouries, lores, skills, and scrolls.
       </Translate>
     ),
     to: '/docs/warbands',
@@ -48,7 +48,7 @@ export default function Home(): React.ReactElement {
       title={translate({id: 'home.meta.title', message: 'Black Death City Rules Wiki'})}
       description={translate({
         id: 'home.meta.desc',
-        message: 'Searchable digital rules reference for Black Death City (Playtest v1.11) by Sam Pearson.',
+        message: 'Searchable digital rules reference for Black Death City (Playtest v1.20) by Sam Pearson.',
       })}>
       <header className="bdc-hero">
         <img src="/img/crest.png" alt="Black Death City Crest" className="bdc-hero__crest" />
@@ -57,7 +57,7 @@ export default function Home(): React.ReactElement {
         </h1>
         <p style={{fontSize: '1.15rem', maxWidth: '640px', margin: '0 auto 1.5rem', opacity: 0.9}}>
           <Translate id="home.hero.subtitle">
-            Searchable rules reference for Black Death City by Sam Pearson — Playtest v1.11.
+            Searchable rules reference for Black Death City by Sam Pearson — Playtest v1.20.
           </Translate>
         </p>
         <div style={{display: 'flex', gap: '0.75rem', justifyContent: 'center', flexWrap: 'wrap'}}>

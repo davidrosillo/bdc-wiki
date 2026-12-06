@@ -13,14 +13,17 @@ Cada batalla en Black Death City se libra según un escenario. El escenario dete
 
 Para determinar el escenario, tira en la siguiente tabla:
 
-| d6 | Escenario |
+| 2d6 | Escenario |
 | :--- | :--- |
-| 1 | [Un encuentro mortal](./scenario-1-deadly-encounter.md) (pág. xx) |
-| 2 | [Destellos en la oscuridad](./scenario-2-glimmers-in-the-dark.md) (pág. xx) |
-| 3 | [Sin cuartel](./scenario-3-no-quarter.md) (pág. xx) |
-| 4 | [La capilla](./scenario-4-the-chapel.md) (pág. xx) |
-| 5 | [El hallazgo](./scenario-5-the-find.md) (pág. xx) |
-| 6 | Tira un dado:<br />1-3: [La calle de la muerte](./scenario-6-street-of-death.md) (pág. xx)<br />4-6: [Salones en ruinas](./scenario-7-ruined-halls.md) (pág. xx) |
+| 2-3 | [Escenario VIII: Quemar a la bruja](./scenario-8-burn-the-witch.md) (pág. xx) |
+| 4 | [Escenario VI: La calle de la muerte](./scenario-6-street-of-death.md) (pág. xx) |
+| 5 | [Escenario IV: La capilla](./scenario-4-the-chapel.md) (pág. xx) |
+| 6 | [Escenario II: Destellos en la oscuridad](./scenario-2-glimmers-in-the-dark.md) (pág. xx) |
+| 7 | [Escenario I: Un encuentro mortal](./scenario-1-deadly-encounter.md) (pág. xx) |
+| 8 | [Escenario III: Sin cuartel](./scenario-3-no-quarter.md) (pág. xx) |
+| 9 | [Escenario V: El hallazgo](./scenario-5-the-find.md) (pág. xx) |
+| 10 | [Escenario VII: Salones en ruinas](./scenario-7-ruined-halls.md) (pág. xx) |
+| 11-12 | [Escenario IX: Rumores de reliquias](./scenario-9-rumours-of-relics.md) (pág. xx) |
 
 ## Grupos de batalla
 
@@ -40,7 +43,7 @@ Los refuerzos llegan en el paso de Inicio de ronda. El jugador con la prioridad 
 
 | d6 | Tabla de refuerzos |
 | :--- | :--- |
-| 1-2 | **Ni rastro, ni sonido:** El guerrero no llega esta ronda. Realiza otra tirada de refuerzos para él en la siguiente ronda. |
+| 1-2 | **Retrasado:** El guerrero no llega esta ronda. Llega automáticamente en la siguiente ronda usando el resultado de «Llegada» indicado más abajo. |
 | 3-5 | **Llegada:** Despliega al guerrero a 3" o menos en horizontal de un borde del campo de batalla conectado a su punto de entrada y a más de 6" de todos los guerreros enemigos. |
 | 6 | **Flanqueo:** Despliega al guerrero en cualquier lugar del campo de batalla completamente dentro de 3" de un borde del campo de batalla y a más de 6" de todos los guerreros enemigos. |
 
@@ -56,7 +59,7 @@ Cuando un guerrero recoge un tesoro, retira el marcador de tesoro del campo de b
 
 Los guerreros solo pueden llevar 1 pieza de tesoro a la vez.
 
-Los siguientes guerreros no pueden recoger ni llevar tesoro: Bestias, Esclavos.
+Las Bestias no pueden recoger ni llevar tesoro.
 
 ### Soltar tesoro
 

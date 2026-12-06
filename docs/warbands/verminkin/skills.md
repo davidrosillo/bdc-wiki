@@ -24,7 +24,7 @@ Once per battle, this fighter can use the following bonus action:
 
 ### Too Cunning to Die
 
-Each time you roll on the Injury table for this fighter, you can roll twice and pick either result.
+Each time you make an injury roll for this fighter, roll twice and pick either result.
 
 ### Master of Dark Science
 
@@ -42,7 +42,7 @@ If this fighter starts the battle in reserve, when it is set up on the battlefie
 
 ### Impetuous
 
-The first time this fighter makes a Move in battle, it can move an additional d6".
+You can re-roll charge rolls made for this fighter.
 
 ### Wall Scrambler
 

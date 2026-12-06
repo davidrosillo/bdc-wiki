@@ -93,9 +93,9 @@ Puedes repetir las tiradas de refuerzos realizadas para este guerrero.
 ### 21-22 - Anillo de rosas
 *Objeto, Reliquia, 25 de plata*
 
-*Hecho de plata moldeada con forma de pétalos de rosa, este anillo es un talismán capaz de mantener a raya la Peste Negra.*
+*Hecho de plata moldeada con forma de pétalos de rosa, este anillo es un talismán capaz de mantener a raya la Putrefacción Negra.*
 
-Este guerrero no puede quedar envenenado. Además, en el paso 7 de cada secuencia posterior a la batalla, puedes retirar 1 nivel de Peste Negra de este guerrero.
+Este guerrero no puede quedar envenenado. Además, en el paso 7 de cada secuencia posterior a la batalla, puedes retirar 1 nivel de Putrefacción Negra de este guerrero.
 
 ### 23-24 - Ojo del peregrino
 *Objeto, Reliquia, 25 de plata*
@@ -177,7 +177,7 @@ Cada vez que este guerrero realice un ataque a distancia o un ataque cuerpo a cu
 
 *Se dice que alberga los restos de un tritón real en su interior; esta carcasa dorada está imbuida de poderosas magias.*
 
-Solo los Magos y Sacerdotes pueden equiparse con este objeto.
+Solo los Hechiceros y Sacerdotes pueden equiparse con este objeto.
 
 Una vez por batalla, cuando este guerrero realice una Acción arcana para lanzar un hechizo, puede usar el Tritón dorado. Si lo hace, se considera que ha canalizado poder.
 
@@ -376,5 +376,5 @@ Por ejemplo, si sacas un 3 y luego un 1 en la tabla «Hojas de los Santos», la 
 | 2 | La Maldita | Tiene el rasgo de arma Veneno. | Segadora | Aumenta el valor de Ataques a 4. |
 | 3 | La Impía | Mejora en 1 el valor de Penetración. | Gran Hoja | - Tiene los rasgos de arma A dos manos y Aparatosa.<br/>- Aumenta en 1 los valores de Daño y Daño crítico. |
 | 4 | La Frenética | **Regla especial:** Frenética: Suma 3 a las tiradas de carga de los guerreros equipados con esta arma. | Blasfemia | Aumenta en 1 el valor de Daño crítico. |
-| 5 | La Velada | **Regla especial:** Velada: Resta 1 a las tiradas de ataque cuerpo a cuerpo cuyo objetivo sea un guerrero equipado con esta arma. | Matabrujas | **Regla especial:** Matabrujas: Puedes repetir las tiradas de ataque de 1 natural en ataques cuyo objetivo sea un Mago o Sacerdote. |
-| 6 | La Forjada en Plaga | **Regla especial:** Forjada en Plaga: Al realizar tiradas de heridas para un guerrero abatido con esta arma, gana 1 nivel de Peste Negra además de la tirada de heridas. | Bebedora de Almas | **Regla especial:** Bebedora de Almas: Cada vez que un ataque realizado con esta arma logre un impacto crítico, el guerrero equipado con esta arma cura 1 de Vida. |
+| 5 | La Velada | **Regla especial:** Velada: Resta 1 a las tiradas de ataque cuerpo a cuerpo cuyo objetivo sea un guerrero equipado con esta arma. | Matabrujas | **Regla especial:** Matabrujas: Puedes repetir las tiradas de ataque de 1 natural en ataques cuyo objetivo sea un Hechicero o Sacerdote. |
+| 6 | La Forjada en Plaga | **Regla especial:** Forjada en Plaga: Al realizar tiradas de heridas para un guerrero abatido con esta arma, gana 1 nivel de Putrefacción Negra además de la tirada de heridas. | Bebedora de Almas | **Regla especial:** Bebedora de Almas: Cada vez que un ataque realizado con esta arma logre un impacto crítico, el guerrero equipado con esta arma cura 1 de Vida. |

@@ -36,7 +36,7 @@ This weapon uses the Flame template (pg xx).
 ### Guard
 *(1 miss can parry a hit)*
 
-When a fighter makes a parry, instead of using a hit they can use a missed attack roll from this weapon. They can do this once each melee attack.
+Each time this weapon is used in a melee attack, 1 miss from this weapon can be used to parry a hit, (but not a critical hit).
 
 ### Heavy
 *(Move or Attack)*

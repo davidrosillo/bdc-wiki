@@ -38,5 +38,9 @@
   "sidebar.rulesSidebar.category.Chapter 5 - Campaigns": {
     "message": "Capítulo 5 - Campañas",
     "description": "The label for category 'Chapter 5 - Campaigns' in sidebar 'rulesSidebar'"
+  },
+  "sidebar.rulesSidebar.category.Nachtwraiths": {
+    "message": "Nachtwraiths",
+    "description": "The label for category 'Nachtwraiths' in sidebar 'rulesSidebar'"
   }
 }

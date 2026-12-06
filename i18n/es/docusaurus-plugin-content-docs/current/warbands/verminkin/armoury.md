@@ -24,6 +24,7 @@ sidebar_position: 2
 
 | Objeto | Coste |
 | :--- | :---: |
+| Bombas orbe | 32p |
 | Honda | 12p |
 | Estrellas arrojadizas | 10p |
 
@@ -31,8 +32,10 @@ sidebar_position: 2
 
 | Objeto | Coste |
 | :--- | :---: |
+| Estandarte de clan | 15p |
 | Máscara de gas | 10p |
 | Gancho de escalada | 5p |
+| Red | 30p |
 | Escudo | 10p |
 | Bomba de humo | 20p |
 
@@ -43,7 +46,7 @@ sidebar_position: 2
 | Objeto | Coste |
 | :--- | :---: |
 | Alabarda hechizada | 48p |
-| Hoja envenenada | 20p |
+| Hoja envenenada | 25p |
 
 **Armas a distancia**
 
@@ -56,15 +59,34 @@ sidebar_position: 2
 
 | Objeto | Coste |
 | :--- | :---: |
+| Coraza | 20p |
 | Armadura completa | 40p |
 
 **Objetos**
 
 | Objeto | Coste |
 | :--- | :---: |
-| Estandarte de clan | 25p |
 | Rata bomba | 25p |
-| Red | 30p |
+
+### Lista de asesino
+
+**Armas cuerpo a cuerpo**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Hoja envenenada | 25p |
+
+**Armas a distancia**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Estrellas arrojadizas hechizadas | 20p |
+
+**Objetos**
+
+| Objeto | Coste |
+| :--- | :---: |
+| Rata bomba | 25p |
 
 ### Lista de artefacto
 
@@ -75,14 +97,14 @@ sidebar_position: 2
 | Daga / Daga de puño | 10p |
 | Mangual pesado | 38p |
 | Garra de hierro | 12p |
+| Espada | 18p |
 
 **Armas a distancia**
 
 | Objeto | Coste |
 | :--- | :---: |
 | Cañón de arco eléctrico | 90p |
-| Lanzallamas portátil | 50p |
-| Bombas orbe | 32p |
+| Lanzallamas portátil | 40p |
 
 **Objetos**
 
@@ -104,7 +126,7 @@ sidebar_position: 2
 | :--- | :---: |
 | Cañón de arco eléctrico | 90p |
 | Lanzacohetes | 75p |
-| Lanzallamas portátil | 50p |
+| Lanzallamas portátil | 40p |
 | Rifle largo | 70p |
 
 **Objetos**
@@ -146,6 +168,7 @@ Puedes usar cualquier arma para representar el Arma hechizada.
 | Objeto | Coste |
 | :--- | :---: |
 | Hoja de Rata Mutante | 36p |
+| Taladro de chispa | 62p |
 | Puños potenciados por chispa | 60p |
 
 **Armas a distancia**
@@ -154,7 +177,7 @@ Puedes usar cualquier arma para representar el Arma hechizada.
 | :--- | :---: |
 | Ametralladora pesada | 110p |
 | Lanzador de orbes | 100p |
-| Lanzallamas portátil | 50p |
+| Lanzallamas portátil | 40p |
 
 **Armaduras**
 
@@ -181,7 +204,7 @@ Puedes usar cualquier arma para representar el Arma hechizada.
 | Garra de hierro | 4 | - | 1 | 1 | Mano torpe | 12p |
 | Mordisco infecto | 4 | - | 1 | 1 | Arma natural, Veneno | - |
 | Garra descomunal | 3 | - | 2 | d3+1 | Contundente, Arma natural | - |
-| Hoja envenenada | 3 | -1 | 1 | d3 | Guardia, Mano torpe, Veneno | 20p |
+| Hoja envenenada | 3 | -1 | 1 | d3 | Guardia, Mano torpe, Veneno | 25p |
 | Hoja de Rata Mutante | 3 | -1 | 2 | d3+1 | Mano torpe | 36p |
 | Taladro de chispa | 3 | -3 | 1 | d3+1 | Arcana, A dos manos | 62p |
 | Puños potenciados por chispa | 3 | -2 | 2 | d3+1 | Arcana, Contundente, A dos manos | 60p |
@@ -214,7 +237,7 @@ Consulta las reglas completas en las Reglas básicas.
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | Cañón de arco eléctrico | 18" | 6 | - | 1 | d3 | Arcana, Pesada, Encasquillamiento, Rara 0-1, A dos manos, Descarga | 90p |
 | Pistola de pólvora negra | 12" | 1 | -1 | 2 | d6+1 | Encasquillamiento, Recarga | 18p |
-| Lanzallamas portátil | Llamas | 1 | - | d3+1 | - | Llamas, Un solo uso, Rara 0-2, Miedo | 50p |
+| Lanzallamas portátil | Llamas | 1 | - | d3+1 | - | Llamas, Un solo uso, Rara 0-2, Miedo | 40p |
 | Ametralladora pesada | 16" | 3 | -1 | 2 | d6+1 | Pesada, Encasquillamiento, Rara 0-1, A dos manos, Descarga | 110p |
 | Rifle largo | 30" | 1 | -2 | 2 | d6+2 | Pesada, Encasquillamiento, A dos manos | 70p |
 | Bombas orbe | 8" | 1 | - | d3+1 | - | Explosión, Un solo uso, Rara 0-5 | 32p |
@@ -223,6 +246,7 @@ Consulta las reglas completas en las Reglas básicas.
 | Lanzacohetes | 30" | 1 | -1 | d6+1 | - | Explosión, Pesada, Encasquillamiento, Un solo uso, Rara 0-1, A dos manos | 75p |
 | Honda | 16" | 1 | - | 1 | d3 | - | 12p |
 | Estrellas arrojadizas | 8" | 1 | - | 1 | d3 | Veneno | 10p |
+| Estrellas arrojadizas hechizadas | 8" | 1 | - | 1 | d3 | Arcana, Veneno | 20p |
 
 ### Recordatorios de rasgos de arma (a distancia)
 
@@ -246,6 +270,10 @@ Consulta las reglas completas en las Reglas básicas.
 ---
 
 ## Armería de las Alimañas - Armaduras y objetos
+
+### Coraza
+
+*Valor de Armadura 5+, 20 de plata*
 
 ### Blindaje pesado
 
@@ -285,7 +313,7 @@ Si la Rata Gigante es abatida y la bomba aún no ha detonado, tira un dado como 
 
 ### Estandarte de clan
 
-*Objeto sostenido, Raro: 0-1, 25 de plata*
+*Objeto sostenido, Raro: 0-1, 15 de plata*
 
 Mientras este guerrero esté en el campo de batalla, puedes repetir los chequeos de huida.
 

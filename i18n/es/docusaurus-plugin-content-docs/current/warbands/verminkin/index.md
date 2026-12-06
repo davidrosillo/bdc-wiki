@@ -4,6 +4,8 @@ sidebar_position: 1
 
 # Las Alimañas
 
+![Las Alimañas](/img/art/verminkin.png)
+
 Muy por debajo de la Ciudad se extiende un laberinto de túneles y viejas cloacas que constituye el dominio de las Alimañas. Son una raza de insidiosos hombres rata, retorcidos desde hace tiempo por las oscuras hechicerías que emanan de la sima del vacío que yace abajo. La destrucción de la Ciudad las ha envalentonado para emerger al fin, pululando por las calles de la superficie para reclamar su parte.
 
 Criaturas de emboscada y engaño, las Alimañas prefieren operar desde las sombras, aguardando con ojos escrutadores hasta que sus enemigos les dan la espalda antes de atacar.
@@ -78,7 +80,7 @@ Situada cerca del antiguo distrito del mercado de la Ciudad, esta torre en ruina
 
 **Reglas especiales**
 
-- **Correr por los tejados:** Durante el despliegue, si el escenario te indica que despliegues guerreros cerca de un punto de entrada (por ejemplo, completamente a 6" o menos de un punto de entrada), puedes elegir hasta d3 de esos guerreros para desplegarlos en los tejados en su lugar. Si lo haces, estos guerreros pueden desplegarse en cualquier punto del campo de batalla que esté completamente a 12" o menos horizontalmente del centro del campo de batalla, a más de 9" de todos los guerreros enemigos y a 3" o más verticalmente por encima del suelo del campo de batalla.
+- **Correr por los tejados:** Cada vez que un guerrero amigo obtenga el resultado «Flanquear» en la tabla de refuerzos, puedes desplegar al guerrero en cualquier lugar del campo de batalla que esté a 3" o más verticalmente por encima del suelo del campo de batalla y a más de 6" de todos los guerreros enemigos.
 
 ### Taller Destartalado
 
@@ -97,7 +99,7 @@ Cada noche, los guerreros de la madriguera fortificada se reúnen para ver a sus
 
 - **Pozos de combate:** En el paso 6 de la secuencia posterior a la batalla, puedes elegir 2 guerreros amigos Campeones o Secuaces que no hayan sido abatidos en la batalla para luchar en los pozos. Resuelve el combate del siguiente modo:
 
-  Elige 1 de los guerreros para controlarlo tú y deja que tu oponente controle al otro. Los 2 guerreros se colocan trabados en combate cuerpo a cuerpo. Haced una tirada enfrentada y empezad a alternar acciones de ataque cuerpo a cuerpo comenzando por el ganador. Los guerreros no pueden realizar ninguna otra acción ni movimiento. Alternad acciones de ataque cuerpo a cuerpo hasta que 1 guerrero sea abatido. Ese guerrero sufre una herida de la forma habitual. El otro guerrero es el vencedor y gana 10 de experiencia adicional.
+  Elige 1 de los guerreros para controlarlo tú y deja que tu oponente controle al otro. Los 2 guerreros se colocan trabados en combate cuerpo a cuerpo. Haced una tirada enfrentada y empezad a alternar acciones de ataque cuerpo a cuerpo comenzando por el ganador. Los guerreros no pueden realizar ninguna otra acción (incluidas acciones adicionales) ni movimiento. Alternad acciones de ataque cuerpo a cuerpo hasta que 1 guerrero sea abatido. Ese guerrero sufre una herida de la forma habitual. El otro guerrero es el vencedor y gana 10 de experiencia adicional.
 
 ---
 
@@ -115,7 +117,7 @@ Capturas a un asesino rival, que es encadenado en la mazmorra bajo tu bastión y
 
 Ordenas a tus subordinados construir corrales bajo el bastión, donde se crían y mantienen ratas gigantes en gran número. Las crías pronto están listas para unirse a la banda.
 
-- **Rata criada:** En el paso 6 de la secuencia posterior a la batalla, puedes tirar un dado. Con un 5+, puedes reclutar 1 Rata Gigante para tu banda por 0 de plata.
+- **Rata criada:** Lleva un registro de cría en tu lista de banda. En el paso 6 de la secuencia posterior a la batalla, tira un dado y súmalo al registro. Luego, si el registro es de 5 o más, puedes reclutar 1 Rata Gigante para tu banda por 0 de plata y reiniciar el registro a cero.
 
 ### Guarida de Brujo
 
@@ -127,9 +129,10 @@ Construyes una segunda guarida de brujo que te permite traer a otro a tu dominio
 
 Un Vidente de la Chispa trastornado, conocido por realizar extraños experimentos con Ratas Mutantes, es capturado por tu banda. Suplica clemencia y promete «mejorar» a tus propias criaturas, siempre que se le suministren los materiales necesarios...
 
-- **Coser y empalmar:** En el paso 6 de la secuencia posterior a la batalla, por cada guerrero amigo que no sea Bestia que haya muerto en la misma secuencia posterior a la batalla puedes elegir 1 de las siguientes opciones:
-  - **Miembros cosidos:** Elige una Rata Mutante amiga y elimina una herida de ella (temporal o permanente).
-  - **Cerebros empalmados:** Elige una Rata Mutante amiga; gana 5 de experiencia adicional.
+- **Coser y empalmar:** Cada vez que un guerrero amigo que no sea Bestia resulte «muerto» en la secuencia posterior a la batalla, puedes elegir 1 de las siguientes opciones:
+  - **Órganos de repuesto:** En el paso 2 de la misma secuencia posterior a la batalla, al hacer una tirada de herida para una Rata Mutante amiga, tira dos veces y elige cualquiera de los resultados.
+  - **Miembros cosidos:** En el paso 6 de la misma secuencia posterior a la batalla, elige una Rata Mutante amiga y elimina una herida de ella (temporal o permanente).
+  - **Cerebros empalmados:** En el paso 3 de la misma secuencia posterior a la batalla, elige una Rata Mutante amiga; gana 5 de experiencia adicional.
 
 ### Pasarelas de Tejados
 
@@ -137,11 +140,12 @@ Tus Alimañas construyen una red de vigas de madera, puentes de cuerda y barras 
 
 - **Rastrear la Ciudad:** En cada secuencia posterior a la batalla, ganas 1 repetición de exploración.
 
-### Guarida de Contrabandistas
+### Armero de chatarrería
 
-Expandís vuestra red de ladrones y contrabandistas por toda la Ciudad, estableciendo una guarida oculta donde se compran y venden bienes robados y mercancías ilícitas. En poco tiempo, toda clase de curiosos tesoros empiezan a llegar a vuestras manos.
+Una montaña de chatarra y metal viejo se apila junto a tu bastión. Pones a tus alimañas a trabajar forjando armaduras para que tus guerreros las vistan en batalla.
 
-- **Mercancías del mercado negro:** En el paso 6 de la secuencia posterior a la batalla, tira un dado. Con un 4+, puedes tirar una vez en la tabla de Curiosidades.
+- **Alimañas acorazadas:** Hasta 3 Secuaces de tu banda pueden equiparse con armadura de Coraza.
+  Además, lleva un registro de armero en tu lista de banda. En el paso 6 de la secuencia posterior a la batalla, tira un dado y súmalo al registro. Luego, si el registro es de 5 o más, puedes añadir una Coraza a tu alijo y reiniciar el registro a cero.
 
 ---
 
@@ -154,7 +158,7 @@ Expandís vuestra red de ladrones y contrabandistas por toda la Ciudad, establec
 | Sacerdote de la Viruela | 170p |
 | Asesino Colmillo Nocturno | 140p |
 | Señor de la Guerra Colmillo de Hierro | 135p |
-| Vidente de la Chispa | 130p |
+| Vidente de la Chispa | 125p |
 
 ### Campeones (0-3)
 
@@ -162,9 +166,9 @@ Expandís vuestra red de ladrones y contrabandistas por toda la Ciudad, establec
 | :--- | :---: |
 | 0-1 Brujo Alimaña | 125p |
 | 0-1 Aprendiz de Sacerdote de la Viruela | 125p |
-| Aprendiz de Asesino | 90p |
+| Aprendiz de Asesino | 95p |
 | Campeón Alimaña | 95p |
-| 0-2 Aprendiz de Vidente de la Chispa | 85p |
+| 0-2 Aprendiz de Vidente de la Chispa | 80p |
 
 ### Secuaces (5+)
 

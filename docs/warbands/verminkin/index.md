@@ -4,6 +4,8 @@ sidebar_position: 1
 
 # Verminkin
 
+![Verminkin](/img/art/verminkin.png)
+
 Deep below the City lies a labyrinth of tunnels and old sewers that is the domain of the Verminkin. They are a race of insidious rat-men, long twisted by the dark sorceries that rise from the void-chasm below. The City's destruction has emboldened them to emerge at last, swarming onto the streets above to stake their claim.
 
 Creatures of ambush and deception, Verminkin prefer to operate from the shadows, waiting with prying eyes until their enemies' backs are turned before they strike.
@@ -78,7 +80,7 @@ Situated near the City's old market district, this ruined tower is now only acce
 
 **Special Rules**
 
-- **Run the Roofs:** During deployment, if the scenario instructs you to set up fighters near an entry point (for example, wholly within 6" of an entry point) you can pick up to d3 of those fighters to instead be set up on the roofs. If you do so, these fighters can be set up anywhere on the battlefield that is wholly within 12" horizontally of the centre of the battlefield, is more than 9" from all enemy fighters, and is 3" or more vertically above the battlefield floor.
+- **Run the Roofs:** Each time a friendly fighter gets the 'Outflank' result on the reinforcement table, you can set up the fighter anywhere on the battlefield that is 3" or more vertically above the battlefield floor and more than 6" from all enemy fighters.
 
 ### Rickety Workshop
 
@@ -97,7 +99,7 @@ Each night, the warriors of the fortified warren gather to watch their kin battl
 
 - **Fighting Pits:** In step 6 of the aftermath sequence, you can pick 2 friendly Champion or Henchmen fighters that were not taken down in the battle to fight in the pits. Resolve the fight as follows:
 
-  Pick 1 of the fighters to command and let your opponent command the other. The 2 fighters are placed engaged in melee. Roll off and start alternating melee attack actions starting with the winner. The fighters cannot make any other actions or moves. Alternate making melee attack actions until 1 fighter is taken down. That fighter suffers an injury as normal. The other fighter is the winner and earns 10 bonus experience.
+  Pick 1 of the fighters to command and let your opponent command the other. The 2 fighters are placed engaged in melee. Roll off and start alternating melee attack actions starting with the winner. The fighters cannot make any other actions, (including bonus actions), or moves. Alternate making melee attack actions until 1 fighter is taken down. That fighter suffers an injury as normal. The other fighter is the winner and earns 10 bonus experience.
 
 ---
 
@@ -115,7 +117,7 @@ You take captive a rival assassin, who is shackled in the dungeon beneath your s
 
 You order your underlings to construct pens beneath the stronghold, where giant rats are kept and bred in great numbers. The young are soon ready to join the warband.
 
-- **Raised Rat:** In step 6 of the aftermath sequence, you can roll a dice. On a 5+, you can recruit 1 Giant Rat to your warband for 0 silver.
+- **Raised Rat:** Keep a breeding tally on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to the tally. Then, if the tally is 5 or more, you can recruit 1 Giant Rat to your warband for 0 silver and reset the tally to zero.
 
 ### Warlock's Den
 
@@ -125,11 +127,12 @@ You construct a second warlock's den enabling you to bring another to your domai
 
 ### Splicer
 
-A deranged Sparkseer, known for conducting strange experiments upon Rat Mutants, is taken captive by your warband. They beg for mercy and promise to "enhance" your own creatures, provided they are supplied with the necessary materials...
+A deranged Sparkseer, known for conducting strange experiments upon Rat-Mutants, is taken captive by your warband. They beg for mercy and promise to "enhance" your own creatures, provided they are supplied with the necessary materials...
 
-- **Stitch and Splice:** In step 6 of the aftermath sequence, for each friendly non-Beast fighter that was killed in the same aftermath sequence you can pick 1 of the following:
-  - **Stitched-limbs:** Pick a friendly Rat Mutant, remove an injury from it (temporary or permanent).
-  - **Spliced-brains:** Pick a friendly Rat Mutant, it earns 5 bonus experience.
+- **Stitch and Splice:** Each time a friendly non-Beast fighter is 'killed' in the aftermath sequence you can pick 1 of the following:
+  - **Spare Organs:** In step 2 of the same aftermath sequence, when making an injury roll for a friendly Rat-Mutant, roll twice and pick either result.
+  - **Stitched-limbs:** In step 6 of the same aftermath sequence, pick a friendly Rat-Mutant and remove an injury from it (temporary or permanent).
+  - **Spliced-brains:** In step 3 of the same aftermath sequence, pick a friendly Rat-Mutant, it earns 5 bonus experience.
 
 ### Rooftop Ratways
 
@@ -137,11 +140,12 @@ Your Verminkin construct a network of wooden beams, rope bridges and iron bars b
 
 - **Scour the City:** Each aftermath sequence, you gain 1 exploration re-roll.
 
-### Smuggler's Den
+### Scrap-heap Armourer
 
-You expand your network of thieves and smugglers throughout the City, establishing a hidden den where stolen goods and illicit wares are bought and sold. Before long, all manner of curious treasures begin to find their way into your possession.
+A mass of junk and scrap metal is piled up by the side of your stronghold. You set your verminkin to work fashioning armour for your warriors to wear in battle.
 
-- **Black Market Wares:** In step 6 of the aftermath sequence, roll a dice. On a 4+, you can roll once on the Curiosity table.
+- **Armoured Vermin:** Up to 3 Henchmen in your warband can be equipped with Cuirass Armour.
+  In addition, keep an armourer tally on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to the tally. Then, if the tally is 5 or more, you can add a Cuirass to your stash and reset the tally to zero.
 
 ---
 
@@ -154,7 +158,7 @@ You expand your network of thieves and smugglers throughout the City, establishi
 | Pox Priest | 170s |
 | Nightfang Assassin | 140s |
 | Ironfang Warlord | 135s |
-| Sparkseer | 130s |
+| Sparkseer | 125s |
 
 ### Champions (0-3)
 
@@ -162,9 +166,9 @@ You expand your network of thieves and smugglers throughout the City, establishi
 | :--- | :---: |
 | 0-1 Verminkin Warlock | 125s |
 | 0-1 Pox Priest's Apprentice | 125s |
-| Assassin's Apprentice | 90s |
+| Assassin's Apprentice | 95s |
 | Verminkin Champion | 95s |
-| 0-2 Sparkseer's Apprentice | 85s |
+| 0-2 Sparkseer's Apprentice | 80s |
 
 ### Henchmen (5+)
 
@@ -176,7 +180,7 @@ You expand your network of thieves and smugglers throughout the City, establishi
 
 | Fighter | Cost |
 | :--- | :---: |
-| Rat Mutant | 105s |
+| Rat-Mutant | 105s |
 | 0-1 Rolling-Contraption | 150s |
 
 ### Beasts (0-3)

@@ -13,14 +13,17 @@ Every battle in Black Death City is fought out according to a scenario. The scen
 
 To determine the scenario, roll on the table below:
 
-| d6 | Scenario |
+| 2d6 | Scenario |
 | :--- | :--- |
-| 1 | [A Deadly Encounter](./scenario-1-deadly-encounter.md) (pg xx) |
-| 2 | [Glimmers in the Dark](./scenario-2-glimmers-in-the-dark.md) (pg xx) |
-| 3 | [No Quarter](./scenario-3-no-quarter.md) (pg xx) |
-| 4 | [The Chapel](./scenario-4-the-chapel.md) (pg xx) |
-| 5 | [The Find](./scenario-5-the-find.md) (pg xx) |
-| 6 | Roll a dice:<br />1-3: [Street of Death](./scenario-6-street-of-death.md) (pg xx)<br />4-6: [Ruined Halls](./scenario-7-ruined-halls.md) (pg xx) |
+| 2-3 | [Scenario VIII: Burn the Witch](./scenario-8-burn-the-witch.md) (pg xx) |
+| 4 | [Scenario VI: Street of Death](./scenario-6-street-of-death.md) (pg xx) |
+| 5 | [Scenario IV: The Chapel](./scenario-4-the-chapel.md) (pg xx) |
+| 6 | [Scenario II: Glimmers in the Dark](./scenario-2-glimmers-in-the-dark.md) (pg xx) |
+| 7 | [Scenario I: A Deadly Encounter](./scenario-1-deadly-encounter.md) (pg xx) |
+| 8 | [Scenario III: No Quarter](./scenario-3-no-quarter.md) (pg xx) |
+| 9 | [Scenario V: The Find](./scenario-5-the-find.md) (pg xx) |
+| 10 | [Scenario VII: Ruined Halls](./scenario-7-ruined-halls.md) (pg xx) |
+| 11-12 | [Scenario IX: Rumours of Relics](./scenario-9-rumours-of-relics.md) (pg xx) |
 
 ## Battle Groups
 
@@ -40,7 +43,7 @@ Reinforcements arrive in the Start of Round Step. The player with priority picks
 
 | d6 | Reinforcements Table |
 | :--- | :--- |
-| 1-2 | **No Sight, No Sound:** The fighter does not arrive this round. Make another reinforcement roll for them next round. |
+| 1-2 | **Delayed:** The fighter does not arrive this round. They automatically arrive next round using the 'Arrival' result below. |
 | 3-5 | **Arrival:** Set up the fighter within 3" horizontally of a battlefield edge connected to their entry point and more than 6" from all enemy fighters. |
 | 6 | **Outflank:** Set up the fighter anywhere on the battlefield wholly within 3" of a battlefield edge more than 6" from all enemy fighters. |
 
@@ -56,7 +59,7 @@ When a fighter picks up treasure, remove the treasure token from the battlefield
 
 Fighters can only hold 1 piece of treasure at a time.
 
-The following fighters cannot pick up or hold treasure: Beasts, Thralls.
+Beasts cannot pick up or hold treasure.
 
 ### Dropping Treasure
 

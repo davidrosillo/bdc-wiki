@@ -24,6 +24,7 @@ sidebar_position: 2
 
 | Item | Cost |
 | :--- | :---: |
+| Orb Bombs | 32s |
 | Sling | 12s |
 | Throwing Stars | 10s |
 
@@ -31,8 +32,10 @@ sidebar_position: 2
 
 | Item | Cost |
 | :--- | :---: |
+| Clan Banner | 15s |
 | Gas Mask | 10s |
 | Grappling Hook | 5s |
+| Net | 30s |
 | Shield | 10s |
 | Smoke Bomb | 20s |
 
@@ -43,7 +46,7 @@ sidebar_position: 2
 | Item | Cost |
 | :--- | :---: |
 | Ensorcelled Halberd | 48s |
-| Poison Blade | 20s |
+| Poison Blade | 25s |
 
 **Ranged Weapons**
 
@@ -56,15 +59,34 @@ sidebar_position: 2
 
 | Item | Cost |
 | :--- | :---: |
+| Cuirass | 20s |
 | Full-plate | 40s |
 
 **Items**
 
 | Item | Cost |
 | :--- | :---: |
-| Clan Banner | 25s |
 | Bomb Rat | 25s |
-| Net | 30s |
+
+### Assassin List
+
+**Melee Weapons**
+
+| Item | Cost |
+| :--- | :---: |
+| Poison Blade | 25s |
+
+**Ranged Weapons**
+
+| Item | Cost |
+| :--- | :---: |
+| Ensorcelled Throwing Stars | 20s |
+
+**Items**
+
+| Item | Cost |
+| :--- | :---: |
+| Bomb Rat | 25s |
 
 ### Contraption List
 
@@ -75,14 +97,14 @@ sidebar_position: 2
 | Dagger/Punch Dagger | 10s |
 | Heavy-Flail | 38s |
 | Iron Claw | 12s |
+| Sword | 18s |
 
 **Ranged Weapons**
 
 | Item | Cost |
 | :--- | :---: |
 | Arc-Lightning Gun | 90s |
-| Flame-Canister | 50s |
-| Orb Bombs | 32s |
+| Flame-Canister | 40s |
 
 **Items**
 
@@ -104,7 +126,7 @@ sidebar_position: 2
 | :--- | :---: |
 | Arc-Lightning Gun | 90s |
 | Rocket Launcher | 75s |
-| Flame-Canister | 50s |
+| Flame-Canister | 40s |
 | Long Rifle | 70s |
 
 **Items**
@@ -146,6 +168,7 @@ You can use any weapon to represent the Ensorcelled Weapon.
 | Item | Cost |
 | :--- | :---: |
 | Rat-Mutant Blade | 36s |
+| Spark-Drill | 62s |
 | Spark-Powered Fists | 60s |
 
 **Ranged Weapons**
@@ -154,7 +177,7 @@ You can use any weapon to represent the Ensorcelled Weapon.
 | :--- | :---: |
 | Heavy Gatling Gun | 110s |
 | Orb Launcher | 100s |
-| Flame-Canister | 50s |
+| Flame-Canister | 40s |
 
 **Armour**
 
@@ -181,7 +204,7 @@ You can use any weapon to represent the Ensorcelled Weapon.
 | Iron Claw | 4 | - | 1 | 1 | Off-hand | 12s |
 | Nasty Bite | 4 | - | 1 | 1 | Natural Weapon, Poison | - |
 | Oversized Claw | 3 | - | 2 | d3+1 | Bludgeon, Natural Weapon | - |
-| Poison Blade | 3 | -1 | 1 | d3 | Guard, Off-hand, Poison | 20s |
+| Poison Blade | 3 | -1 | 1 | d3 | Guard, Off-hand, Poison | 25s |
 | Rat-Mutant Blade | 3 | -1 | 2 | d3+1 | Off-hand | 36s |
 | Spark-Drill | 3 | -3 | 1 | d3+1 | Arcane, Two-handed | 62s |
 | Spark-Powered Fists | 3 | -2 | 2 | d3+1 | Arcane, Bludgeon, Two-handed | 60s |
@@ -214,7 +237,7 @@ See the full rules in the Core Rules.
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | Arc-Lightning Gun | 18" | 6 | - | 1 | d3 | Arcane, Heavy, Misfire, Rare 0-1, Two-handed, Volley | 90s |
 | Blackpowder Pistol | 12" | 1 | -1 | 2 | d6+1 | Misfire, Reload | 18s |
-| Flame-Canister | Flame | 1 | - | d3+1 | - | Flame, One-use, Rare 0-2, Scare | 50s |
+| Flame-Canister | Flame | 1 | - | d3+1 | - | Flame, One-use, Rare 0-2, Scare | 40s |
 | Heavy Gatling Gun | 16" | 3 | -1 | 2 | d6+1 | Heavy, Misfire, Rare 0-1, Two-handed, Volley | 110s |
 | Long Rifle | 30" | 1 | -2 | 2 | d6+2 | Heavy, Misfire, Two-handed | 70s |
 | Orb Bombs | 8" | 1 | - | d3+1 | - | Blast, One-use, Rare 0-5 | 32s |
@@ -223,6 +246,7 @@ See the full rules in the Core Rules.
 | Rocket Launcher | 30" | 1 | -1 | d6+1 | - | Blast, Heavy, Misfire, One-use, Rare 0-1, Two-handed | 75s |
 | Sling | 16" | 1 | - | 1 | d3 | - | 12s |
 | Throwing Stars | 8" | 1 | - | 1 | d3 | Poison | 10s |
+| Ensorcelled Throwing Stars | 8" | 1 | - | 1 | d3 | Arcane, Poison | 20s |
 
 ### Weapon Trait Reminders (Ranged)
 
@@ -246,6 +270,10 @@ See the full rules in the Core Rules.
 ---
 
 ## Verminkin Armoury - Armour & Items
+
+### Cuirass
+
+*Armour value 5+, 20 silver*
 
 ### Heavy Plating
 
@@ -285,7 +313,7 @@ If the Giant Rat is taken down and the bomb has not yet detonated, roll a dice a
 
 ### Clan Banner
 
-*Held Item, Rare: 0-1, 25 silver*
+*Held Item, Rare: 0-1, 15 silver*
 
 While this fighter is on the battlefield, you can re-roll flee tests.
 

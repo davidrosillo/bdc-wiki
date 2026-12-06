@@ -48,7 +48,7 @@ There are many esoteric items available in the campaign. Curiosities are trinket
 
 ### A Climactic End
 
-Once the players are ready to draw the campaign to a close, there are different ending arcs that can be played through, each bringing the tale of Black Death City to close in dramatic fashion and crowning the overall winner of the campaign.
+Once the players are ready to draw the campaign to a close, there are different campaign arcs that can be played through, each bringing the tale of Black Death City to close in dramatic fashion and crowning the overall winner of the campaign.
 
 ---
 

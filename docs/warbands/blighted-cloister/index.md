@@ -4,6 +4,8 @@ sidebar_position: 1
 
 # The Blighted Cloister
 
+![The Blighted Cloister](/img/art/blighted-cloister.png)
+
 The Blighted Cloister are a secretive monastic order of knights and sorcerer-priests who believe the Black Rot to be not a curse but a blessing bestowed upon the City. Behind the high stone-walls of their abbeys they nurse the sick and disease-ridden with no intention to cure them. Instead, they are nurtured into swollen vessels of pestilence and venerated as living saints.
 
 Within the Cloister's innermost circles, their creed has descended further into blasphemy. Prayers have given way to dark pacts, and hymns to whispered invocations. The Black Rot has drawn the eyes of demonic entities who seek to walk the mortal world to sow plague and disease. These demons grant strength to the knights of the Cloister, transforming them into bloated and rotten creatures that tower over lesser men. The price is their soul, and as the demonic corruption twists their insides there are few who retain their sanity for long.
@@ -141,7 +143,7 @@ You construct a colossal bell tower above your stronghold. When its bell chimes,
 
 You bring a Flykeeper into your employ who begins to nurture a hive of Bloat Flies. Before long the air around the Cloister fills with an onerous buzzing.
 
-- **Hive-spawn:** In step 6 of the aftermath sequence, you can roll a dice. On a 5+, you can recruit 1 Bloat Fly to your warband for 0 silver.
+- **Hive-spawn:** Keep a hive tally on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to the tally. Then, if the tally is 7 or more, you can recruit 1 Bloat Fly to your warband for 0 silver and reset the tally to zero.
 
 ### Alms Box
 
@@ -175,7 +177,7 @@ An alms box of blackened oak is fitted beneath the pulpit. In times of peril for
 | :--- | :--- |
 | 0-3 Cloister Knight | 95s |
 | Dreg Cultist | 30s |
-| Darkcloven Beastmen | 55s |
+| Darkcloven Beastman | 55s |
 | 0-3 Rot Demon | 120s |
 
 ### Brutes (0-2)

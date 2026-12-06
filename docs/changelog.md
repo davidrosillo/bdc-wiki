@@ -13,6 +13,13 @@ This page tracks the playtest ruleset version documented in this wiki and explai
 
 ## Version History
 
+### Playtest v1.20
+- Updated the wiki to **Black Death City Playtest v1.20**.
+- **Chapter 3 - Scenarios (`scenarios/`):** Added **Scenario 8: The Grand Canal** and **Scenario 9: The Dead of Night**, plus updated scenario rules.
+- **Chapter 4 - Warbands (`warbands/`):** Added the **Nachtwraiths** faction (`warbands/nachtwraiths/`), including faction rules, wargear, Spell Lore of the Undying, and Fighter Scrolls, alongside faction and rules balance updates.
+- **Chapter 6 - Reference (`reference/`):** Added the **Reminder Sheet** and **Warband Roster / Fighter Cards** reference guide.
+- **Rules & Balance Updates:** Updated core concepts, battles, weapon traits, magic, and campaign rules to reflect v1.20 revisions.
+
 ### Playtest v1.11
 - Initial complete conversion of the **Black Death City Playtest v1.11** rulebook into the web wiki.
 - **Introduction:** Setting, core principles, dice & measurements, and warband/model basics.

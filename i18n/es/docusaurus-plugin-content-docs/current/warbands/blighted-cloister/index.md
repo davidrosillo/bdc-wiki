@@ -4,6 +4,8 @@ sidebar_position: 1
 
 # El Claustro Corrompido
 
+![El Claustro Corrompido](/img/art/blighted-cloister.png)
+
 El Claustro Corrompido es una orden monástica secreta de caballeros y sacerdotes hechiceros que creen que la Putrefacción Negra no es una maldición, sino una bendición otorgada a la Ciudad. Tras los altos muros de piedra de sus abadías, cuidan de los enfermos y apestados sin la menor intención de curarlos. En su lugar, los alimentan y cultivan hasta convertirlos en hinchados receptáculos de pestilencia, venerados como santos vivientes.
 
 En los círculos más internos del Claustro, su credo ha descendido aún más hacia la blasfemia. Las plegarias han dado paso a pactos oscuros, y los himnos a invocaciones susurradas. La Putrefacción Negra ha atraído la mirada de entidades demoníacas que buscan caminar por el mundo mortal para sembrar la plaga y la enfermedad. Estos demonios otorgan fuerza a los caballeros del Claustro, transformándolos en criaturas abotargadas y putrefactas que se alzan por encima de los hombres corrientes. El precio es su alma y, a medida que la corrupción demoníaca retuerce sus entrañas, pocos conservan la cordura durante mucho tiempo.
@@ -141,7 +143,7 @@ Construyes un colosal campanario sobre tu bastión. Cuando tañe su campana, el 
 
 Contratas a un Cuidador de moscas que empieza a criar una colmena de Moscas Hinchadas. En poco tiempo, el aire alrededor del Claustro se llena de un zumbido agobiante.
 
-- **Prole de la colmena:** En el paso 6 de la secuencia posterior a la batalla, puedes tirar un dado. Con un 5+, puedes reclutar 1 Mosca Hinchada para tu banda por 0 de plata.
+- **Prole de la colmena:** Lleva un recuento de colmena en tu Lista de banda. En el paso 6 de la secuencia posterior a la batalla, tira un dado y súmalo al recuento. Luego, si el recuento es 7 o más, puedes reclutar 1 Mosca Hinchada para tu banda por 0 de plata y reiniciar el recuento a cero.
 
 ### Cepillo de limosnas
 

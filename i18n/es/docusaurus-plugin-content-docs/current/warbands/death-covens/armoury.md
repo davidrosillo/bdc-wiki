@@ -43,7 +43,7 @@ title: Armería del Aquelarre
 | :--- | :---: |
 | Hoja Maldita | 40p |
 | Gran Maza | 38p |
-| Hacha Pesada | 40p |
+| Hacha Pesada | 42p |
 
 **Armadura**
 
@@ -55,7 +55,7 @@ title: Armería del Aquelarre
 
 | Objeto | Coste |
 | :--- | :---: |
-| Estandarte Antiguo | 25p |
+| Estandarte Antiguo | 15p |
 | Compañero Bestial | 30p |
 | Guardián Espiritual | 45p |
 | Familiar Alado | 12p |
@@ -107,7 +107,7 @@ Puedes usar cualquier arma para representar el Arma encantada.
 
 | Objeto | Coste |
 | :--- | :---: |
-| Estandarte Antiguo | 25p |
+| Estandarte Antiguo | 15p |
 
 ---
 
@@ -142,7 +142,7 @@ Puedes usar cualquier arma para representar el Arma encantada.
 | Mayal | 3 | - | 1 | d3 | Mano torpe, Envolvente | 14p |
 | Gran Maza | 3 | -1 | 2 | d3+1 | Contundente, A dos manos, Aparatosa | 38p |
 | Alabarda | 3 | -1 | 1 | d3+1 | Preparada, Arma de asta, A dos manos | 34p |
-| Hacha Pesada | 3 | -2 | 2 | d3+1 | A dos manos, Aparatosa | 40p |
+| Hacha Pesada | 3 | -2 | 2 | d3+1 | A dos manos, Aparatosa | 42p |
 | Hoja de ogro | 3 | -1 | 2 | d3+1 | Mano torpe | 36p |
 | Arma a dos manos de ogro | 3 | -2 | 3 | d3+2 | A dos manos | 50p |
 | Maza de ogro | 3 | -1 | 2 | d3+1 | Contundente, Mano torpe | 38p |
@@ -197,7 +197,7 @@ Tira un dado cada vez que un guerrero equipado con esta armadura sea objetivo de
 
 ### Objetos
 
-**Estandarte Antiguo** — *Objeto sostenido, Raro: 0-1, 25 monedas de plata*
+**Estandarte Antiguo** — *Objeto sostenido, Raro: 0-1, 15 monedas de plata*
 
 Mientras este guerrero esté en el campo de batalla, puedes repetir las tiradas de huida.
 
@@ -223,7 +223,7 @@ Una vez por batalla, después de que este guerrero haya realizado una tirada de 
 
 Una vez por batalla, este guerrero puede usar la siguiente acción adicional:
 
-- **Invocar Protección Etérea [Acción adicional]:** Hasta el final de la ronda, este guerrero ignora la Penetración de los ataques que lo tengan como objetivo. Además, cada vez que supere una tirada de armadura contra un ataque cuerpo a cuerpo, el guerrero atacante sufre 1 de daño.
+- **Invocar Protección Etérea [Acción adicional]:** Hasta el final de la ronda, ignora el valor de Penetración de los ataques que tengan como objetivo a este guerrero, a menos que el arma tenga el rasgo de arma Arcana. Además, cada vez que supere una tirada de armadura contra un ataque cuerpo a cuerpo, el guerrero atacante sufre 1 de daño.
 
 :::note Nota del diseñador
 Este objeto está pensado para miniaturas que incluyen otras criaturas, como espíritus y fantasmas, en la misma peana. El Guardián Espiritual no se considera un guerrero independiente para ninguna regla.

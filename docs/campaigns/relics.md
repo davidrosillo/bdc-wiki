@@ -364,8 +364,8 @@ For example, if you rolled a 3 and then a 1 on the 'Blades of the Saints' table,
 | 1 | The Hallowed | It has the Guard weapon trait. | Defender | It has the Brace weapon trait. |
 | 2 | The Quicksilver | Increase the Attacks value to 4 | Smiter | It has the Bludgeon weapon trait. |
 | 3 | The Argent | Increase the Rend value by 1 | Greatblade | - It has the Two-handed and Unwieldy weapon traits.<br/>- Increase the Damage and Critical Damage values by 1. |
-| 4 | The Righteous | Increase the Critical Damage value by 1. | Exorcism | **Special rule:** Exorcism: You can re-roll attack rolls of a natural 1 for attacks that target an Undead. |
-| 5 | The Pious | **Special rule:** Pious: A fighter cannot be poisoned while they are equipped with this weapon. | Demonsbane | **Special rule:** Demonsbane: You can re-roll attack rolls of a natural 1 for attacks that target a Demon. |
+| 4 | The Righteous | Increase the Critical Damage value by 1. | Exorcism | **Special rule:** Exorcism: You can re-roll attack rolls of a natural 1 for attacks made with this weapon that target an Undead. |
+| 5 | The Pious | **Special rule:** Pious: A fighter cannot be poisoned while they are equipped with this weapon. | Demonsbane | **Special rule:** Demonsbane: You can re-roll attack rolls of a natural 1 for attacks made with this weapon that target a Demon. |
 | 6 | The Saint-blessed | **Special rule:** Saint-blessed: Each time a fighter equipped with this weapon activates, they can heal 1 life. | Martyr | **Special rule:** Martyr: If a fighter equipped with this weapon is taken down during a melee attack action, they are not taken down until the action ends and can continue to make attacks and parry. |
 
 #### Blades of Ruination

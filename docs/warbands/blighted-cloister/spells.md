@@ -40,7 +40,7 @@ The closest visible enemy fighter within 9" is targeted and suffers d3 damage. I
 
 Place the blast template centred on a point within 12" of the caster, it then scatters d6".
 
-Each fighter in the template is targeted and heals d3 life.
+Each friendly fighter in the template is targeted and heals d3 life.
 
 - **Critical Cast `[12+]`:** It does not scatter.
 

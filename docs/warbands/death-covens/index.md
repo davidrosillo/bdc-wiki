@@ -4,6 +4,8 @@ sidebar_position: 1
 
 # Death Covens
 
+![Death Covens](/img/art/death-covens.png)
+
 The City is a place of death. The Black Rot has left the population decimated, with bodies piled high in the streets or cast into mass graves. Their stench now permeates the very soil where it has taken on a dark will of its own.
 
 Each night, as the sun sinks beneath the western horizon and the moon rises in its stead, the long dead awaken from their slumber. Ancient barrows beyond the City's eastern limits stir once more, while the soil of the City's many cemeteries churns with the rising dead.
@@ -117,7 +119,13 @@ Around the grounds of your stronghold grow tangled thickets that flower with bla
 
 The bones of generations past are gathered within this morbid chamber, stacked in great piles and arranged in alcoves along its walls. There is no shortage of remains from which to fashion new skeletal thralls.
 
-- **Ossified Remains:** Reduce the cost of recruiting **Skeleton** fighters to your warband by 10 silver.
+- **Skeleton Guard:** In step 6 of the aftermath sequence, you can pick 1 friendly Skeleton Warrior to become a Skeleton Guard. Your warband can have up to 3 Skeleton Guards at any time.
+
+  Skeleton Guards have the following profile:
+
+  | Move | Blade | Bow | Armour | Initiative | Willpower | Life |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 4" | 3+ | 4+ | 6+ | 3 | 3 | 5 |
 
 ### Exhumed Crypt
 
@@ -135,7 +143,7 @@ You take a manservant with knowledge of various toxins under your employ. As eac
 
 This lofted tower is one no mortal would dare ascend, for its battlements are home to a gathering of gargoyles. From here, they take to the skies, circling high above the City before descending upon their prey.
 
-- **Circle the Skies Above:** If a friendly **Gargoyle** starts the battle in reserve, instead of making a reinforcement roll for them, you can say they are circling the skies above. If you do so, they arrive in the Start of Round step of the next round, before any reinforcement rolls are made. They can be set up anywhere on the battlefield more than 9" away from all enemy fighters.
+- **Circle the Skies Above:** If a friendly **Gargoyle** starts the battle in reserve, instead of making a reinforcement roll for them, they can circle the skies above. If they do so, they arrive in the Start of Round step of the next round, before any reinforcement rolls are made. They can be set up anywhere on the battlefield more than 9" away from all enemy fighters.
 
 ### Necromancer's Mausoleum
 
@@ -170,7 +178,7 @@ The remains of a powerful necromancer are brought to your Stronghold and enshrin
 
 | Fighter | Cost |
 | :--- | :---: |
-| 0-3 Manservant | 45s |
+| 0-1 Manservant | 45s |
 | Skeleton Warrior | 40s |
 | Zombie | 35s |
 

@@ -36,7 +36,7 @@ Esta arma utiliza la plantilla de llamas (pág. xx).
 ### Guardia
 *(1 fallo puede parar un impacto)*
 
-Cuando un guerrero realiza una parada, en lugar de usar un impacto puede usar una tirada de ataque fallida de esta arma. Puede hacer esto una vez por cada ataque cuerpo a cuerpo.
+Cada vez que se use esta arma en un ataque cuerpo a cuerpo, 1 fallo de esta arma puede usarse para parar un impacto (pero no un impacto crítico).
 
 ### Pesada
 *(Mover o atacar)*

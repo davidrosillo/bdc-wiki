@@ -50,6 +50,8 @@ Each time this fighter activates, if it has suffered any damage, roll a dice. On
 
 This fighter cannot be poisoned.
 
+In addition, when this fighter is taken down, roll a dice for each enemy fighter within 6". On a 4+, they become poisoned (see Poison weapon trait).
+
 ### Toxic Miasma
 
 Each time an enemy fighter activates while they are engaged in melee with this fighter, they must pass a Willpower test or suffer 1 point of damage.
@@ -60,7 +62,11 @@ Subtract 1 from attack rolls that target this fighter.
 
 ### Vessel of Black Rot
 
-When this fighter is taken down, roll a dice for each enemy fighter within 6". On a 4+, they become poisoned (see Poison weapon trait).
+This fighter cannot be killed by the black rot. After they have gained a 3rd level of Black Rot, they cannot gain any more levels of Black Rot.
+
+In addition, each battle, you can re-roll one attack roll for a melee attack made by this fighter for each level of Black Rot they have.
+
+For example, if this fighter has 3 levels of Black Rot, you can re-roll 3 such attack rolls over the course of the battle.
 
 ### Vector of Entropy
 

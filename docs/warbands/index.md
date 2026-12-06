@@ -8,7 +8,7 @@ title: Warbands
 
 > *There are many warbands willing to stake a claim within the City. Lured like moths to a flame on the promise of riches hidden beneath the ruins. Most find only death, their blood spilt upon the cobbles of darkened alleyways, but for those who return with gold and tales of glory, a dozen more warbands will have taken up sword and torch before the next dawn.*
 
-In this chapter you will find rules for recruiting warbands from four different factions, each with their own roster of fighters, wargear and unique special rules to set them apart from the others. Recruiting a warband is broken down into the following steps:
+In this chapter you will find rules for recruiting warbands from five different factions, each with their own roster of fighters, wargear and unique special rules to set them apart from the others. Recruiting a warband is broken down into the following steps:
 
 1. Pick a Faction
 2. Pick an Origin
@@ -25,6 +25,7 @@ In this chapter you will find rules for recruiting warbands from four different 
 | [Verminkin](/docs/warbands/verminkin) | Cunning rat-men emerging from the sewers with warp-tainted contraptions and overwhelming numbers. |
 | [Death Covens](/docs/warbands/death-covens) | Necromancers, vampyres, and their undead servants plundering the plague pits. |
 | [The Blighted Cloister](/docs/warbands/blighted-cloister) | Fanatical cultists and mutated abominations spreading pestilence in the name of their dark faith. |
+| [Nachtwraiths](/docs/warbands/nachtwraiths) | Restless spirits and spectral horrors emerging from the shadows of the City. |
 
 ---
 
@@ -40,12 +41,13 @@ At the start of the campaign, you have 1000 silver with which to recruit your wa
 
 ## Step 1 - Pick a Faction
 
-There are currently 4 factions available to pick from in the Black Death City Playtest:
+There are currently 5 factions available to pick from in the Black Death City Playtest:
 
-- Guild Mercenaries
-- Verminkin
-- Death Covens
-- The Blighted Cloister
+- [Guild Mercenaries](/docs/warbands/guild-mercenaries)
+- [Verminkin](/docs/warbands/verminkin)
+- [Death Covens](/docs/warbands/death-covens)
+- [The Blighted Cloister](/docs/warbands/blighted-cloister)
+- [Nachtwraiths](/docs/warbands/nachtwraiths)
 
 ## Step 2 - Pick an Origin
 

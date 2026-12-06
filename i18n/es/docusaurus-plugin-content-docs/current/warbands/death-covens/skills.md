@@ -17,7 +17,7 @@ Una vez por batalla, este guerrero puede usar la siguiente acción adicional:
 
 ### Mirada Hipnótica
 
-Una vez por batalla, cuando este guerrero realice una acción de Ataque cuerpo a cuerpo, puede intentar hipnotizar al guerrero defensor. Si lo hace, los jugadores al mando tiran un dado cada uno y suman el valor de Voluntad de su guerrero al resultado. Si el total de este guerrero supera al del guerrero defensor, este queda hipnotizado durante esa acción. Mientras esté hipnotizado, resta 1 al valor de Ataques de sus armas cuerpo a cuerpo (los ataques con mano torpe no se ven afectados).
+Mientras este guerrero sea el guerrero defensor y el guerrero atacante no haya cargado en la misma activación, resta 1 al valor de Ataques de las armas cuerpo a cuerpo del guerrero atacante (los ataques con mano torpe no se ven afectados).
 
 ### Fuerza Impía
 
@@ -47,9 +47,7 @@ Resta 1 a las tiradas de parada realizadas contra ataques efectuados por este gu
 
 ### Marcha de la Muerte
 
-Una vez por batalla, este guerrero puede usar la siguiente acción adicional:
-
-- **Marcha de la Muerte [Acción adicional]:** Hasta el final de la ronda, suma 2 al valor de Movimiento de los Siervos aliados que comiencen un movimiento mientras estén a 9" o menos de este guerrero.
+Puedes repetir las tiradas de correr realizadas por Esqueletos aliados mientras estén a 12" o menos de este guerrero.
 
 ### Alzarse de Nuevo
 

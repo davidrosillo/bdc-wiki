@@ -96,7 +96,7 @@ Al final de la ronda, retira el vórtice.
 
 Elige como objetivo a un guerrero amigo visible a 15" o menos del lanzador. El objetivo recupera d3 puntos de vida.
 
-**Lanzamiento crítico [10+]:** Recupera 3 puntos de vida en lugar de d3.
+**Lanzamiento crítico [9+]:** Recupera 3 puntos de vida en lugar de d3.
 
 ---
 

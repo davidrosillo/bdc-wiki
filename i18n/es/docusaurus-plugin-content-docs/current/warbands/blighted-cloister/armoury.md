@@ -20,14 +20,14 @@ sidebar_position: 2
 | Lanza | 16p |
 | Espada | 18p |
 | Gran garrote | 38p |
-| Hacha pesada | 40p |
+| Hacha pesada | 42p |
 
 **Objetos**
 
 | Objeto | Coste |
 | :--- | :--- |
 | Escudo | 10p |
-| Icono del Claustro | 25p |
+| Icono del Claustro | 15p |
 
 ### Lista de campeones
 
@@ -51,7 +51,7 @@ sidebar_position: 2
 | Arma | Coste |
 | :--- | :--- |
 | Cerbatana | 16p |
-| Honda | 14p |
+| Honda | 12p |
 
 ### Lista de practicantes
 
@@ -102,7 +102,7 @@ Puedes usar cualquier arma para representar el Arma hechizada.
 | Gran Hoja Demoníaca de la Putrefacción | 3 | -2 | 3 | d3+2 | Arcana, Contundente, Veneno, A dos manos, Aparatosa | 70p |
 | Gran garrote | 3 | -1 | 2 | d3+1 | Contundente, A dos manos, Aparatosa | 38p |
 | Alabarda | 3 | -1 | 1 | d3+1 | Aprestada, Arma de asta, A dos manos | 34p |
-| Hacha pesada | 3 | -2 | 2 | d3+1 | A dos manos, Aparatosa | 40p |
+| Hacha pesada | 3 | -2 | 2 | d3+1 | A dos manos, Aparatosa | 42p |
 | Probóscide | 3 | - | 1 | 1 | Arma natural, Veneno | - |
 | Lanza | 3 | - | 1 | d3 | Aprestada, Arma de asta, A dos manos | 16p |
 | Espada | 3 | - | 1 | d3 | Guardia, Mano torpe | 18p |
@@ -113,7 +113,7 @@ Puedes usar cualquier arma para representar el Arma hechizada.
 
 | Nombre | Alcance | Ataques | Pen. | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| Honda | 16" | 1 | - | 1 | d3 | - | 14p |
+| Honda | 16" | 1 | - | 1 | d3 | - | 12p |
 | Cerbatana | 12" | 1 | - | 1 | d3 | Veneno | 16p |
 
 ---
@@ -141,10 +141,6 @@ Consulta las reglas completas en las Reglas básicas.
 
 ## Armería del Claustro - Armaduras y objetos
 
-### Coraza
-
-Valor de Armadura 5+, 20 de plata
-
 ### Armadura de placas completa
 
 Valor de Armadura 4+, 40 de plata
@@ -165,7 +161,7 @@ Objeto de mano, Raro: 0-1, 40 de plata
 
 ### Icono del Claustro
 
-Objeto de mano, Raro: 0-1, 25 de plata
+Objeto de mano, Raro: 0-1, 15 de plata
 
 Mientras este guerrero esté en el campo de batalla, puedes repetir las tiradas de huida.
 

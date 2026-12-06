@@ -43,7 +43,7 @@ If a rule specifies **the battlefield floor**, it means the ground level of the 
 
 ## Dice
 
-Black Death City uses 2 types of dice: standard six-sided dice and direction dice (a dice with an arrow on each of its faces).
+Black Death City uses two types of dice: standard six-sided dice and direction dice (a dice with an arrow on each of its faces).
 
 Standard six-sided dice are referred to either as a d6 or as dice. If a rule refers to 2d6, 3d6 and so on – roll that many dice and add the results together. If a rule requires a dice roll of a certain number or higher, for example 3 or more, this is abbreviated to `3+`.
 
@@ -87,7 +87,7 @@ If you have no direction dice, a twelve-sided dice (d12) can be used instead. No
 
 ## Visibility
 
-Often you will need to determine if a fighter is visible to another.
+Often you will need to determine if a fighter is visible to another fighter.
 
 A fighter is **visible** if a straight line can be drawn from any part of its body (head, torso or limbs), to the observing fighter’s head, without the line passing through solid terrain or another fighter. The direction the observing fighter is facing does not matter, all fighters are presumed to have a 360° field of view.
 
@@ -95,7 +95,7 @@ If the only parts of a fighter visible to the observing fighter are its weapons,
 
 Sometimes the rules for visibility will refer to a point on the battlefield (eg. “Pick a visible point on the battlefield”). This is determined in the same manner; a point on the battlefield is visible to a fighter if a straight line can be drawn from it to the observing fighter’s head, without the line passing through solid terrain or another fighter.
 
-Lastly, fighters are visible to themselves, (for example, if a rule says, “Pick a visible fighter within 6" of this fighter.” The fighter the rule is referring to could be picked).
+Lastly, fighters are visible to themselves, (for example, if a rule stated “Pick a visible fighter within 6" of this fighter.” The fighter the rule is referring to could be picked).
 
 
 ![Visibility and obscured fighters diagram](/img/diagrams/visibility.png)

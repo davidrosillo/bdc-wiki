@@ -9,13 +9,13 @@
     "message": "Escenarios"
   },
   "home.card.scenarios.desc": {
-    "message": "Despliegue, grupos de batalla, reservas, tesoros y los 7 escenarios con sus tablas de Giros."
+    "message": "Despliegue, grupos de batalla, reservas, tesoros y los 9 escenarios con sus tablas de Giros."
   },
   "home.card.warbands.title": {
     "message": "Bandas y facciones"
   },
   "home.card.warbands.desc": {
-    "message": "Gremio de Mercenarios, Las Alimañas, Aquelarres de la Muerte y El Claustro Corrompido: armerías, saberes, habilidades y pergaminos."
+    "message": "Gremio de Mercenarios, Las Alimañas, Aquelarres de la Muerte, El Claustro Corrompido y Nachtwraiths: armerías, saberes, habilidades y pergaminos."
   },
   "home.card.campaigns.title": {
     "message": "Campañas y reliquias"
@@ -27,10 +27,10 @@
     "message": "Wiki de reglas de Black Death City"
   },
   "home.meta.desc": {
-    "message": "Referencia digital de reglas con búsqueda instantánea para Black Death City (Prueba de juego v1.11) por Sam Pearson."
+    "message": "Referencia digital de reglas con búsqueda instantánea para Black Death City (Prueba de juego v1.20) por Sam Pearson."
   },
   "home.hero.subtitle": {
-    "message": "Referencia de reglas con búsqueda instantánea para Black Death City por Sam Pearson — Prueba de juego v1.11."
+    "message": "Referencia de reglas con búsqueda instantánea para Black Death City por Sam Pearson — Prueba de juego v1.20."
   },
   "home.hero.cta": {
     "message": "Ver las reglas"

@@ -18,7 +18,7 @@ title: Guild Armoury
 | Dagger | 10s |
 | Flail | 14s |
 | Halberd | 34s |
-| Heavy Axe | 40s |
+| Heavy Axe | 42s |
 | Spear | 16s |
 | Sword | 18s |
 | Warhammer | 38s |
@@ -46,6 +46,8 @@ title: Guild Armoury
 
 | Item | Cost |
 | --- | --- |
+| Grappling Hook | 5s |
+| Guild Banner | 15s |
 | Shield | 10s |
 
 ---
@@ -57,7 +59,7 @@ title: Guild Armoury
 | Weapon | Cost |
 | --- | --- |
 | Arbalest | 90s |
-| Flamethrower | 80s |
+| Flamethrower | 70s |
 | Fire Bombs | 34s |
 | Volley Rifle | 75s |
 
@@ -84,12 +86,12 @@ title: Guild Armoury
 | Armour | Cost |
 | --- | --- |
 | Full-plate | 40s |
+| Cuirass | 20s |
 
 **Items:**
 
 | Item | Cost |
 | --- | --- |
-| Guild Banner | 25s |
 | Loyal Companion | 20s |
 
 ---
@@ -117,12 +119,6 @@ title: Guild Armoury
 | Armour | Cost |
 | --- | --- |
 | Ogre Armour | 30s |
-
-**Items:**
-
-| Item | Cost |
-| --- | --- |
-| Shield | 10s |
 
 ---
 
@@ -160,10 +156,10 @@ title: Guild Armoury
 
 | Item | Cost |
 | --- | --- |
-| Grappling Hook | 5s |
-| Lantern/Torch | 4s |
-| Wooden Stakes | 5s |
 | Bomb-bolt | 25s |
+| Lantern/Torch | 4s |
+| Silver Bullets | 20s |
+| Wooden Stakes | 5s |
 
 ---
 
@@ -176,6 +172,7 @@ title: Guild Armoury
 | Arcane Staff | 10s |
 | Ensorcelled Weapon | 26s |
 | Sword | 18s |
+| Shield | 10s |
 
 :::note Designer's Note
 You can use any weapon to represent the Ensorcelled Weapon.
@@ -206,13 +203,14 @@ You can use any weapon to represent the Ensorcelled Weapon.
 | Ensorcelled Weapon | 3 | -1 | 1 | d3 | Arcane | 26s |
 | Flail | 3 | - | 1 | d3 | Off-hand, Wrap | 14s |
 | Halberd | 3 | -1 | 1 | d3+1 | Brace, Polearm, Two-handed | 34s |
-| Heavy Axe | 3 | -2 | 2 | d3+1 | Two-handed, Unwieldy | 40s |
-| Noble's Rapier | 4 | -1 | 1 | d3 | Guard, Off-hand | 40s |
+| Heavy Axe | 3 | -2 | 2 | d3+1 | Two-handed, Unwieldy | 42s |
+| Noble's Rapier | 4 | -1 | 1 | d3 | Guard, Off-hand | - |
 | Ogre Blade | 3 | -1 | 2 | d3+1 | Off-hand | 36s |
 | Ogre Great Weapon | 3 | -2 | 3 | d3+2 | Two-handed | 50s |
 | Ogre Mace | 3 | -1 | 2 | d3+1 | Bludgeon, Off-hand | 38s |
 | Spear | 3 | - | 1 | d3 | Brace, Polearm, Two-handed | 16s |
 | Sword | 3 | - | 1 | d3 | Guard, Off-hand | 18s |
+| Vicious Bite | 3 | - | 1 | d3 | Natural Weapon | - |
 | Warhammer | 3 | -1 | 2 | d3+1 | Bludgeon, Two-handed, Unwieldy | 38s |
 | Zweihander | 3 | -1 | 2 | d3+1 | Guard, Two-handed, Unwieldy | 42s |
 
@@ -230,6 +228,7 @@ See the full rules on pages xx-xx.
 | **Bludgeon** | Critical hits deal 1 damage when saved |
 | **Brace** | Initiative vs charging fighters |
 | **Guard** | 1 miss can parry a hit |
+| **Natural Weapon** | Cannot parry |
 | **Off-hand** | Can be used off-hand: 1 attack |
 | **Polearm** | Can be equipped with a Held Item, gains Unwieldy |
 | **Two-handed** | 1 per fighter. No off-hand attack |
@@ -249,7 +248,7 @@ See the full rules on pages xx-xx.
 | Brace of Pistols | 12" | 2 | -1 | 2 | d6+1 | Misfire, Reload, Two-handed | 30s |
 | Crossbow | 20" | 1 | -1 | 1 | d6 | Reload, Two-handed | 20s |
 | Fire Bombs | 8" | 1 | - | d3+1 | - | Blast, One-use, Rare 0-1, Scare | 34s |
-| Flamethrower | Flame | 1 | - | d3+1 | - | Flame, Rare 0-1, Reload, Scare, Two-handed | 80s |
+| Flamethrower | Flame | 1 | - | d3+1 | - | Flame, Rare 0-1, Reload, Scare, Two-handed | 70s |
 | Hand Crossbow | 12" | 1 | - | 1 | d6 | Reload | 16s |
 | Longbow | 28" | 1 | -1 | d3 | d6 | Heavy, Two-handed | 26s |
 | Long Rifle | 30" | 1 | -2 | 2 | d6+2 | Heavy, Misfire, Two-handed | 70s |
@@ -325,7 +324,7 @@ This fighter can climb high walls in the same manner as ladders.
 Once per battle, after this fighter has made a casting roll, you can re-roll the casting roll.
 
 #### Guild Banner
-*Held Item, Rare: 0-1, 25 silver*
+*Held Item, Rare: 0-1, 15 silver*
 
 While this fighter is on the battlefield, you can re-roll flee tests.
 
@@ -348,6 +347,16 @@ This item is designed for miniatures that feature other creatures such as leashe
 *Held Item, 10 silver*
 
 Improve this fighter's Armour value by 1, to a maximum of 2+. (For example, 6+ becomes 5+).
+
+#### Silver Bullets
+*Item, 20 silver*
+
+If the fighter is equipped with any of the following ranged weapons, those weapons gain the Arcane weapon trait:
+
+- Blackpowder Pistol
+- Brace of Pistols
+- Heirloom Duelling Pistol
+- Repeater Pistol
 
 #### Torchlight/Lantern
 *Held Item, 4 silver*

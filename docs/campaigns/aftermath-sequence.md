@@ -119,7 +119,7 @@ Beast, Demon and Undead fighters are immune to Black Rot. If a rule states they 
 
 ### Other Injury Tables
 
-Beasts, Skeletons, Thralls and Demons do not make injury rolls on the normal Injury Table, instead roll on the appropriate table below.
+Beasts, Skeletons, Thralls, Wraiths and Demons do not make injury rolls on the normal Injury Table, instead roll on the appropriate table below.
 
 #### Beast Injury Table (d6)
 
@@ -128,7 +128,7 @@ Beasts, Skeletons, Thralls and Demons do not make injury rolls on the normal Inj
 | **1-2** | **Killed:** The fighter is killed. |
 | **3-6** | **Full Recovery:** The fighter makes a full recovery. |
 
-#### Skeleton & Thrall Injury Table (d6)
+#### Skeleton, Thrall & Wraith Injury Table (d6)
 
 | d6 | Result |
 | --- | --- |
@@ -210,9 +210,9 @@ Each fighter earns experience in this step as follows:
 
 Fighters can earn bonus experience from many different sources, the most common being the Scenario Rules. Each time a fighter earns bonus experience, the rules will state who is eligible and how much experience they earn.
 
-### Thralls & Beasts
+### Beasts
 
-Thralls and Beasts do not earn experience and as such never gain ranks. Ignore any experience a Thrall or Beast would earn.
+Beasts do not earn experience and as such never gain ranks. Ignore any experience a Beast would earn.
 
 ### Advancement Rolls
 

@@ -42,7 +42,7 @@ Si este guerrero comienza la batalla en reserva, cuando se despliegue en el camp
 
 ### Impetuoso
 
-La primera vez que este guerrero realice un Movimiento en la batalla, puede mover d6" adicionales.
+Puedes repetir las tiradas de carga realizadas para este guerrero.
 
 ### Trepamuros
 

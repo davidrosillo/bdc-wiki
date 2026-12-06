@@ -40,7 +40,7 @@ El guerrero enemigo visible más cercano a 9" o menos es el objetivo y sufre d3 
 
 Coloca la plantilla de área centrada en un punto a 12" o menos del lanzador; luego se dispersa d6".
 
-Cada guerrero dentro de la plantilla es objetivo y recupera d3 de vida.
+Cada guerrero amigo dentro de la plantilla es objetivo y recupera d3 de vida.
 
 - **Lanzamiento crítico `[12+]`:** No se dispersa.
 

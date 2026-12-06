@@ -13,6 +13,8 @@ title: Introduction
 
 ## Introduction
 
+![Skeleton Spearman](/img/art/skeleton-spearman.png)
+
 ### Welcome to the Black Death City Playtest!
 
 Black Death City is a miniatures-agnostic narrative skirmish game, set in a city ruined by plague. The rules are still in development.
@@ -33,11 +35,11 @@ The front page of the document will note its version number (starting at 1.00). 
 
 ### Warband Roster
 
-In addition to this document, you'll want to print off a few copies of the Warband Roster (which you can find as a separate download). This is vital for recording the particulars of your warband upon it.
+In addition to this document, you'll want to print off a few copies of the Warband Roster (which you can find as a separate download). This is vital for recording the particulars of your warband.
 
-### Quick Reference Sheet
+### Reminder Sheet
 
-The final document available for download is the Quick Reference Sheet. This is packed with reminders on all the most important rules players need when fighting battles, so make sure to print off at least one copy and preferably two.
+The final document available for download is the Reminder Sheet. This is packed with reminders on all the most important rules players need when fighting battles, so make sure to print off at least one copy and preferably two.
 
 ### Join the Community
 
@@ -55,7 +57,7 @@ Now that the campaign rules have been added to the document, the next major upda
 
 ## Overview
 
-Black Death City is a skirmish wargame where warbands of vying factions battle in the darkness of a ruined city for glory and fortune.
+Black Death City is a skirmish wargame where warbands of rival factions battle in the darkness of a ruined city for glory and fortune.
 
 ### Recruit a Warband
 
@@ -75,15 +77,15 @@ These battles are connected into an ongoing narrative called a campaign, where t
 
 To play Black Death City, you will need the following:
 
-- **Miniatures:** The fighters in a player’s warband are represented by miniatures. The game is designed for miniatures 25mm-30mm in scale. Once a player has picked which faction their warband hails from, they can use any suitable miniatures from their collection to represent the fighters. Human-sized fighters should be mounted on a base 25mm to 40mm in size. Larger fighters (such as Mercenary Ogres and other brutes) might be mounted on a base 40mm to 60mm in size. Bases can be either circular or square.
-- **A Battlefield and Terrain:** The game is designed to be played on a battlefield 36 inches by 36 inches (3 feet by 3 feet) in size, but can also work on a battlefield 30 inches by 44 inches in size. Both are standard sizes used in other games and a wide variety of battlefield mats can be found for purchase.
+- **Miniatures:** The fighters in a player’s warband are represented by miniatures. The game is designed for miniatures 25–30mm in scale. Once a player has picked which faction their warband hails from, they can use any suitable miniatures from their collection to represent the fighters. Human-sized fighters should be mounted on a base 25–40mm in size. Larger fighters (such as Mercenary Ogres and other brutes) should be mounted on a base 40–60mm in size. Bases can be either circular or square.
+- **A Battlefield and Terrain:** The game is designed to be played on a battlefield 36 by 36 inches (3 by 3 feet) in size, but can also work on a battlefield 30 by 44 inches in size. Both are standard sizes used in other games and a wide variety of battlefield mats can be found for purchase.
 
-  Black Death City is a place of twisting streets, crumbling ruins and burned-down buildings. Ruins in a late medieval style best suit the theme of the game.
+  Black Death City is a place of twisting streets, crumbling ruins and burned-down buildings. Ruins in a late-medieval style best suit the theme of the game.
 - **A Warband Roster.** Each player will need a completed Warband Roster that details the particulars of their warband. You can find a blank warband roster on pages xx-xx.
 - **A tape measure in inches.** All measurements are in inches (denoted with `"`).
 - **6-sided dice.** We recommend a dozen for each player.
 - **A direction dice.** This is a dice with arrows upon its faces to denote a random direction when rolled. If you do not have one available, you can use a 12-sided dice instead (pg xx).
-- **2 templates.** The game uses 2 templates, the blast template and the flame template.
+- **Templates.** The game uses two templates, the blast template and the flame template.
 
   The blast template is used for explosive detonations such as bombs and for certain arcane spells. This is a circular template 3" in diameter.
 
@@ -97,6 +99,7 @@ To play Black Death City, you will need the following:
 - **Verminkin**
 - **Death Covens**
 - **The Blighted Cloister**
+- **[Nachtwraiths](/docs/warbands/nachtwraiths)**
 
 ---
 

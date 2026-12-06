@@ -13,6 +13,8 @@ title: Introducción
 
 ## Introducción
 
+![Guerrero esqueleto](/img/art/skeleton-spearman.png)
+
 ### ¡Bienvenidos a la prueba de juego de Black Death City!
 
 Black Death City es un juego de escaramuzas narrativo agnóstico de miniaturas, ambientado en una ciudad asolada por la peste. Las reglas aún están en desarrollo.
@@ -97,6 +99,7 @@ Para jugar a Black Death City, necesitarás lo siguiente:
 - **Las Alimañas**
 - **Aquelarres de la Muerte**
 - **El Claustro Corrompido**
+- **[Nachtwraiths](/docs/warbands/nachtwraiths)**
 
 ---
 

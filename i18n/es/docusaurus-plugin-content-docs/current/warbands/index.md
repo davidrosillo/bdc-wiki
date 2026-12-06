@@ -8,7 +8,7 @@ title: Bandas
 
 > *Son muchas las bandas dispuestas a reclamar su parte dentro de la Ciudad. Atraídas como polillas a la llama por la promesa de las riquezas ocultas bajo las ruinas. La mayoría solo encuentra la muerte, con su sangre derramada sobre los adoquines de callejones oscuros, pero por cada una que regresa con oro e historias de gloria, una docena más habrá empuñado la espada y la antorcha antes del siguiente alba.*
 
-En este capítulo encontrarás las reglas para reclutar bandas de cuatro facciones diferentes, cada una con su propia lista de guerreros, equipo y reglas especiales únicas que la distinguen de las demás. El reclutamiento de una banda se divide en los siguientes pasos:
+En este capítulo encontrarás las reglas para reclutar bandas de cinco facciones diferentes, cada una con su propia lista de guerreros, equipo y reglas especiales únicas que la distinguen de las demás. El reclutamiento de una banda se divide en los siguientes pasos:
 
 1. Elegir una facción
 2. Elegir un origen
@@ -25,6 +25,7 @@ En este capítulo encontrarás las reglas para reclutar bandas de cuatro faccion
 | [Las Alimañas](/docs/warbands/verminkin) | Astutos hombres-rata que emergen de las alcantarillas con artilugios corrompidos por la disformidad y una superioridad numérica abrumadora. |
 | [Aquelarres de la Muerte](/docs/warbands/death-covens) | Nigromantes, vampiros y sus sirvientes no muertos saqueando las fosas de la peste. |
 | [El Claustro Corrompido](/docs/warbands/blighted-cloister) | Cultistas fanáticos y abominaciones mutadas que propagan la pestilencia en nombre de su oscura fe. |
+| [Nachtwraiths](/docs/warbands/nachtwraiths) | Espíritus inquietos y horrores espectrales que emergen de las sombras de la Ciudad. |
 
 ---
 
@@ -40,12 +41,13 @@ Al inicio de la campaña dispones de 1000 monedas de plata para reclutar tu band
 
 ## Paso 1 - Elegir una facción
 
-Actualmente hay 4 facciones disponibles para elegir en la Prueba de juego de Black Death City:
+Actualmente hay 5 facciones disponibles para elegir en la Prueba de juego de Black Death City:
 
-- Gremio de Mercenarios
-- Las Alimañas
-- Aquelarres de la Muerte
-- El Claustro Corrompido
+- [Gremio de Mercenarios](/docs/warbands/guild-mercenaries)
+- [Las Alimañas](/docs/warbands/verminkin)
+- [Aquelarres de la Muerte](/docs/warbands/death-covens)
+- [El Claustro Corrompido](/docs/warbands/blighted-cloister)
+- [Nachtwraiths](/docs/warbands/nachtwraiths)
 
 ## Paso 2 - Elegir un origen
 

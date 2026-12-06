@@ -111,12 +111,6 @@ Aquí tienes algunos ejemplos de armaduras:
 
 Los guerreros equipados con esta armadura no pueden equiparse con armas a distancia a dos manos, a excepción de un Par de pistolas.
 
-### Túnicas protegidas
-
-*Valor de Armadura 6+, 10 monedas de plata*
-
-Tira un dado cada vez que un guerrero equipado con esta armadura sea objetivo de un hechizo lanzado por un guerrero enemigo. Con un 4+, el hechizo no tiene efecto sobre este guerrero.
-
 ---
 
 ## Objetos

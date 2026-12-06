@@ -18,7 +18,7 @@ title: Armería del Gremio
 | Daga | 10p |
 | Mayal | 14p |
 | Alabarda | 34p |
-| Hacha pesada | 40p |
+| Hacha pesada | 42p |
 | Lanza | 16p |
 | Espada | 18p |
 | Martillo de guerra | 38p |
@@ -46,6 +46,8 @@ title: Armería del Gremio
 
 | Objeto | Coste |
 | --- | --- |
+| Garfio de escalada | 5p |
+| Estandarte del Gremio | 15p |
 | Escudo | 10p |
 
 ---
@@ -57,7 +59,7 @@ title: Armería del Gremio
 | Arma | Coste |
 | --- | --- |
 | Arbalesta | 90p |
-| Lanzallamas | 80p |
+| Lanzallamas | 70p |
 | Bombas incendiarias | 34p |
 | Rifle de descargas | 75p |
 
@@ -84,12 +86,12 @@ title: Armería del Gremio
 | Armadura | Coste |
 | --- | --- |
 | Placas completas | 40p |
+| Coraza | 20p |
 
 **Objetos:**
 
 | Objeto | Coste |
 | --- | --- |
-| Estandarte del Gremio | 25p |
 | Compañero leal | 20p |
 
 ---
@@ -117,12 +119,6 @@ title: Armería del Gremio
 | Armadura | Coste |
 | --- | --- |
 | Armadura de ogro | 30p |
-
-**Objetos:**
-
-| Objeto | Coste |
-| --- | --- |
-| Escudo | 10p |
 
 ---
 
@@ -160,10 +156,10 @@ title: Armería del Gremio
 
 | Objeto | Coste |
 | --- | --- |
-| Garfio de escalada | 5p |
-| Farol/Antorcha | 4p |
-| Estacas de madera | 5p |
 | Virote bomba | 25p |
+| Farol/Antorcha | 4p |
+| Balas de plata | 20p |
+| Estacas de madera | 5p |
 
 ---
 
@@ -176,6 +172,7 @@ title: Armería del Gremio
 | Báculo arcano | 10p |
 | Arma encantada | 26p |
 | Espada | 18p |
+| Escudo | 10p |
 
 :::note Nota del diseñador
 Puedes usar cualquier arma para representar el Arma encantada.
@@ -206,13 +203,14 @@ Puedes usar cualquier arma para representar el Arma encantada.
 | Arma encantada | 3 | -1 | 1 | d3 | Arcana | 26p |
 | Mayal | 3 | - | 1 | d3 | Mano torpe, Envolvente | 14p |
 | Alabarda | 3 | -1 | 1 | d3+1 | Preparada, Arma de asta, A dos manos | 34p |
-| Hacha pesada | 3 | -2 | 2 | d3+1 | A dos manos, Aparatosa | 40p |
-| Estoque de noble | 4 | -1 | 1 | d3 | Guardia, Mano torpe | 40p |
+| Hacha pesada | 3 | -2 | 2 | d3+1 | A dos manos, Aparatosa | 42p |
+| Estoque de noble | 4 | -1 | 1 | d3 | Guardia, Mano torpe | - |
 | Hoja de ogro | 3 | -1 | 2 | d3+1 | Mano torpe | 36p |
 | Arma a dos manos de ogro | 3 | -2 | 3 | d3+2 | A dos manos | 50p |
 | Maza de ogro | 3 | -1 | 2 | d3+1 | Contundente, Mano torpe | 38p |
 | Lanza | 3 | - | 1 | d3 | Preparada, Arma de asta, A dos manos | 16p |
 | Espada | 3 | - | 1 | d3 | Guardia, Mano torpe | 18p |
+| Mordisco feroz | 3 | - | 1 | d3 | Arma natural | - |
 | Martillo de guerra | 3 | -1 | 2 | d3+1 | Contundente, A dos manos, Aparatosa | 38p |
 | Mandoble | 3 | -1 | 2 | d3+1 | Guardia, A dos manos, Aparatosa | 42p |
 
@@ -230,6 +228,7 @@ Consulta las reglas completas en las páginas xx-xx.
 | **Contundente** | Los impactos críticos infligen 1 de daño aunque se salven |
 | **Preparada** | Iniciativa contra guerreros que cargan |
 | **Guardia** | 1 fallo puede parar un impacto |
+| **Arma natural** | No puede parar |
 | **Mano torpe** | Puede usarse en mano torpe: 1 ataque |
 | **Arma de asta** | Puede equiparse con un Objeto sostenido, gana Aparatosa |
 | **A dos manos** | 1 por guerrero. Sin ataque en mano torpe |
@@ -249,7 +248,7 @@ Consulta las reglas completas en las páginas xx-xx.
 | Par de pistolas | 12" | 2 | -1 | 2 | d6+1 | Encasquillamiento, Recarga, A dos manos | 30p |
 | Ballesta | 20" | 1 | -1 | 1 | d6 | Recarga, A dos manos | 20p |
 | Bombas incendiarias | 8" | 1 | - | d3+1 | - | Explosión, Un solo uso, Rara 0-1, Terror | 34p |
-| Lanzallamas | Llamas | 1 | - | d3+1 | - | Llamas, Rara 0-1, Recarga, Terror, A dos manos | 80p |
+| Lanzallamas | Llamas | 1 | - | d3+1 | - | Llamas, Rara 0-1, Recarga, Terror, A dos manos | 70p |
 | Ballesta de mano | 12" | 1 | - | 1 | d6 | Recarga | 16p |
 | Arco largo | 28" | 1 | -1 | d3 | d6 | Pesada, A dos manos | 26p |
 | Rifle largo | 30" | 1 | -2 | 2 | d6+2 | Pesada, Encasquillamiento, A dos manos | 70p |
@@ -325,7 +324,7 @@ Este guerrero puede trepar muros altos del mismo modo que si hubiera escaleras.
 Una vez por batalla, después de que este guerrero haya realizado una tirada de lanzamiento, puedes repetir la tirada de lanzamiento.
 
 #### Estandarte del Gremio
-*Objeto sostenido, Raro: 0-1, 25 monedas de plata*
+*Objeto sostenido, Raro: 0-1, 15 monedas de plata*
 
 Mientras este guerrero esté en el campo de batalla, puedes repetir los chequeos de huida.
 
@@ -348,6 +347,16 @@ Este objeto está pensado para miniaturas que incluyen otras criaturas, como per
 *Objeto sostenido, 10 monedas de plata*
 
 Mejora el valor de Armadura de este guerrero en 1, hasta un máximo de 2+ (por ejemplo, 6+ pasa a ser 5+).
+
+#### Balas de plata
+*Objeto, 20 monedas de plata*
+
+Si el guerrero está equipado con alguna de las siguientes armas a distancia, dichas armas ganan el rasgo de arma Arcana:
+
+- Pistola de pólvora negra
+- Par de pistolas
+- Pistola de duelo de reliquia
+- Pistola de repetición
 
 #### Antorcha/Farol
 *Objeto sostenido, 4 monedas de plata*

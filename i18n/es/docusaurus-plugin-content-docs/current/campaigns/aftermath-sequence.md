@@ -119,7 +119,7 @@ Los guerreros Bestia, Demonio y No muerto son inmunes a la Putrefacción Negra. 
 
 ### Otras tablas de heridas
 
-Las Bestias, Esqueletos, Siervos y Demonios no hacen tiradas de heridas en la Tabla de Heridas normal; en su lugar, tiran en la tabla correspondiente de abajo.
+Las Bestias, Esqueletos, Siervos, Espectros y Demonios no hacen tiradas de heridas en la Tabla de Heridas normal; en su lugar, tiran en la tabla correspondiente de abajo.
 
 #### Tabla de Heridas de Bestias (d6)
 
@@ -128,7 +128,7 @@ Las Bestias, Esqueletos, Siervos y Demonios no hacen tiradas de heridas en la Ta
 | **1-2** | **Muerta:** El guerrero muere. |
 | **3-6** | **Recuperación total:** El guerrero se recupera por completo. |
 
-#### Tabla de Heridas de Esqueletos y Siervos (d6)
+#### Tabla de Heridas de Esqueletos, Siervos y Espectros (d6)
 
 | d6 | Resultado |
 | --- | --- |
@@ -210,9 +210,9 @@ Cada guerrero gana experiencia en este paso de la siguiente forma:
 
 Los guerreros pueden ganar experiencia adicional de muchas fuentes distintas, siendo las más habituales las Reglas del escenario. Cada vez que un guerrero gane experiencia adicional, las reglas indicarán quién cumple los requisitos y cuánta experiencia gana.
 
-### Siervos y Bestias
+### Bestias
 
-Los Siervos y las Bestias no ganan experiencia y, por tanto, nunca suben de rango. Ignora cualquier experiencia que un Siervo o una Bestia fuera a ganar.
+Las Bestias no ganan experiencia y, por tanto, nunca suben de rango. Ignora cualquier experiencia que una Bestia fuera a ganar.
 
 ### Tiradas de avance
 

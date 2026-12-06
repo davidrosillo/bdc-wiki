@@ -5,6 +5,8 @@ title: Aquelarres de la Muerte
 
 # Aquelarres de la Muerte
 
+![Aquelarres de la Muerte](/img/art/death-covens.png)
+
 La Ciudad es un lugar de muerte. La Putrefacción Negra ha dejado a la población diezmada, con cadáveres apilados en las calles o arrojados a fosas comunes. Su hedor impregna ahora la tierra misma, donde ha adquirido una oscura voluntad propia.
 
 Cada noche, cuando el sol se hunde tras el horizonte occidental y la luna ocupa su lugar, los muertos de antaño despiertan de su letargo. Los antiguos túmulos más allá de los límites orientales de la Ciudad vuelven a agitarse, mientras la tierra de los numerosos cementerios de la Ciudad hierve con los muertos que se alzan.
@@ -118,7 +120,13 @@ Alrededor de los terrenos de tu bastión crecen enmarañados matorrales en los q
 
 Los huesos de generaciones pasadas se acumulan en esta cámara mórbida, apilados en grandes montones y dispuestos en hornacinas a lo largo de sus muros. No faltan restos con los que dar forma a nuevos siervos esqueléticos.
 
-- **Restos Osificados:** Reduce en 10 monedas de plata el coste de reclutar guerreros **Esqueleto** para tu banda.
+- **Guardia Esqueleto:** En el paso 6 de la secuencia posterior a la batalla, puedes elegir 1 Guerrero Esqueleto amigo para que se convierta en un Guardia Esqueleto. Tu banda puede tener hasta 3 Guardias Esqueleto en cualquier momento.
+
+  Los Guardias Esqueleto tienen el siguiente perfil:
+
+  | Mov. | Filo | Arco | Armadura | Iniciativa | Voluntad | Vida |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 4" | 3+ | 4+ | 6+ | 3 | 3 | 5 |
 
 ### Cripta Exhumada
 
@@ -171,7 +179,7 @@ Los restos de un poderoso nigromante son traídos a tu Bastión y consagrados de
 
 | Guerrero | Coste |
 | :--- | :---: |
-| 0-3 Criado | 45p |
+| 0-1 Criado | 45p |
 | Guerrero Esqueleto | 40p |
 | Zombi | 35p |
 

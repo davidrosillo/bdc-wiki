@@ -96,7 +96,7 @@ At the end of the round, remove the vortex.
 
 Pick a visible friendly fighter within 15" of the caster to be the target. Heal d3 life points to the target.
 
-**Critical Cast [10+]:** Heal 3 life points instead of d3.
+**Critical Cast [9+]:** Heal 3 life points instead of d3.
 
 ---
 

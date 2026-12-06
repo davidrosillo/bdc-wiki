@@ -5,7 +5,7 @@ title: Wargear & Terrain
 
 ## Wargear
 
-Every fighter can be equipped with wargear, which is divided into 4 types: melee weapons, ranged weapons, armour and items.
+Every fighter can be equipped with wargear, which is divided into four types: melee weapons, ranged weapons, armour and items.
 
 ### Carrying Limit
 
@@ -49,7 +49,7 @@ Every weapon has a profile which details its values and weapon traits. Examples 
 
 ### Range
 
-Melee weapons do not have a Range value, but ranged weapons do. A weapon’s Range value determines the maximum distance in inches a target can be for a ranged attack.
+Melee weapons do not have a Range value, but ranged weapons do. A weapon’s Range value determines the maximum distance in inches a target can be from the attacking fighter.
 
 ### Attacks
 
@@ -110,12 +110,6 @@ Here are some example pieces of armour:
 *Armour value 4+, 40 silver*
 
 Fighters equipped with this armour cannot be equipped with two-handed ranged weapons with the exception of a Brace of Pistols.
-
-### Warded Robes
-
-*Armour value 6+, 10 silver*
-
-Roll a dice each time a fighter equipped with this armour is targeted by a spell cast by an enemy fighter. On a 4+, the spell has no effect on this fighter.
 
 ---
 
