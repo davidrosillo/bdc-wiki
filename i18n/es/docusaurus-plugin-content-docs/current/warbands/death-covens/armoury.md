@@ -43,7 +43,7 @@ title: Armería del Aquelarre
 | :--- | :---: |
 | Hoja Maldita | 40p |
 | Gran Maza | 38p |
-| Hacha [Pesada](/docs/battles/weapon-traits-and-templates#pesada) | 42p |
+| Hacha Pesada | 42p |
 
 **Armadura**
 
@@ -142,7 +142,7 @@ Puedes usar cualquier arma para representar el Arma encantada.
 | Mayal | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | 14p |
 | Gran Maza | 3 | -1 | 2 | d3+1 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 38p |
 | Alabarda | 3 | -1 | 1 | d3+1 | [Preparada](/docs/battles/weapon-traits-and-templates#preparada), [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 34p |
-| Hacha [Pesada](/docs/battles/weapon-traits-and-templates#pesada) | 3 | -2 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 42p |
+| Hacha Pesada | 3 | -2 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 42p |
 | Hoja de ogro | 3 | -1 | 2 | d3+1 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 36p |
 | Arma a dos manos de ogro | 3 | -2 | 3 | d3+2 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 50p |
 | Maza de ogro | 3 | -1 | 2 | d3+1 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 38p |
@@ -174,7 +174,7 @@ Consulta las reglas completas en las Reglas básicas.
 | **[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
 | **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
 | **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o quedar con 1 de vida |
-| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) |
+| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana Aparatosa |
 | **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque en mano torpe |
 | **[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)** | -1 a las tiradas de ataque |
 | **[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)** | No puede parar ni ser parada |

@@ -10,7 +10,7 @@ sidebar_position: 4
 
 ### Purveyor of Poisons
 
-This fighter's melee weapons gain the [Poison](/docs/battles/weapon-traits-and-templates#poison) weapon trait. If a weapon already has the Poison weapon trait, improve the Rend value of that weapon by 1 instead.
+This fighter's melee weapons gain the [Poison](/docs/battles/weapon-traits-and-templates#poison) weapon trait. If a weapon already has the [Poison](/docs/battles/weapon-traits-and-templates#poison) weapon trait, improve the Rend value of that weapon by 1 instead.
 
 ### Dirty Fighter
 

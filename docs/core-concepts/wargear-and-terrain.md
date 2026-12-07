@@ -73,7 +73,7 @@ The Damage value of a weapon determines how many points of life a fighter loses 
 
 ### Weapon Traits
 
-Weapons can have 1 or more weapon traits. For example the Club has the Bludgeon and Off-hand weapon traits. You can find the full rules for all the different weapon traits.
+Weapons can have 1 or more weapon traits. For example the Club has the [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon) and [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) weapon traits. You can find the full rules for all the different weapon traits.
 
 ### Weapon Trait Reminders
 
@@ -109,7 +109,7 @@ Here are some example pieces of armour:
 
 *Armour value 4+, 40 silver*
 
-Fighters equipped with this armour cannot be equipped with two-handed ranged weapons with the exception of a [Brace](/docs/battles/weapon-traits-and-templates#brace) of Pistols.
+Fighters equipped with this armour cannot be equipped with two-handed ranged weapons with the exception of a Brace of Pistols.
 
 ---
 

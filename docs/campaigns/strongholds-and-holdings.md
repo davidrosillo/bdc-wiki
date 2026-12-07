@@ -253,7 +253,7 @@ A black droplet is painted on the sign that hangs above the door of this ill-fav
 
 **Income:** 15 silver.
 
-**Poisonous Wares:** Each time you collect income from this holding, you receive d3 Vials of [Poison](/docs/battles/weapon-traits-and-templates#poison).
+**Poisonous Wares:** Each time you collect income from this holding, you receive d3 Vials of Poison.
 
 #### 63 - Merchant's Warehouse
 Down by canal-side, you find a storehouse filled with cloth and spices. You'll need to move its wares quickly before it is discovered and stripped bare by thieves and rivals.

@@ -49,7 +49,7 @@ Cada guerrero amigo dentro de la plantilla es objetivo y recupera d3 de vida.
 - **Tipo:** Hechizo de encantamiento
 - **Valor de lanzamiento:** `[8+]`
 
-Elige un guerrero amigo a 6" o menos del guerrero lanzador como objetivo. Ese guerrero tiene una bendición pútrida hasta el final de la ronda. Mientras un guerrero tenga una bendición pútrida, sus Armas cuerpo a cuerpo ganan los rasgos de arma [Arcana](/docs/battles/weapon-traits-and-templates#arcana) y [Veneno](/docs/battles/weapon-traits-and-templates#veneno).
+Elige un guerrero amigo a 6" o menos del guerrero lanzador como objetivo. Ese guerrero tiene una bendición pútrida hasta el final de la ronda. Mientras un guerrero tenga una bendición pútrida, sus Armas cuerpo a cuerpo ganan los rasgos de arma Arcana y Veneno.
 
 - **Lanzamiento crítico `[10+]`:** Aumenta el alcance del hechizo de 6" a 12".
 

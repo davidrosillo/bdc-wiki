@@ -230,7 +230,7 @@ Consulta las reglas completas.
 | **[Guardia](/docs/battles/weapon-traits-and-templates#guardia)** | 1 fallo puede parar un impacto |
 | **[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
 | **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
-| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) |
+| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana Aparatosa |
 | **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque en mano torpe |
 | **[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)** | -1 a las tiradas de ataque |
 | **[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)** | No puede parar ni ser parada |
@@ -248,7 +248,7 @@ Consulta las reglas completas.
 | Par de pistolas | 12" | 2 | -1 | 2 | d6+1 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [Recarga](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 30p |
 | Ballesta | 20" | 1 | -1 | 1 | d6 | [Recarga](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 20p |
 | Bombas incendiarias | 8" | 1 | - | d3+1 | - | Explosión, Un solo uso, Rara 0-1, Terror | 34p |
-| Lanzallamas | [Llamas](/docs/battles/weapon-traits-and-templates#llamas) | 1 | - | d3+1 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), Rara 0-1, [Recarga](/docs/battles/weapon-traits-and-templates#recarga), Terror, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 70p |
+| Lanzallamas | Llamas | 1 | - | d3+1 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), Rara 0-1, [Recarga](/docs/battles/weapon-traits-and-templates#recarga), Terror, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 70p |
 | Ballesta de mano | 12" | 1 | - | 1 | d6 | [Recarga](/docs/battles/weapon-traits-and-templates#recarga) | 16p |
 | Arco largo | 28" | 1 | -1 | d3 | d6 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 26p |
 | Rifle largo | 30" | 1 | -2 | 2 | d6+2 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 70p |

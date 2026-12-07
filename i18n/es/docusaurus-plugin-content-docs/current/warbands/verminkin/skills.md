@@ -10,7 +10,7 @@ sidebar_position: 4
 
 ### Proveedor de venenos
 
-Las armas cuerpo a cuerpo de este guerrero ganan el rasgo de arma [Veneno](/docs/battles/weapon-traits-and-templates#veneno). Si un arma ya tiene el rasgo de arma Veneno, mejora el valor de Penetración de esa arma en 1 en su lugar.
+Las armas cuerpo a cuerpo de este guerrero ganan el rasgo de arma Veneno. Si un arma ya tiene el rasgo de arma Veneno, mejora el valor de Penetración de esa arma en 1 en su lugar.
 
 ### Luchador sucio
 

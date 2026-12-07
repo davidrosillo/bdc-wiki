@@ -150,8 +150,8 @@ Set upon the steeple of your stronghold, this rock of dark crystal acts as a pow
 
 Your wretches are put to work, dismantling the trinkets of the living to fashion something of use.
 
-- **[Arcane](/docs/battles/weapon-traits-and-templates#arcane) Extraction:** Keep a tally on your warband roster of how many Curiosities you sell. In step 6 of the aftermath sequence, if the tally is 5 or more, you can pick 1 of the following items, then reset the tally to 0:
-  - 3 Vials of [Poison](/docs/battles/weapon-traits-and-templates#poison)
+- **Arcane Extraction:** Keep a tally on your warband roster of how many Curiosities you sell. In step 6 of the aftermath sequence, if the tally is 5 or more, you can pick 1 of the following items, then reset the tally to 0:
+  - 3 Vials of Poison
   - Book of Funeral Rites
   - Writ of Sorcery
   - Ivory Momento Mori

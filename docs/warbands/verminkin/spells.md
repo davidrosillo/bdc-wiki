@@ -130,7 +130,7 @@ Each fighter in its area is hit with the following attack:
 | :---: | :---: |
 | - | d3 |
 
-Each fighter hit by the spell becomes poisoned, (see Poison weapon trait).
+Each fighter hit by the spell becomes poisoned, (see [Poison](/docs/battles/weapon-traits-and-templates#poison) weapon trait).
 
 **Critical Cast [12+]:** It does not scatter.
 

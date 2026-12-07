@@ -123,7 +123,7 @@ You order your underlings to construct pens beneath the stronghold, where giant 
 
 You construct a second warlock's den enabling you to bring another to your domain. Unsurprisingly, the two warlocks despise each other and are always trying to one-up the other.
 
-- **[Arcane](/docs/battles/weapon-traits-and-templates#arcane) Rivalry:** Your warband can include 0-2 Verminkin Warlocks. In addition, once per battle, when a friendly Verminkin Warlock activates while they are within 6" of another friendly Verminkin Warlock, they can attempt to one-up the other. If they do so, you can re-roll casting rolls for them that activation.
+- **Arcane Rivalry:** Your warband can include 0-2 Verminkin Warlocks. In addition, once per battle, when a friendly Verminkin Warlock activates while they are within 6" of another friendly Verminkin Warlock, they can attempt to one-up the other. If they do so, you can re-roll casting rolls for them that activation.
 
 ### Splicer
 

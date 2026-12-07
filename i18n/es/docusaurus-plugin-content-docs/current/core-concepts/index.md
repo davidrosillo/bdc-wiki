@@ -49,7 +49,7 @@ Los dados estándar de seis caras se denominan d6 o simplemente dados. Si una re
 
 ### Modificadores y tiradas naturales
 
-Las tiradas de dados a menudo se ven modificadas de alguna manera. Por ejemplo, el rasgo de arma [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) resta 1 a las tiradas de ataque. Esto significa que un resultado de 4 se convierte en un 3, un resultado de 5 se convierte en un 4 y así sucesivamente.
+Las tiradas de dados a menudo se ven modificadas de alguna manera. Por ejemplo, el rasgo de arma Aparatosa resta 1 a las tiradas de ataque. Esto significa que un resultado de 4 se convierte en un 3, un resultado de 5 se convierte en un 4 y así sucesivamente.
 
 Si una regla se refiere a una **tirada natural**, significa la tirada del dado sin tener en cuenta ningún modificador. Por ejemplo, al hacer tiradas de ataque, las tiradas naturales de 6 son impactos críticos. Esto significa que si el dado tirado muestra un 6, es un impacto crítico independientemente de cualquier modificador.
 

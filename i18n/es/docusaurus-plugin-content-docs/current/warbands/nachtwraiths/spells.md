@@ -25,7 +25,7 @@ Elige a un guerrero aliado visible a 6" o menos del lanzador como objetivo, y lu
 
 Mientras un arma sea una hoja fantasma:
 
-- Gana el rasgo de arma [Arcana](/docs/battles/weapon-traits-and-templates#arcana).
+- Gana el rasgo de arma Arcana.
 - Resta 1 a las tiradas de parada realizadas contra sus ataques.
 
 **Lanzamiento crítico [10+]:** Aumenta el alcance del hechizo de 6" a 12".

@@ -21,7 +21,7 @@ Mientras este guerrero sea el guerrero defensor y el guerrero atacante no haya c
 
 ### Fuerza Impía
 
-Las armas cuerpo a cuerpo de este guerrero ganan el rasgo de arma [Contundente](/docs/battles/weapon-traits-and-templates#contundente).
+Las armas cuerpo a cuerpo de este guerrero ganan el rasgo de arma Contundente.
 
 ### Curación Sobrenatural
 

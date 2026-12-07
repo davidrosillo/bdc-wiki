@@ -90,7 +90,7 @@ Coloca la [plantilla de llamas](/docs/battles/weapon-traits-and-templates#planti
 
 *Hechizo de encantamiento — Valor de lanzamiento [7+]*
 
-Elige un guerrero amigo a 6" o menos del lanzador para que sea el objetivo, y después elige 1 de las armas cuerpo a cuerpo del objetivo para que sea fétida hasta el final de la ronda. Mientras un arma sea fétida, gana los rasgos de arma [Arcana](/docs/battles/weapon-traits-and-templates#arcana) y [Veneno](/docs/battles/weapon-traits-and-templates#veneno).
+Elige un guerrero amigo a 6" o menos del lanzador para que sea el objetivo, y después elige 1 de las armas cuerpo a cuerpo del objetivo para que sea fétida hasta el final de la ronda. Mientras un arma sea fétida, gana los rasgos de arma Arcana y Veneno.
 
 **Lanzamiento crítico [10+]:** Aumenta el alcance del hechizo de 6" a 12".
 

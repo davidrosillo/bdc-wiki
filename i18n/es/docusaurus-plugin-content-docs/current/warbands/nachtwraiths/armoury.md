@@ -18,7 +18,7 @@ title: Armería Espectral
 | Daga | 10p |
 | Mayal | 14p |
 | Gran Garrote/Martillo de guerra | 38p |
-| Hacha [Pesada](/docs/battles/weapon-traits-and-templates#pesada) | 42p |
+| Hacha Pesada | 42p |
 | Mayal Pesado | 38p |
 | Guadaña | 22p |
 | Lanza | 16p |
@@ -113,7 +113,7 @@ Puedes usar cualquier arma para representar el Arma encantada.
 | Mayal | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | 14p |
 | Gran Garrote/Martillo de guerra | 3 | -1 | 2 | d3+1 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 38p |
 | Alabarda | 3 | -1 | 1 | d3+1 | [Preparada](/docs/battles/weapon-traits-and-templates#preparada), [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 34p |
-| Hacha [Pesada](/docs/battles/weapon-traits-and-templates#pesada) | 3 | -2 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 42p |
+| Hacha Pesada | 3 | -2 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 42p |
 | Mayal Pesado | 3 | -1 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa), [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | 38p |
 | Guadaña | 3 | - | 1 | d3+1 | Barrido, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 22p |
 | Lanza | 3 | - | 1 | d3 | [Preparada](/docs/battles/weapon-traits-and-templates#preparada), [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 16p |
@@ -146,7 +146,7 @@ Consulta las reglas completas en el Capítulo 2.
 | **[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
 | **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
 | **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o quedar con 1 de vida |
-| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) |
+| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana Aparatosa |
 | **Rara** | Limitada por el número indicado |
 | **[Recarga](/docs/battles/weapon-traits-and-templates#recarga)** | Renuncia a un Movimiento o Acción para recargar |
 | **Barrido** | Los impactos críticos también infligen 1 de daño a otro guerrero enemigo a 2" o menos del atacante |

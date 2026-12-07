@@ -151,8 +151,8 @@ Colocada en lo alto del chapitel de tu bastión, esta roca de cristal oscuro act
 
 Tus miserables son puestos a trabajar, desmontando las baratijas de los vivos para fabricar algo útil.
 
-- **Extracción [Arcana](/docs/battles/weapon-traits-and-templates#arcana):** Lleva la cuenta en tu lista de banda de cuántas Curiosidades vendes. En el paso 6 de la secuencia posterior a la batalla, si la cuenta es de 5 o más, puedes elegir 1 de los siguientes objetos y luego reiniciar la cuenta a 0:
-  - 3 Viales de [Veneno](/docs/battles/weapon-traits-and-templates#veneno)
+- **Extracción Arcana:** Lleva la cuenta en tu lista de banda de cuántas Curiosidades vendes. En el paso 6 de la secuencia posterior a la batalla, si la cuenta es de 5 o más, puedes elegir 1 de los siguientes objetos y luego reiniciar la cuenta a 0:
+  - 3 Viales de Veneno
   - Libro de Ritos Funerarios
   - Edicto de Hechicería
   - Memento Mori de Marfil

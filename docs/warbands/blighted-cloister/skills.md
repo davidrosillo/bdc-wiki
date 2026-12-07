@@ -50,7 +50,7 @@ Each time this fighter activates, if it has suffered any damage, roll a dice. On
 
 This fighter cannot be poisoned.
 
-In addition, when this fighter is taken down, roll a dice for each enemy fighter within 6". On a 4+, they become poisoned (see Poison weapon trait).
+In addition, when this fighter is taken down, roll a dice for each enemy fighter within 6". On a 4+, they become poisoned (see [Poison](/docs/battles/weapon-traits-and-templates#poison) weapon trait).
 
 ### Toxic Miasma
 

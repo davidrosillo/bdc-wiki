@@ -224,7 +224,7 @@ Mientras este guerrero esté trabado en cuerpo a cuerpo, puede usar este objeto 
 
 Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
 
-**Aplicar veneno [Acción adicional]:** Elige 1 de las armas cuerpo a cuerpo de este guerrero; durante el resto de la batalla tendrá el rasgo de arma [Veneno](/docs/battles/weapon-traits-and-templates#veneno).
+**Aplicar veneno [Acción adicional]:** Elige 1 de las armas cuerpo a cuerpo de este guerrero; durante el resto de la batalla tendrá el rasgo de arma Veneno.
 
 ### 56 - Bálsamo de rosa negra
 *Curiosidad, Objeto de alijo, 3d6 de plata*
@@ -258,7 +258,7 @@ Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este obje
 
 | Alcance | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Llamas](/docs/battles/weapon-traits-and-templates#llamas) | 1 | - | 1d3 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), [Miedo](/docs/battles/weapon-traits-and-templates#miedo) |
+| Llamas | 1 | - | 1d3 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), [Miedo](/docs/battles/weapon-traits-and-templates#miedo) |
 
 **Recordatorio de rasgos de arma**
 
@@ -297,7 +297,7 @@ El objeto contiene 3+1d3 balas de plata. Lleva la cuenta de cuántas quedan dura
 
 **Cargar bala de plata [Acción adicional]:** Para el siguiente ataque a distancia que realice este guerrero en esta activación con un arma válida, se aplica lo siguiente:
 - Mejora en 1 el valor de Penetración.
-- Obtiene el rasgo de arma [Arcana](/docs/battles/weapon-traits-and-templates#arcana).
+- Obtiene el rasgo de arma Arcana.
 
 **Recordatorio de rasgos de arma**
 

@@ -95,10 +95,10 @@ See the full rules in Chapter 2 - Battles (Weapon Traits).
 | Trait | Reminder |
 | :--- | :--- |
 | **[Arcane](/docs/battles/weapon-traits-and-templates#arcane)** | Critical hits on 5+ |
-| **[Blast](/docs/battles/weapon-traits-and-templates#blast)** | [Blast](/docs/battles/weapon-traits-and-templates#blast) template. Miss scatters d6×2" |
+| **[Blast](/docs/battles/weapon-traits-and-templates#blast)** | Blast template. Miss scatters d6×2" |
 | **[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)** | Critical hits deal 1 damage when saved |
 | **[Brace](/docs/battles/weapon-traits-and-templates#brace)** | Initiative vs charging fighters |
-| **[Flame](/docs/battles/weapon-traits-and-templates#flame)** | [Flame](/docs/battles/weapon-traits-and-templates#flame) template. Auto-hits |
+| **[Flame](/docs/battles/weapon-traits-and-templates#flame)** | Flame template. Auto-hits |
 | **[Guard](/docs/battles/weapon-traits-and-templates#guard)** | 1 miss can parry a hit |
 | **[Heavy](/docs/battles/weapon-traits-and-templates#heavy)** | Move or Attack |
 | **[Misfire](/docs/battles/weapon-traits-and-templates#misfire)** | On a natural 1 |
@@ -106,7 +106,7 @@ See the full rules in Chapter 2 - Battles (Weapon Traits).
 | **[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)** | Can be used off-hand: 1 attack |
 | **[One-use](/docs/battles/weapon-traits-and-templates#one-use)** | 1 attack per battle |
 | **[Poison](/docs/battles/weapon-traits-and-templates#poison)** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
-| **[Polearm](/docs/battles/weapon-traits-and-templates#polearm)** | Can be equipped with a Held Item, gains [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) |
+| **[Polearm](/docs/battles/weapon-traits-and-templates#polearm)** | Can be equipped with a Held Item, gains Unwieldy |
 | **Rare** | Limited by the number listed |
 | **[Reload](/docs/battles/weapon-traits-and-templates#reload)** | Forgo a Move or Action to reload |
 | **[Scare](/docs/battles/weapon-traits-and-templates#scare)** | Unengaged fighters pass [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) or scatter d6" |
@@ -139,8 +139,8 @@ See the full rules in Chapter 2 - Battles (Weapon Traits).
 | 2d6 | Miscast Roll | Effect |
 | :---: | :--- | :--- |
 | **2** | **Inferno of Sorcery** | Spell fails ◆ Caster is taken down ◆ Centre the blast template on them ◆ All other fighters under suffer d6 damage. |
-| **3-5** | **[Arcane](/docs/battles/weapon-traits-and-templates#arcane) Explosion** | Spell fails ◆ Centre the blast template on them. All fighters under suffer d3 damage. |
-| **6-7** | **Drained Magic** | Spell fails ◆ Caster cannot use [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Actions for the rest of battle. |
+| **3-5** | **Arcane Explosion** | Spell fails ◆ Centre the blast template on them. All fighters under suffer d3 damage. |
+| **6-7** | **Drained Magic** | Spell fails ◆ Caster cannot use Arcane Actions for the rest of battle. |
 | **8+** | **Uncontrolled Burst of Power** | Caster suffers d3 damage ◆ If not taken down, spell is critically cast. |
 
 ---

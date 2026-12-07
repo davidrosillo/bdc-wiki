@@ -100,7 +100,7 @@ Every Guild Mercenaries warband controls one of the following strongholds during
 **Special Rules:**
 
 - **Sorcerous Study:** Each battle, before you determine prepared spells, you can pick 1 friendly Wizard in your warband. Instead of randomly determining the spell they have prepared from a Spell Lore, you can pick.
-- **Master the [Arcane](/docs/battles/weapon-traits-and-templates#arcane):** Each battle, keep a tally of how many spells each friendly Wizard critically casts. In step 3 of the aftermath sequence, each friendly Wizard earns 5 bonus experience for each spell they critically cast in the battle.
+- **Master the Arcane:** Each battle, keep a tally of how many spells each friendly Wizard critically casts. In step 3 of the aftermath sequence, each friendly Wizard earns 5 bonus experience for each spell they critically cast in the battle.
 
 ---
 
@@ -142,7 +142,7 @@ During the campaign, Guild Mercenaries warbands will be able to upgrade their st
 
 *You employ an armourer to keep the warband's equipment in good condition. A small forge is built at the rear of the stronghold, and day and night you hear the ringing of their hammer.*
 
-- **[Heavy](/docs/battles/weapon-traits-and-templates#heavy) Infantry:** Up to 3 Henchmen in your warband can be equipped with Full-plate Armour.
+- **Heavy Infantry:** Up to 3 Henchmen in your warband can be equipped with Full-plate Armour.
   In addition, keep an armourer tally on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to the tally. Then, if the tally is 10 or more, you can add a set of Full-plate armour to your stash and reset the tally to zero.
 
 ---

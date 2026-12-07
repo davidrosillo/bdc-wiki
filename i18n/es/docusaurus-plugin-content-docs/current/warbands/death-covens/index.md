@@ -120,7 +120,7 @@ Alrededor de los terrenos de tu bastión crecen enmarañados matorrales en los q
 
 Los huesos de generaciones pasadas se acumulan en esta cámara mórbida, apilados en grandes montones y dispuestos en hornacinas a lo largo de sus muros. No faltan restos con los que dar forma a nuevos siervos esqueléticos.
 
-- **[Guardia](/docs/battles/weapon-traits-and-templates#guardia) Esqueleto:** En el paso 6 de la secuencia posterior a la batalla, puedes elegir 1 Guerrero Esqueleto amigo para que se convierta en un Guardia Esqueleto. Tu banda puede tener hasta 3 Guardias Esqueleto en cualquier momento.
+- **Guardia Esqueleto:** En el paso 6 de la secuencia posterior a la batalla, puedes elegir 1 Guerrero Esqueleto amigo para que se convierta en un Guardia Esqueleto. Tu banda puede tener hasta 3 Guardias Esqueleto en cualquier momento.
 
   Los Guardias Esqueleto tienen el siguiente perfil:
 
@@ -138,7 +138,7 @@ En lo profundo bajo tu bastión yacen los restos de un guerrero antiguo y podero
 
 Contratas a un criado con conocimientos sobre diversas toxinas. Al caer cada noche, prepara un frasco fresco de veneno.
 
-- **Trabajo Nocturno:** En el paso seis de la secuencia posterior a la batalla, recibes 1 **Frasco de [Veneno](/docs/battles/weapon-traits-and-templates#veneno)**.
+- **Trabajo Nocturno:** En el paso seis de la secuencia posterior a la batalla, recibes 1 **Frasco de Veneno**.
 
 ### Torre de las Gárgolas
 

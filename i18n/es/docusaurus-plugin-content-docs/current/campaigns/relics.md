@@ -283,7 +283,7 @@ Cualquier Líder o Campeón puede equiparse con un Hacha de verdugo.
 #### 63 - Alabarda de la Ciudad
 *Arma cuerpo a cuerpo, Reliquia, 50 de plata*
 
-*Inscrita con la insignia de la Ciudad, esta arma de asta fue empuñada antaño por un oficial de la [Guardia](/docs/battles/weapon-traits-and-templates#guardia) de la Ciudad, encargado de mantener el orden en sus calles.*
+*Inscrita con la insignia de la Ciudad, esta arma de asta fue empuñada antaño por un oficial de la Guardia de la Ciudad, encargado de mantener el orden en sus calles.*
 
 Cualquier Líder o Campeón puede equiparse con una Alabarda de la Ciudad.
 
@@ -307,7 +307,7 @@ Cualquier Líder o Campeón puede equiparse con una Alabarda de la Ciudad.
 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia) | 1 fallo puede parar un impacto |
 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | Puede usarse en mano torpe: 1 ataque |
 | [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Hasta ser curado o quedar con 1 de Vida |
-| [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta) | Puede equiparse con un objeto empuñado, gana [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) |
+| [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta) | Puede equiparse con un objeto empuñado, gana Aparatosa |
 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 1 por guerrero. Sin ataque con mano torpe |
 | [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | -1 a las tiradas de ataque |
 | [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | No puede parar ni ser parada |
@@ -361,9 +361,9 @@ Por ejemplo, si sacas un 3 y luego un 1 en la tabla «Hojas de los Santos», la 
 
 | 1d6 | Nombre: Prefijo | 1.ª propiedad | Nombre: Sufijo | 2.ª propiedad |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | La Consagrada | Tiene el rasgo de arma [Guardia](/docs/battles/weapon-traits-and-templates#guardia). | Defensora | Tiene el rasgo de arma [Preparada](/docs/battles/weapon-traits-and-templates#preparada). |
-| 2 | La Argentada (Azogue) | Aumenta el valor de Ataques a 4. | Castigadora | Tiene el rasgo de arma [Contundente](/docs/battles/weapon-traits-and-templates#contundente). |
-| 3 | La Argéntea | Mejora en 1 el valor de Penetración. | Gran Hoja | - Tiene los rasgos de arma [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) y [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa).<br/>- Aumenta en 1 los valores de Daño y Daño crítico. |
+| 1 | La Consagrada | Tiene el rasgo de arma Guardia. | Defensora | Tiene el rasgo de arma Preparada. |
+| 2 | La Argentada (Azogue) | Aumenta el valor de Ataques a 4. | Castigadora | Tiene el rasgo de arma Contundente. |
+| 3 | La Argéntea | Mejora en 1 el valor de Penetración. | Gran Hoja | - Tiene los rasgos de arma A dos manos y Aparatosa.<br/>- Aumenta en 1 los valores de Daño y Daño crítico. |
 | 4 | La Justa | Aumenta en 1 el valor de Daño crítico. | del Exorcismo | **Regla especial:** Exorcismo: Puedes repetir las tiradas de ataque de 1 natural en ataques cuyo objetivo sea un No muerto. |
 | 5 | La Piadosa | **Regla especial:** Piadosa: Un guerrero no puede quedar envenenado mientras esté equipado con esta arma. | Azote de Demonios | **Regla especial:** Azote de Demonios: Puedes repetir las tiradas de ataque de 1 natural en ataques cuyo objetivo sea un Demonio. |
 | 6 | La Bendita por los Santos | **Regla especial:** Bendita por los Santos: Cada vez que un guerrero equipado con esta arma se active, puede curar 1 de Vida. | del Mártir | **Regla especial:** Mártir: Si un guerrero equipado con esta arma es abatido durante una acción de ataque cuerpo a cuerpo, no es abatido hasta que termine la acción y puede seguir realizando ataques y paradas. |
@@ -372,9 +372,9 @@ Por ejemplo, si sacas un 3 y luego un 1 en la tabla «Hojas de los Santos», la 
 
 | 1d6 | Nombre: Prefijo | 1.ª propiedad | Nombre: Sufijo | 2.ª propiedad |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | La Espectral | Tiene el rasgo de arma [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente). | Maza | Tiene el rasgo de arma [Contundente](/docs/battles/weapon-traits-and-templates#contundente). |
-| 2 | La Maldita | Tiene el rasgo de arma [Veneno](/docs/battles/weapon-traits-and-templates#veneno). | Segadora | Aumenta el valor de Ataques a 4. |
-| 3 | La Impía | Mejora en 1 el valor de Penetración. | Gran Hoja | - Tiene los rasgos de arma [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) y [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa).<br/>- Aumenta en 1 los valores de Daño y Daño crítico. |
+| 1 | La Espectral | Tiene el rasgo de arma Envolvente. | Maza | Tiene el rasgo de arma Contundente. |
+| 2 | La Maldita | Tiene el rasgo de arma Veneno. | Segadora | Aumenta el valor de Ataques a 4. |
+| 3 | La Impía | Mejora en 1 el valor de Penetración. | Gran Hoja | - Tiene los rasgos de arma A dos manos y Aparatosa.<br/>- Aumenta en 1 los valores de Daño y Daño crítico. |
 | 4 | La Frenética | **Regla especial:** Frenética: Suma 3 a las tiradas de carga de los guerreros equipados con esta arma. | Blasfemia | Aumenta en 1 el valor de Daño crítico. |
 | 5 | La Velada | **Regla especial:** Velada: Resta 1 a las tiradas de ataque cuerpo a cuerpo cuyo objetivo sea un guerrero equipado con esta arma. | Matabrujas | **Regla especial:** Matabrujas: Puedes repetir las tiradas de ataque de 1 natural en ataques cuyo objetivo sea un Hechicero o Sacerdote. |
 | 6 | La Forjada en Plaga | **Regla especial:** Forjada en Plaga: Al realizar [tiradas de heridas](/docs/campaigns/aftermath-sequence#paso-dos---determinar-heridas) para un guerrero abatido con esta arma, gana 1 nivel de Putrefacción Negra además de la tirada de heridas. | Bebedora de Almas | **Regla especial:** Bebedora de Almas: Cada vez que un ataque realizado con esta arma logre un impacto crítico, el guerrero equipado con esta arma cura 1 de Vida. |

@@ -31,7 +31,7 @@ If the spell miscasts, make a miscast roll on the table below:
 | 2d6 | Miscast Roll |
 | :---: | :--- |
 | **2** | **Inferno of Sorcery:** The caster erupts into an explosion of balefire.<br />The spell fails and the caster is immediately taken down. Before the caster is removed from the battlefield, centre the blast template on them. All other fighters within the area suffer d6 damage. |
-| **3-5** | **[Arcane](/docs/battles/weapon-traits-and-templates#arcane) Explosion:** The air around the caster is set ablaze with eldritch fires.<br />The spell fails. In addition, centre the blast template on the caster. All fighters within the area suffer d3 damage. |
+| **3-5** | **Arcane Explosion:** The air around the caster is set ablaze with eldritch fires.<br />The spell fails. In addition, centre the blast template on the caster. All fighters within the area suffer d3 damage. |
 | **6-7** | **Drained Magic:** The well of arcane energy this caster calls upon runs dry.<br />The spell fails. The caster cannot use arcane actions for the rest of the battle. |
 | **8+** | **Uncontrolled Burst of Power:** The caster screams in pain as they seek the tame the sorcery that surges through them.<br />The caster suffers d3 damage. If they are not taken down, the spell is critically cast. |
 

@@ -106,7 +106,7 @@ Consulta las reglas completas en el Capítulo 2 - Batallas (Rasgos de arma).
 | **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
 | **[De un solo uso](/docs/battles/weapon-traits-and-templates#de-un-solo-uso)** | 1 ataque por batalla |
 | **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al ser curado o quedar con 1 de vida |
-| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un objeto empuñado, gana [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) |
+| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un objeto empuñado, gana Aparatosa |
 | **Rara** | Limitada por el número indicado |
 | **[Recarga](/docs/battles/weapon-traits-and-templates#recarga)** | Renuncia a un movimiento o acción para recargar |
 | **[Miedo](/docs/battles/weapon-traits-and-templates#miedo)** | Guerreros no trabados superan [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o se dispersan 1d6" |

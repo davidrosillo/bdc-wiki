@@ -132,7 +132,7 @@ Consulta las reglas completas en las Reglas básicas.
 | **[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
 | **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
 | **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o quedar con 1 de vida |
-| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto de mano, gana [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) |
+| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto de mano, gana Aparatosa |
 | **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque de mano torpe |
 | **[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)** | -1 a las tiradas de Ataque |
 | **[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)** | No puede parar ni ser parada |

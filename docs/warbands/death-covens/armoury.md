@@ -42,7 +42,7 @@ sidebar_position: 2
 | :--- | :---: |
 | Cursed Blade | 40s |
 | Great Mace | 38s |
-| [Heavy](/docs/battles/weapon-traits-and-templates#heavy) Axe | 42s |
+| Heavy Axe | 42s |
 
 **Armour**
 
@@ -67,7 +67,7 @@ sidebar_position: 2
 
 | Item | Cost |
 | :--- | :---: |
-| [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Staff | 10s |
+| Arcane Staff | 10s |
 | Ensorcelled Weapon | 26s |
 | Sword | 18s |
 | Cursed Blade | 40s |
@@ -132,7 +132,7 @@ You can use any weapon to represent the Ensorcelled Weapon.
 
 | Name | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Staff | 2 | - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
+| Arcane Staff | 2 | - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
 | Axe | 3 | -1 | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 16s |
 | Club/Mace/Hammer | 3 | - | 1 | d3 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 14s |
 | Cursed Blade | 3 | -1 | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Guard](/docs/battles/weapon-traits-and-templates#guard), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand), [Poison](/docs/battles/weapon-traits-and-templates#poison) | 40s |
@@ -141,7 +141,7 @@ You can use any weapon to represent the Ensorcelled Weapon.
 | Flail | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand), [Wrap](/docs/battles/weapon-traits-and-templates#wrap) | 14s |
 | Great Mace | 3 | -1 | 2 | d3+1 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 38s |
 | Halberd | 3 | -1 | 1 | d3+1 | [Brace](/docs/battles/weapon-traits-and-templates#brace), [Polearm](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 34s |
-| [Heavy](/docs/battles/weapon-traits-and-templates#heavy) Axe | 3 | -2 | 2 | d3+1 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 42s |
+| Heavy Axe | 3 | -2 | 2 | d3+1 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 42s |
 | Ogre Blade | 3 | -1 | 2 | d3+1 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 36s |
 | Ogre Great Weapon | 3 | -2 | 3 | d3+2 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 50s |
 | Ogre Mace | 3 | -1 | 2 | d3+1 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 38s |
@@ -173,7 +173,7 @@ See the full rules in the Core Rules.
 | **[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)** | Cannot parry |
 | **[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)** | Can be used off-hand: 1 attack |
 | **[Poison](/docs/battles/weapon-traits-and-templates#poison)** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
-| **[Polearm](/docs/battles/weapon-traits-and-templates#polearm)** | Can be equipped with a Held Item, gains [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) |
+| **[Polearm](/docs/battles/weapon-traits-and-templates#polearm)** | Can be equipped with a Held Item, gains Unwieldy |
 | **[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)** | 1 per fighter. No off-hand attack |
 | **[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)** | -1 to attack rolls |
 | **[Wrap](/docs/battles/weapon-traits-and-templates#wrap)** | Cannot parry or be parried |
@@ -222,7 +222,7 @@ Once per battle, after this fighter has made a casting roll, you can re-roll the
 
 Once per battle this fighter can use the following bonus action:
 
-- **Invoke Ethereal Protection [Bonus Action]:** Until the end of the round, ignore the Rend value for attacks that target this fighter unless the weapon has the Arcane weapon trait. In addition, each time they make a successful armour roll against a melee attack, the attacking fighter suffers 1 damage.
+- **Invoke Ethereal Protection [Bonus Action]:** Until the end of the round, ignore the Rend value for attacks that target this fighter unless the weapon has the [Arcane](/docs/battles/weapon-traits-and-templates#arcane) weapon trait. In addition, each time they make a successful armour roll against a melee attack, the attacking fighter suffers 1 damage.
 
 :::note Designer's Note
 This item is designed for miniatures that feature other creatures such as spirits and ghosts on the same base. The Spirit Guardian is not considered a separate fighter for any rules.

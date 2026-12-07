@@ -114,9 +114,9 @@ Una vez que hayas otorgado una habilidad a un guerrero, no podrás otorgar la mi
 | Habilidad | Efecto |
 | --- | --- |
 | **Maestro de dos armas** | Cada vez que este guerrero ataque con un arma en mano torpe, puede realizar 2 ataques con esa arma en lugar de 1. |
-| **Instrucción de tiro** | Cada vez que este guerrero recargue un arma, puede realizar un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad). Si lo supera, no necesita renunciar a un Movimiento o Acción (ver rasgo de arma [Recarga](/docs/battles/weapon-traits-and-templates#recarga)). |
-| **Maestro de armas a dos manos** | Este guerrero ignora el rasgo de arma «[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)» en las armas cuerpo a cuerpo. |
-| **Inquebrantable** | Este guerrero ignora la regla especial [Miedo](/docs/battles/weapon-traits-and-templates#miedo) y todas las reglas que le harían dispersarse (p. ej., el rasgo de arma Terror). |
+| **Instrucción de tiro** | Cada vez que este guerrero recargue un arma, puede realizar un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad). Si lo supera, no necesita renunciar a un Movimiento o Acción (ver rasgo de arma Recarga). |
+| **Maestro de armas a dos manos** | Este guerrero ignora el rasgo de arma «Aparatosa» en las armas cuerpo a cuerpo. |
+| **Inquebrantable** | Este guerrero ignora la regla especial Miedo y todas las reglas que le harían dispersarse (p. ej., el rasgo de arma Terror). |
 | **Tipo duro** | Cada vez que este guerrero se active mientras está [malherido](/docs/core-concepts/fighter-scrolls-and-values#malherido), puede realizar un chequeo de Voluntad. Si lo supera, recupera 1 punto de vida y deja de estar malherido. |
 | **Aprendizaje rápido** | En la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence) de cada partida, este guerrero gana d6 de experiencia adicional. |
 | **Duelista** | Este guerrero puede parar impactos críticos con cualquier ataque exitoso. |

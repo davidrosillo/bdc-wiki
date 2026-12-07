@@ -77,7 +77,7 @@ De lo contrario, la batalla termina cuando una banda huye; la banda rival gana.
 
 | d6 | Hacienda del alquimista |
 | :--- | :--- |
-| 1 | **Trampa venenosa:** Cada vez que un guerrero termine una activación dentro de este salón (incluido el guerrero que registró este salón), debe superar un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o quedará envenenado (véase el rasgo de arma [Veneno](/docs/battles/weapon-traits-and-templates#veneno)). |
+| 1 | **Trampa venenosa:** Cada vez que un guerrero termine una activación dentro de este salón (incluido el guerrero que registró este salón), debe superar un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o quedará envenenado (véase el rasgo de arma Veneno). |
 | 2 | **Salón desvalijado:** Este salón no puede controlarse. |
 | 3-5 | **Salón mundano:** Sin efecto. |
 | 6 | **Cámara oculta:** Al final de cada ronda, un jugador que controle este salón obtiene 1 marca de victoria adicional.<br /><br />Además, en el paso 5 de la secuencia posterior a la batalla, el ganador recibe 2d6x5 de plata.<br /><br />Solo hay una Cámara oculta. Trata cualquier otro resultado de 6 en esta tabla como un 3-5 en su lugar. |
@@ -86,7 +86,7 @@ De lo contrario, la batalla termina cuando una banda huye; la banda rival gana.
 
 | d6 | Sede del gremio |
 | :--- | :--- |
-| 1 | **Almacén de pólvora negra:** Al final de cada ronda, un jugador que controle este salón obtiene 1 marca de victoria adicional.<br /><br />Cada vez que un guerrero en este salón realice un ataque, o sea objetivo de un ataque, con cualquiera de los siguientes rasgos de arma: Explosión, [Llamas](/docs/battles/weapon-traits-and-templates#llamas), [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), tras resolver el ataque, realiza una tirada para ver si la pólvora negra explota.<br /><br />Para ello, tira 2d6. Con un 10+, la pólvora negra explota. Si lo hace, cada guerrero en el salón sufre d6 puntos de daño. El salón ya no puede controlarse y no se realizan más tiradas para ver si la pólvora negra explota. |
+| 1 | **Almacén de pólvora negra:** Al final de cada ronda, un jugador que controle este salón obtiene 1 marca de victoria adicional.<br /><br />Cada vez que un guerrero en este salón realice un ataque, o sea objetivo de un ataque, con cualquiera de los siguientes rasgos de arma: Explosión, Llamas, Encasquillamiento, tras resolver el ataque, realiza una tirada para ver si la pólvora negra explota.<br /><br />Para ello, tira 2d6. Con un 10+, la pólvora negra explota. Si lo hace, cada guerrero en el salón sufre d6 puntos de daño. El salón ya no puede controlarse y no se realizan más tiradas para ver si la pólvora negra explota. |
 | 2 | **Salón desvalijado:** Este salón no puede controlarse. |
 | 3 | **Salón mundano:** Sin efecto. |
 | 4-5 | **Cámara del tesoro:** El guerrero que registra pasa a llevar tesoro. Si el guerrero que registra no puede llevar tesoro, el jugador que lo controla coloca en su lugar un marcador de tesoro dentro del salón. |

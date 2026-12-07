@@ -140,7 +140,7 @@ If they do so, the underdog rolls on the Underdog Bonus table (see below) once f
 
 *For example if the underdog's warband has a Warband Rating of 1,001 and their opponent's Warband Rating is 1,508 there is a difference of 507 meaning the underdog rolls on the table the maximum of 5 times.*
 
-*If they roll 1, 3, 3, 4, 6, they receive the following Underdog Bonuses: A [Poison](/docs/battles/weapon-traits-and-templates#poison) Package, A Tincture of Choice and The Hidden Holding. The result of 1 gives no bonus and the second result of 3 is discarded.*
+*If they roll 1, 3, 3, 4, 6, they receive the following Underdog Bonuses: A Poison Package, A Tincture of Choice and The Hidden Holding. The result of 1 gives no bonus and the second result of 3 is discarded.*
 
 ### Underdog Bonus Table
 
@@ -148,7 +148,7 @@ If they do so, the underdog rolls on the Underdog Bonus table (see below) once f
 | --- | --- |
 | **1** | **On Your Own...:** Your allies have not answered your call for help this time. No bonus. |
 | **2** | **Whispers and Spies:** You hear rumours of your enemy's location and move to encircle them. You can re-roll reinforcement rolls for friendly fighters this battle. |
-| **3** | **A [Poison](/docs/battles/weapon-traits-and-templates#poison) Package:** Vials of poison are delivered to your warband from an unknown sender. You receive d3 Vials of [Poison](/docs/battles/weapon-traits-and-templates#poison) that you can immediately equip to friendly fighters (any you do not equip are placed in your stash). |
+| **3** | **A Poison Package:** Vials of poison are delivered to your warband from an unknown sender. You receive d3 Vials of Poison that you can immediately equip to friendly fighters (any you do not equip are placed in your stash). |
 | **4** | **A Tincture of Choice:** A powerful benefactor arranges an alchemist to brew a potion to aid you in the battle to come. Pick 1 of the following items and either equip it to a friendly fighter or place it in your stash:<br/>• Tonic of Speed<br/>• Tonic of Strength<br/>• Tonic of Steady Aim<br/>• Tonic of Fortitude<br/>• Tonic of Mind<br/>• Tonic of Levitation<br/>These items can be found. |
 | **5** | **Silver Bounty:** An enemy of your enemy contacts you on the eve of battle. They will pay good silver to see the other warband defeated and driven away. In step 5 of the Aftermath Sequence, your warband earns d6 silver for each enemy fighter taken down during the battle. For each enemy fighter killed in the Aftermath sequence, your warband earns an additional 25 silver. |
 | **6** | **The Hidden Holding:** You learn of a holding in this area of the City, if you can drive away your rivals it is yours for the taking. Find 2 differently coloured dice and nominate 1 to be tens and the other to be units. Then, make a d66 roll using those dice and keep it hidden from your opponent, (for example, by placing it under a cup). The result of this dice roll is another Holding. Its location known only to you. If you win this battle and pick 'Seize the Prize' you can take control of this holding instead of the prize holding. |

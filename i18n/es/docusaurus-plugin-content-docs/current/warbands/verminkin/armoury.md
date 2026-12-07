@@ -224,7 +224,7 @@ Consulta las reglas completas en las Reglas básicas.
 | **[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
 | **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse con la mano torpe: 1 ataque |
 | **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o si queda 1 de vida |
-| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) |
+| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana Aparatosa |
 | **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque con la mano torpe |
 | **[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)** | -1 a las tiradas de ataque |
 | **[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)** | No puede parar ni ser parada |
@@ -237,7 +237,7 @@ Consulta las reglas completas en las Reglas básicas.
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | Cañón de arco eléctrico | 18" | 6 | - | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), Rara 0-1, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Descarga](/docs/battles/weapon-traits-and-templates#descarga) | 90p |
 | Pistola de pólvora negra | 12" | 1 | -1 | 2 | d6+1 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [Recarga](/docs/battles/weapon-traits-and-templates#recarga) | 18p |
-| Lanzallamas portátil | [Llamas](/docs/battles/weapon-traits-and-templates#llamas) | 1 | - | d3+1 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), Un solo uso, Rara 0-2, [Miedo](/docs/battles/weapon-traits-and-templates#miedo) | 40p |
+| Lanzallamas portátil | Llamas | 1 | - | d3+1 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), Un solo uso, Rara 0-2, [Miedo](/docs/battles/weapon-traits-and-templates#miedo) | 40p |
 | Ametralladora pesada | 16" | 3 | -1 | 2 | d6+1 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), Rara 0-1, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Descarga](/docs/battles/weapon-traits-and-templates#descarga) | 110p |
 | Rifle largo | 30" | 1 | -2 | 2 | d6+2 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 70p |
 | Bombas orbe | 8" | 1 | - | d3+1 | - | Explosión, Un solo uso, Rara 0-5 | 32p |

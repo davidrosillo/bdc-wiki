@@ -101,7 +101,7 @@ Elige al guerrero enemigo visible más cercano a 9" o menos del lanzador como ob
 
 *Hechizo de encantamiento — Valor de lanzamiento [7+]*
 
-Elige a un guerrero aliado a 6" o menos del lanzador como objetivo, y luego elige 1 de las armas cuerpo a cuerpo del objetivo para que quede maldita hasta el final de la ronda. Mientras un arma esté maldita, gana los rasgos de arma [Arcana](/docs/battles/weapon-traits-and-templates#arcana) y [Veneno](/docs/battles/weapon-traits-and-templates#veneno).
+Elige a un guerrero aliado a 6" o menos del lanzador como objetivo, y luego elige 1 de las armas cuerpo a cuerpo del objetivo para que quede maldita hasta el final de la ronda. Mientras un arma esté maldita, gana los rasgos de arma Arcana y Veneno.
 
 **Lanzamiento crítico [10+]:** Aumenta el alcance del hechizo de 6" a 12".
 

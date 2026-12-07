@@ -57,7 +57,7 @@ This differs to relics which are included in the cost.
 | 52 | Curious Item | Gunsmith's Kit |
 | 53 | Curious Item | Physician's Kit |
 | 54 | Curious Item | Blinding Powder |
-| 55 | Curious Item | Vial of [Poison](/docs/battles/weapon-traits-and-templates#poison) |
+| 55 | Curious Item | Vial of Poison |
 | 56 | Curious Item | Blackrose Balm |
 | **61-66** | **Prized Finds** | |
 | 61 | Prized Find | Writ of Sorcery |
@@ -224,7 +224,7 @@ While this fighter is engaged in melee, they can use this item to make the follo
 
 While this fighter is not engaged in melee, they can use this item to make the following bonus action:
 
-**Apply Poison [Bonus Action]:** Pick 1 of this fighter's melee weapons, for the rest of the battle it has the Poison weapon trait.
+**Apply [Poison](/docs/battles/weapon-traits-and-templates#poison) [Bonus Action]:** Pick 1 of this fighter's melee weapons, for the rest of the battle it has the [Poison](/docs/battles/weapon-traits-and-templates#poison) weapon trait.
 
 ### 56 - Blackrose Balm
 *Curiosity, Stash Item, 3d6 silver*
@@ -240,7 +240,7 @@ You can use this item in step 6 of the aftermath sequence. Pick a friendly fight
 
 *A sheet of parchment inscribed with arcane symbols and an incantation. When read aloud, a spell is conjured and the parchment turns to ash.*
 
-When a fighter is given this item, pick one of your faction's spell lores and randomly determine a spell from it. The fighter can use an [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Action to cast this spell even if they are not a Wizard or Priest. In addition, do not make a casting roll. Instead roll a dice: On a 1, the spell miscasts, on a 2-5 it casts, and on a 6 it critically casts.
+When a fighter is given this item, pick one of your faction's spell lores and randomly determine a spell from it. The fighter can use an Arcane Action to cast this spell even if they are not a Wizard or Priest. In addition, do not make a casting roll. Instead roll a dice: On a 1, the spell miscasts, on a 2-5 it casts, and on a 6 it critically casts.
 
 ### 62 - Ivory Memento Mori
 *Curiosity, Item, 3d6 silver*
@@ -258,13 +258,13 @@ While this fighter is not engaged in melee, they can use this item to make a ran
 
 | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Flame](/docs/battles/weapon-traits-and-templates#flame) | 1 | - | d3 | - | [Flame](/docs/battles/weapon-traits-and-templates#flame), [Scare](/docs/battles/weapon-traits-and-templates#scare) |
+| Flame | 1 | - | d3 | - | [Flame](/docs/battles/weapon-traits-and-templates#flame), [Scare](/docs/battles/weapon-traits-and-templates#scare) |
 
 **Weapon Trait Reminders**
 
 | Trait | Effect |
 | :--- | :--- |
-| [Flame](/docs/battles/weapon-traits-and-templates#flame) | [Flame](/docs/battles/weapon-traits-and-templates#flame) template. Auto-hits |
+| [Flame](/docs/battles/weapon-traits-and-templates#flame) | Flame template. Auto-hits |
 | [Scare](/docs/battles/weapon-traits-and-templates#scare) | Unengaged fighters pass [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) or scatter d6" |
 
 ### 64 - Treasure Map
@@ -293,15 +293,15 @@ While this fighter is not engaged in melee, they can use this item to make a ran
 
 The item has 3+d3 silver bullets. Keep track of how many remain during the campaign. While a fighter is equipped with this item and is equipped with an eligible weapon (see below), they can use 1 silver bullet to make the bonus action below. The item is removed when no silver bullets remain.
 
-**Eligible weapons:** Blackpowder Pistol, Blackpowder Rifle, [Brace](/docs/battles/weapon-traits-and-templates#brace) of Pistols, Heirloom Duelling Pistol, Long Rifle, Repeater Pistol.
+**Eligible weapons:** Blackpowder Pistol, Blackpowder Rifle, Brace of Pistols, Heirloom Duelling Pistol, Long Rifle, Repeater Pistol.
 
 **Load Silver Bullet [Bonus Action]:** For the next ranged attack this fighter makes this activation with an eligible weapon the following applies:
 - Improve the Rend value by 1.
-- It has the Arcane weapon trait.
+- It has the [Arcane](/docs/battles/weapon-traits-and-templates#arcane) weapon trait.
 
 **Weapon Trait Reminders**
 
 | Trait | Effect |
 | :--- | :--- |
 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane) | Critical hits on 5+ |
-| [Blast](/docs/battles/weapon-traits-and-templates#blast) | [Blast](/docs/battles/weapon-traits-and-templates#blast) template. Miss scatters d6x2" |
+| [Blast](/docs/battles/weapon-traits-and-templates#blast) | Blast template. Miss scatters d6x2" |

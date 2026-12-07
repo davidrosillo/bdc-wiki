@@ -119,7 +119,7 @@ Around the grounds of your stronghold grow tangled thickets that flower with bla
 
 The bones of generations past are gathered within this morbid chamber, stacked in great piles and arranged in alcoves along its walls. There is no shortage of remains from which to fashion new skeletal thralls.
 
-- **Skeleton [Guard](/docs/battles/weapon-traits-and-templates#guard):** In step 6 of the aftermath sequence, you can pick 1 friendly Skeleton Warrior to become a Skeleton Guard. Your warband can have up to 3 Skeleton Guards at any time.
+- **Skeleton Guard:** In step 6 of the aftermath sequence, you can pick 1 friendly Skeleton Warrior to become a Skeleton Guard. Your warband can have up to 3 Skeleton Guards at any time.
 
   Skeleton Guards have the following profile:
 

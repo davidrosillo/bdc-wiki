@@ -33,7 +33,7 @@ Empezando por el guerrero atacante, ambos jugadores eligen un arma cuerpo a cuer
 
 #### Arma de mano torpe
 
-Si un guerrero no está armado con un arma a dos manos, puede elegirse una segunda arma cuerpo a cuerpo con el rasgo de arma [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) para que la utilice (por ejemplo, una Espada y un Mangual). A esta segunda arma se la denomina arma de mano torpe.
+Si un guerrero no está armado con un arma a dos manos, puede elegirse una segunda arma cuerpo a cuerpo con el rasgo de arma Mano torpe para que la utilice (por ejemplo, una Espada y un Mangual). A esta segunda arma se la denomina arma de mano torpe.
 
 ### 3. Determinar la Iniciativa
 
@@ -158,7 +158,7 @@ Las tiradas de ataque para el Hacha del Guerrero Alimaña son 5, 5, 6; lo que re
 
 Ahora los guerreros se alternan para realizar ataques o paradas.
 
-- **(I):** El Mercenario del Gremio tiene la iniciativa y toma el primer turno. Elige parar. Normalmente, para parar, el guerrero debe descartar una de sus tiradas de ataque exitosas. Sin embargo, la Espada tiene el rasgo de arma [Guardia](/docs/battles/weapon-traits-and-templates#guardia), que permite al guerrero descartar un fallo para parar un impacto.
+- **(I):** El Mercenario del Gremio tiene la iniciativa y toma el primer turno. Elige parar. Normalmente, para parar, el guerrero debe descartar una de sus tiradas de ataque exitosas. Sin embargo, la Espada tiene el rasgo de arma Guardia, que permite al guerrero descartar un fallo para parar un impacto.
   Descarta su fallo y realiza una tirada de parada. Es un éxito. Elige parar uno de los impactos realizados por el Hacha del Guerrero Alimaña, ya que tiene mejor valor de Penetración que la Daga. Ese impacto se descarta.
 - **(II):** Ahora es el turno del Guerrero Alimaña. Realiza un ataque con el impacto restante del Hacha. El Mercenario del Gremio falla su tirada de armadura y sufre daño igual al valor de Daño del Hacha (1). Al Mercenario del Gremio le quedan ahora 3 puntos de Vida.
 - **(III):** Es el turno del Mercenario del Gremio. Ataca con su impacto crítico. El Guerrero Alimaña falla la tirada de armadura. El valor de Daño crítico de una Espada es 1d3. El jugador que controla al Mercenario del Gremio tira un dado para determinar el daño y saca un 3. El Guerrero Alimaña sufre 3 de daño y le queda 1 punto de Vida.

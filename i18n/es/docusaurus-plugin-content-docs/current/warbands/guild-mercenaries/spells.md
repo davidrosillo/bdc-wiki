@@ -25,7 +25,7 @@ Elige como objetivo al guerrero enemigo visible más cercano a 15" o menos del l
 
 Elige como objetivo a un guerrero amigo visible a 6" o menos del lanzador y luego elige 1 de las armas cuerpo a cuerpo del objetivo para que arda en llamas hasta el final de la ronda. Mientras un arma arda en llamas:
 
-- Gana el rasgo de arma [Arcana](/docs/battles/weapon-traits-and-templates#arcana).
+- Gana el rasgo de arma Arcana.
 - Mejora su atributo de Penetración en 1.
 
 **Lanzamiento crítico [10+]:** Aumenta el alcance del hechizo de 6" a 12".
