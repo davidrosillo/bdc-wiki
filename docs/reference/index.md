@@ -94,27 +94,27 @@ See the full rules in Chapter 2 - Battles (Weapon Traits).
 
 | Trait | Reminder |
 | :--- | :--- |
-| **[[Arcane](/docs/battles/weapon-traits-and-templates#arcane)](/docs/battles/weapon-traits-and-templates#arcane)** | Critical hits on 5+ |
-| **[[Blast](/docs/battles/weapon-traits-and-templates#blast)](/docs/battles/weapon-traits-and-templates#blast)** | [Blast](/docs/battles/weapon-traits-and-templates#blast) template. Miss scatters d6×2" |
-| **[[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)](/docs/battles/weapon-traits-and-templates#bludgeon)** | Critical hits deal 1 damage when saved |
-| **[[Brace](/docs/battles/weapon-traits-and-templates#brace)](/docs/battles/weapon-traits-and-templates#brace)** | Initiative vs charging fighters |
-| **[[Flame](/docs/battles/weapon-traits-and-templates#flame)](/docs/battles/weapon-traits-and-templates#flame)** | [Flame](/docs/battles/weapon-traits-and-templates#flame) template. Auto-hits |
-| **[[Guard](/docs/battles/weapon-traits-and-templates#guard)](/docs/battles/weapon-traits-and-templates#guard)** | 1 miss can parry a hit |
-| **[[Heavy](/docs/battles/weapon-traits-and-templates#heavy)](/docs/battles/weapon-traits-and-templates#heavy)** | Move or Attack |
-| **[[Misfire](/docs/battles/weapon-traits-and-templates#misfire)](/docs/battles/weapon-traits-and-templates#misfire)** | On a natural 1 |
-| **[[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)](/docs/battles/weapon-traits-and-templates#natural-weapon)** | Cannot parry |
-| **[[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)](/docs/battles/weapon-traits-and-templates#off-hand)** | Can be used off-hand: 1 attack |
-| **[[One-use](/docs/battles/weapon-traits-and-templates#one-use)](/docs/battles/weapon-traits-and-templates#one-use)** | 1 attack per battle |
-| **[[Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/battles/weapon-traits-and-templates#poison)** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
-| **[[Polearm](/docs/battles/weapon-traits-and-templates#polearm)](/docs/battles/weapon-traits-and-templates#polearm)** | Can be equipped with a Held Item, gains [[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)](/docs/battles/weapon-traits-and-templates#unwieldy) |
+| **[Arcane](/docs/battles/weapon-traits-and-templates#arcane)** | Critical hits on 5+ |
+| **[Blast](/docs/battles/weapon-traits-and-templates#blast)** | [Blast](/docs/battles/weapon-traits-and-templates#blast) template. Miss scatters d6×2" |
+| **[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)** | Critical hits deal 1 damage when saved |
+| **[Brace](/docs/battles/weapon-traits-and-templates#brace)** | Initiative vs charging fighters |
+| **[Flame](/docs/battles/weapon-traits-and-templates#flame)** | [Flame](/docs/battles/weapon-traits-and-templates#flame) template. Auto-hits |
+| **[Guard](/docs/battles/weapon-traits-and-templates#guard)** | 1 miss can parry a hit |
+| **[Heavy](/docs/battles/weapon-traits-and-templates#heavy)** | Move or Attack |
+| **[Misfire](/docs/battles/weapon-traits-and-templates#misfire)** | On a natural 1 |
+| **[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)** | Cannot parry |
+| **[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)** | Can be used off-hand: 1 attack |
+| **[One-use](/docs/battles/weapon-traits-and-templates#one-use)** | 1 attack per battle |
+| **[Poison](/docs/battles/weapon-traits-and-templates#poison)** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
+| **[Polearm](/docs/battles/weapon-traits-and-templates#polearm)** | Can be equipped with a Held Item, gains [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) |
 | **Rare** | Limited by the number listed |
-| **[[Reload](/docs/battles/weapon-traits-and-templates#reload)](/docs/battles/weapon-traits-and-templates#reload)** | Forgo a Move or Action to reload |
-| **[[Scare](/docs/battles/weapon-traits-and-templates#scare)](/docs/battles/weapon-traits-and-templates#scare)** | Unengaged fighters pass [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) or scatter d6" |
+| **[Reload](/docs/battles/weapon-traits-and-templates#reload)** | Forgo a Move or Action to reload |
+| **[Scare](/docs/battles/weapon-traits-and-templates#scare)** | Unengaged fighters pass [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) or scatter d6" |
 | **Sweep** | Critical hits also deal 1 damage to another enemy fighter within 2" of the attacker |
-| **[[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)](/docs/battles/weapon-traits-and-templates#two-handed)** | 1 per fighter. No off-hand attack |
+| **[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)** | 1 per fighter. No off-hand attack |
 | **[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)** | -1 to Attack Rolls |
-| **[[Volley](/docs/battles/weapon-traits-and-templates#volley)](/docs/battles/weapon-traits-and-templates#volley)** | Multiple targets within 3" |
-| **[[Wrap](/docs/battles/weapon-traits-and-templates#wrap)](/docs/battles/weapon-traits-and-templates#wrap)** | Cannot parry or be parried |
+| **[Volley](/docs/battles/weapon-traits-and-templates#volley)** | Multiple targets within 3" |
+| **[Wrap](/docs/battles/weapon-traits-and-templates#wrap)** | Cannot parry or be parried |
 
 ---
 

@@ -111,7 +111,7 @@ During the campaign, Verminkin warbands will be able to upgrade their stronghold
 
 You take captive a rival assassin, who is shackled in the dungeon beneath your stronghold and put to work brewing poisons for the warband. Though they resent their captivity, they are wise enough to know that disobedience will be met with a grisly end.
 
-- **Lethal Concoctions:** In step six of the aftermath sequence, you receive 1 [Vial of [Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/campaigns/curiosities#55---vial-of-poison).
+- **Lethal Concoctions:** In step six of the aftermath sequence, you receive 1 [Vial of Poison](/docs/campaigns/curiosities#55---vial-of-poison).
 
 ### Breeding Pens
 

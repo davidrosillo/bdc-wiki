@@ -46,7 +46,7 @@ sidebar_position: 2
 | Item | Cost |
 | :--- | :---: |
 | Ensorcelled Halberd | 48s |
-| [[Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/battles/weapon-traits-and-templates#poison) Blade | 25s |
+| [Poison](/docs/battles/weapon-traits-and-templates#poison) Blade | 25s |
 
 **Ranged Weapons**
 
@@ -95,7 +95,7 @@ sidebar_position: 2
 | Item | Cost |
 | :--- | :---: |
 | Dagger/Punch Dagger | 10s |
-| [[Heavy](/docs/battles/weapon-traits-and-templates#heavy)](/docs/battles/weapon-traits-and-templates#heavy)-Flail | 38s |
+| [Heavy](/docs/battles/weapon-traits-and-templates#heavy)-Flail | 38s |
 | Iron Claw | 12s |
 | Sword | 18s |
 
@@ -104,7 +104,7 @@ sidebar_position: 2
 | Item | Cost |
 | :--- | :---: |
 | Arc-Lightning Gun | 90s |
-| [[Flame](/docs/battles/weapon-traits-and-templates#flame)](/docs/battles/weapon-traits-and-templates#flame)-Canister | 40s |
+| [Flame](/docs/battles/weapon-traits-and-templates#flame)-Canister | 40s |
 
 **Items**
 
@@ -141,7 +141,7 @@ sidebar_position: 2
 
 | Item | Cost |
 | :--- | :---: |
-| [[Arcane](/docs/battles/weapon-traits-and-templates#arcane)](/docs/battles/weapon-traits-and-templates#arcane) Staff | 10s |
+| [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Staff | 10s |
 | Ensorcelled Weapon | 26s |
 
 :::note Designer's Note
@@ -191,20 +191,20 @@ You can use any weapon to represent the Ensorcelled Weapon.
 
 | Name | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Staff | 2 | - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
+| [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Staff | 2 | - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
 | Axe | 3 | -1 | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 16s |
-| Club/Mace/Hammer | 3 | - | 1 | d3 | [[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)](/docs/battles/weapon-traits-and-templates#bludgeon), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 14s |
-| Crushing Bulk | 3 | -1 | 2 | d3+1 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)](/docs/battles/weapon-traits-and-templates#natural-weapon) | - |
+| Club/Mace/Hammer | 3 | - | 1 | d3 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 14s |
+| Crushing Bulk | 3 | -1 | 2 | d3+1 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon) | - |
 | Dagger/Punch Dagger | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
-| Ensorcelled Halberd | 3 | -1 | 1 | d3+1 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [[Brace](/docs/battles/weapon-traits-and-templates#brace)](/docs/battles/weapon-traits-and-templates#brace), [[Polearm](/docs/battles/weapon-traits-and-templates#polearm)](/docs/battles/weapon-traits-and-templates#polearm), [[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)](/docs/battles/weapon-traits-and-templates#two-handed) | 48s |
+| Ensorcelled Halberd | 3 | -1 | 1 | d3+1 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Brace](/docs/battles/weapon-traits-and-templates#brace), [Polearm](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 48s |
 | Ensorcelled Weapon | 3 | -1 | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane) | 26s |
-| Flail | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand), [[Wrap](/docs/battles/weapon-traits-and-templates#wrap)](/docs/battles/weapon-traits-and-templates#wrap) | 14s |
+| Flail | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand), [Wrap](/docs/battles/weapon-traits-and-templates#wrap) | 14s |
 | Halberd | 3 | -1 | 1 | d3+1 | [Brace](/docs/battles/weapon-traits-and-templates#brace), [Polearm](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 34s |
-| [Heavy](/docs/battles/weapon-traits-and-templates#heavy)-Flail | 3 | -1 | 2 | d3+1 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)](/docs/battles/weapon-traits-and-templates#unwieldy), [Wrap](/docs/battles/weapon-traits-and-templates#wrap) | 38s |
+| [Heavy](/docs/battles/weapon-traits-and-templates#heavy)-Flail | 3 | -1 | 2 | d3+1 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy), [Wrap](/docs/battles/weapon-traits-and-templates#wrap) | 38s |
 | Iron Claw | 4 | - | 1 | 1 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 12s |
 | Nasty Bite | 4 | - | 1 | 1 | [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon), [Poison](/docs/battles/weapon-traits-and-templates#poison) | - |
 | Oversized Claw | 3 | - | 2 | d3+1 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon) | - |
-| [Poison](/docs/battles/weapon-traits-and-templates#poison) Blade | 3 | -1 | 1 | d3 | [[Guard](/docs/battles/weapon-traits-and-templates#guard)](/docs/battles/weapon-traits-and-templates#guard), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand), [Poison](/docs/battles/weapon-traits-and-templates#poison) | 25s |
+| [Poison](/docs/battles/weapon-traits-and-templates#poison) Blade | 3 | -1 | 1 | d3 | [Guard](/docs/battles/weapon-traits-and-templates#guard), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand), [Poison](/docs/battles/weapon-traits-and-templates#poison) | 25s |
 | Rat-Mutant Blade | 3 | -1 | 2 | d3+1 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 36s |
 | Spark-Drill | 3 | -3 | 1 | d3+1 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 62s |
 | Spark-Powered Fists | 3 | -2 | 2 | d3+1 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 60s |
@@ -235,12 +235,12 @@ See the full rules in the Core Rules.
 
 | Name | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| Arc-Lightning Gun | 18" | 6 | - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Heavy](/docs/battles/weapon-traits-and-templates#heavy), [[Misfire](/docs/battles/weapon-traits-and-templates#misfire)](/docs/battles/weapon-traits-and-templates#misfire), Rare 0-1, [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [[Volley](/docs/battles/weapon-traits-and-templates#volley)](/docs/battles/weapon-traits-and-templates#volley) | 90s |
-| Blackpowder Pistol | 12" | 1 | -1 | 2 | d6+1 | [Misfire](/docs/battles/weapon-traits-and-templates#misfire), [[Reload](/docs/battles/weapon-traits-and-templates#reload)](/docs/battles/weapon-traits-and-templates#reload) | 18s |
-| [Flame](/docs/battles/weapon-traits-and-templates#flame)-Canister | [Flame](/docs/battles/weapon-traits-and-templates#flame) | 1 | - | d3+1 | - | [Flame](/docs/battles/weapon-traits-and-templates#flame), [[One-use](/docs/battles/weapon-traits-and-templates#one-use)](/docs/battles/weapon-traits-and-templates#one-use), Rare 0-2, [[Scare](/docs/battles/weapon-traits-and-templates#scare)](/docs/battles/weapon-traits-and-templates#scare) | 40s |
+| Arc-Lightning Gun | 18" | 6 | - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Heavy](/docs/battles/weapon-traits-and-templates#heavy), [Misfire](/docs/battles/weapon-traits-and-templates#misfire), Rare 0-1, [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Volley](/docs/battles/weapon-traits-and-templates#volley) | 90s |
+| Blackpowder Pistol | 12" | 1 | -1 | 2 | d6+1 | [Misfire](/docs/battles/weapon-traits-and-templates#misfire), [Reload](/docs/battles/weapon-traits-and-templates#reload) | 18s |
+| [Flame](/docs/battles/weapon-traits-and-templates#flame)-Canister | [Flame](/docs/battles/weapon-traits-and-templates#flame) | 1 | - | d3+1 | - | [Flame](/docs/battles/weapon-traits-and-templates#flame), [One-use](/docs/battles/weapon-traits-and-templates#one-use), Rare 0-2, [Scare](/docs/battles/weapon-traits-and-templates#scare) | 40s |
 | [Heavy](/docs/battles/weapon-traits-and-templates#heavy) Gatling Gun | 16" | 3 | -1 | 2 | d6+1 | [Heavy](/docs/battles/weapon-traits-and-templates#heavy), [Misfire](/docs/battles/weapon-traits-and-templates#misfire), Rare 0-1, [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Volley](/docs/battles/weapon-traits-and-templates#volley) | 110s |
 | Long Rifle | 30" | 1 | -2 | 2 | d6+2 | [Heavy](/docs/battles/weapon-traits-and-templates#heavy), [Misfire](/docs/battles/weapon-traits-and-templates#misfire), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 70s |
-| Orb Bombs | 8" | 1 | - | d3+1 | - | [[Blast](/docs/battles/weapon-traits-and-templates#blast)](/docs/battles/weapon-traits-and-templates#blast), [One-use](/docs/battles/weapon-traits-and-templates#one-use), Rare 0-5 | 32s |
+| Orb Bombs | 8" | 1 | - | d3+1 | - | [Blast](/docs/battles/weapon-traits-and-templates#blast), [One-use](/docs/battles/weapon-traits-and-templates#one-use), Rare 0-5 | 32s |
 | Orb Launcher | 20" | 1 | - | d3+1 | - | [Blast](/docs/battles/weapon-traits-and-templates#blast), [Misfire](/docs/battles/weapon-traits-and-templates#misfire), Rare 0-1, [Reload](/docs/battles/weapon-traits-and-templates#reload), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 100s |
 | Repeater Pistol | 12" | 1 | -1 | 2 | d6+1 | [Misfire](/docs/battles/weapon-traits-and-templates#misfire) | 30s |
 | Rocket Launcher | 30" | 1 | -1 | d6+1 | - | [Blast](/docs/battles/weapon-traits-and-templates#blast), [Heavy](/docs/battles/weapon-traits-and-templates#heavy), [Misfire](/docs/battles/weapon-traits-and-templates#misfire), [One-use](/docs/battles/weapon-traits-and-templates#one-use), Rare 0-1, [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 75s |

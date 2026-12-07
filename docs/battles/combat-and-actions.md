@@ -81,7 +81,7 @@ If a fighter has no melee weapon, they use the Unarmed Strike melee weapon below
 
 | Weapon | Attacks | Rend | Damage | Critical Damage | Weapon Traits |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Unarmed Strike** | 2 | - | 1 | 1 | [[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)](/docs/battles/weapon-traits-and-templates#natural-weapon) |
+| **Unarmed Strike** | 2 | - | 1 | 1 | [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon) |
 
 **Weapon Trait Reminders** **
 

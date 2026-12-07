@@ -137,7 +137,7 @@ Deep beneath your stronghold lie the remains of an ancient and powerful warrior.
 
 You take a manservant with knowledge of various toxins under your employ. As each night draws to a close, they prepare a fresh vial of poison.
 
-- **A Night's Work:** In step six of the aftermath sequence, you receive 1 **[Vial of [Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/campaigns/curiosities#55---vial-of-poison)**.
+- **A Night's Work:** In step six of the aftermath sequence, you receive 1 **[Vial of Poison](/docs/campaigns/curiosities#55---vial-of-poison)**.
 
 ### Gargoyle's Tower
 

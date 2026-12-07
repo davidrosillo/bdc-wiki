@@ -57,7 +57,7 @@ This differs to relics which are included in the cost.
 | 52 | Curious Item | Gunsmith's Kit |
 | 53 | Curious Item | Physician's Kit |
 | 54 | Curious Item | Blinding Powder |
-| 55 | Curious Item | Vial of [[Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/battles/weapon-traits-and-templates#poison) |
+| 55 | Curious Item | Vial of [Poison](/docs/battles/weapon-traits-and-templates#poison) |
 | 56 | Curious Item | Blackrose Balm |
 | **61-66** | **Prized Finds** | |
 | 61 | Prized Find | Writ of Sorcery |
@@ -258,7 +258,7 @@ While this fighter is not engaged in melee, they can use this item to make a ran
 
 | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [[Flame](/docs/battles/weapon-traits-and-templates#flame)](/docs/battles/weapon-traits-and-templates#flame) | 1 | - | d3 | - | [Flame](/docs/battles/weapon-traits-and-templates#flame), [[Scare](/docs/battles/weapon-traits-and-templates#scare)](/docs/battles/weapon-traits-and-templates#scare) |
+| [Flame](/docs/battles/weapon-traits-and-templates#flame) | 1 | - | d3 | - | [Flame](/docs/battles/weapon-traits-and-templates#flame), [Scare](/docs/battles/weapon-traits-and-templates#scare) |
 
 **Weapon Trait Reminders**
 
@@ -286,7 +286,7 @@ While this fighter is not engaged in melee, they can use this item to make a ran
 
 | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 8" | 1 | -1 | d3+1 | - | [[Blast](/docs/battles/weapon-traits-and-templates#blast)](/docs/battles/weapon-traits-and-templates#blast) |
+| 8" | 1 | -1 | d3+1 | - | [Blast](/docs/battles/weapon-traits-and-templates#blast) |
 
 ### 66 - Etched Silver Bullets
 *Curiosity, Item, Consumable, d6 silver per bullet*

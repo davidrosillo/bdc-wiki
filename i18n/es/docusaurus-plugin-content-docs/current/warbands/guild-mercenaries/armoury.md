@@ -196,21 +196,21 @@ Puedes usar cualquier arma para representar el Arma encantada.
 
 | Nombre | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma | Plata |
 | --- | --- | --- | --- | --- | --- | --- |
-| Báculo arcano | 2 | - | 1 | d3 | [[Arcana](/docs/battles/weapon-traits-and-templates#arcana)](/docs/battles/weapon-traits-and-templates#arcana), [[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
+| Báculo arcano | 2 | - | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
 | Hacha | 3 | -1 | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 16p |
-| Garrote/Maza/Martillo | 3 | - | 1 | d3 | [[Contundente](/docs/battles/weapon-traits-and-templates#contundente)](/docs/battles/weapon-traits-and-templates#contundente), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 14p |
+| Garrote/Maza/Martillo | 3 | - | 1 | d3 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 14p |
 | Daga | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
 | Arma encantada | 3 | -1 | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana) | 26p |
-| Mayal | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)](/docs/battles/weapon-traits-and-templates#envolvente) | 14p |
-| Alabarda | 3 | -1 | 1 | d3+1 | [[Preparada](/docs/battles/weapon-traits-and-templates#preparada)](/docs/battles/weapon-traits-and-templates#preparada), [[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)](/docs/battles/weapon-traits-and-templates#arma-de-asta), [[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 34p |
-| Hacha pesada | 3 | -2 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)](/docs/battles/weapon-traits-and-templates#aparatosa) | 42p |
-| Estoque de noble | 4 | -1 | 1 | d3 | [[Guardia](/docs/battles/weapon-traits-and-templates#guardia)](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | - |
+| Mayal | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | 14p |
+| Alabarda | 3 | -1 | 1 | d3+1 | [Preparada](/docs/battles/weapon-traits-and-templates#preparada), [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 34p |
+| Hacha pesada | 3 | -2 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 42p |
+| Estoque de noble | 4 | -1 | 1 | d3 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | - |
 | Hoja de ogro | 3 | -1 | 2 | d3+1 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 36p |
 | Arma a dos manos de ogro | 3 | -2 | 3 | d3+2 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 50p |
 | Maza de ogro | 3 | -1 | 2 | d3+1 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 38p |
 | Lanza | 3 | - | 1 | d3 | [Preparada](/docs/battles/weapon-traits-and-templates#preparada), [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 16p |
 | Espada | 3 | - | 1 | d3 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 18p |
-| Mordisco feroz | 3 | - | 1 | d3 | [[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)](/docs/battles/weapon-traits-and-templates#arma-natural) | - |
+| Mordisco feroz | 3 | - | 1 | d3 | [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural) | - |
 | Martillo de guerra | 3 | -1 | 2 | d3+1 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 38p |
 | Mandoble | 3 | -1 | 2 | d3+1 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 42p |
 
@@ -241,14 +241,14 @@ Consulta las reglas completas.
 
 | Nombre | Alcance | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma | Plata |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Arbalesta | 24" | 1 | -2 | 3 | d6+2 | [[Pesada](/docs/battles/weapon-traits-and-templates#pesada)](/docs/battles/weapon-traits-and-templates#pesada), Rara 0-1, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 90p |
-| Pistola de pólvora negra | 12" | 1 | -1 | 2 | d6+1 | [[Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento)](/docs/battles/weapon-traits-and-templates#encasquillamiento), [[Recarga](/docs/battles/weapon-traits-and-templates#recarga)](/docs/battles/weapon-traits-and-templates#recarga) | 18p |
+| Arbalesta | 24" | 1 | -2 | 3 | d6+2 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), Rara 0-1, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 90p |
+| Pistola de pólvora negra | 12" | 1 | -1 | 2 | d6+1 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [Recarga](/docs/battles/weapon-traits-and-templates#recarga) | 18p |
 | Rifle de pólvora negra | 18" | 1 | -1 | 2 | d6+1 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [Recarga](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 24p |
 | Trabuco | 8" | d3 | - | 1 | d3 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [Recarga](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 14p |
 | Par de pistolas | 12" | 2 | -1 | 2 | d6+1 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [Recarga](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 30p |
 | Ballesta | 20" | 1 | -1 | 1 | d6 | [Recarga](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 20p |
 | Bombas incendiarias | 8" | 1 | - | d3+1 | - | Explosión, Un solo uso, Rara 0-1, Terror | 34p |
-| Lanzallamas | [[Llamas](/docs/battles/weapon-traits-and-templates#llamas)](/docs/battles/weapon-traits-and-templates#llamas) | 1 | - | d3+1 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), Rara 0-1, [Recarga](/docs/battles/weapon-traits-and-templates#recarga), Terror, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 70p |
+| Lanzallamas | [Llamas](/docs/battles/weapon-traits-and-templates#llamas) | 1 | - | d3+1 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), Rara 0-1, [Recarga](/docs/battles/weapon-traits-and-templates#recarga), Terror, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 70p |
 | Ballesta de mano | 12" | 1 | - | 1 | d6 | [Recarga](/docs/battles/weapon-traits-and-templates#recarga) | 16p |
 | Arco largo | 28" | 1 | -1 | d3 | d6 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 26p |
 | Rifle largo | 30" | 1 | -2 | 2 | d6+2 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 70p |
@@ -257,7 +257,7 @@ Consulta las reglas completas.
 | Pistola de ogro | 16" | 1 | -1 | 3 | d6+2 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [Recarga](/docs/battles/weapon-traits-and-templates#recarga) | 30p |
 | Pistola de repetición | 12" | 1 | -1 | 2 | d6+1 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento) | 30p |
 | Arco corto | 16" | 1 | - | 1 | d6 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 16p |
-| Rifle de descargas | 16" | 3 | -1 | 2 | d6+1 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), Rara 0-1, [Recarga](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Descarga](/docs/battles/weapon-traits-and-templates#descarga)](/docs/battles/weapon-traits-and-templates#descarga) | 75p |
+| Rifle de descargas | 16" | 3 | -1 | 2 | d6+1 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), Rara 0-1, [Recarga](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Descarga](/docs/battles/weapon-traits-and-templates#descarga) | 75p |
 
 ### Recordatorio de rasgos de armas a distancia
 

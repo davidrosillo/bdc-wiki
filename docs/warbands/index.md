@@ -114,9 +114,9 @@ Once you have given a skill to a fighter, you cannot give another fighter in you
 | Skill | Effect |
 | --- | --- |
 | **Dual-weapon Wielder** | Each time this fighter attacks with an off-hand weapon, they can make 2 attacks with that weapon instead of 1. |
-| **Shooting Drills** | Each time this fighter reloads a weapon, they can make a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower). If they pass, they do not need to forgo a Move or Action, (see [[Reload](/docs/battles/weapon-traits-and-templates#reload)](/docs/battles/weapon-traits-and-templates#reload) weapon trait). |
-| **Great Weapon Master** | This fighter ignores the '[[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)](/docs/battles/weapon-traits-and-templates#unwieldy)' weapon trait on Melee Weapons. |
-| **Unshakeable** | This fighter ignores the Fear special rule and all rules that would make them scatter (eg. the [[Scare](/docs/battles/weapon-traits-and-templates#scare)](/docs/battles/weapon-traits-and-templates#scare) weapon trait). |
+| **Shooting Drills** | Each time this fighter reloads a weapon, they can make a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower). If they pass, they do not need to forgo a Move or Action, (see [Reload](/docs/battles/weapon-traits-and-templates#reload) weapon trait). |
+| **Great Weapon Master** | This fighter ignores the '[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)' weapon trait on Melee Weapons. |
+| **Unshakeable** | This fighter ignores the Fear special rule and all rules that would make them scatter (eg. the [Scare](/docs/battles/weapon-traits-and-templates#scare) weapon trait). |
 | **Tough Bastard** | Each time this fighter activates while they are bloodied, they can take a Willpower test. If they pass, they heal 1 life point and are no longer bloodied. |
 | **Fast Learner** | In the aftermath sequence of each battle, this fighter earns d6 bonus experience. |
 | **Duellist** | This fighter can parry critical hits with any successful attack. |

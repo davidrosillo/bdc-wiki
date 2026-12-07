@@ -31,17 +31,17 @@ Cada arma tiene un perfil que detalla sus valores y rasgos de arma. A continuaci
 
 | Nombre | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| Garrote | 3 | - | 1 | d3 | [[Contundente](/docs/battles/weapon-traits-and-templates#contundente)](/docs/battles/weapon-traits-and-templates#contundente), [[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)](/docs/battles/weapon-traits-and-templates#mano-torpe) | 14p |
+| Garrote | 3 | - | 1 | d3 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 14p |
 | Daga | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
-| Espada | 3 | - | 1 | d3 | [[Guardia](/docs/battles/weapon-traits-and-templates#guardia)](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 18p |
+| Espada | 3 | - | 1 | d3 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 18p |
 
 ### Armas a distancia
 
 | Nombre | Alcance | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| Ballesta de mano | 12" | 1 | - | 1 | d6 | [[Recarga](/docs/battles/weapon-traits-and-templates#recarga)](/docs/battles/weapon-traits-and-templates#recarga) | 16p |
-| Arco largo | 28" | 1 | -1 | d3 | d6 | [[Pesada](/docs/battles/weapon-traits-and-templates#pesada)](/docs/battles/weapon-traits-and-templates#pesada), [[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 26p |
-| Rifle largo | 30" | 1 | -2 | 2 | d6+2 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [[Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento)](/docs/battles/weapon-traits-and-templates#encasquillamiento), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)](/docs/battles/weapon-traits-and-templates#aparatosa) | 90p |
+| Ballesta de mano | 12" | 1 | - | 1 | d6 | [Recarga](/docs/battles/weapon-traits-and-templates#recarga) | 16p |
+| Arco largo | 28" | 1 | -1 | d3 | d6 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 26p |
+| Rifle largo | 30" | 1 | -2 | 2 | d6+2 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 90p |
 
 ---
 

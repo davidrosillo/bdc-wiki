@@ -81,7 +81,7 @@ Si un guerrero no tiene ningún arma cuerpo a cuerpo, utiliza el arma cuerpo a c
 
 | Arma | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Golpe desarmado** | 2 | - | 1 | 1 | [[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)](/docs/battles/weapon-traits-and-templates#arma-natural) |
+| **Golpe desarmado** | 2 | - | 1 | 1 | [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural) |
 
 **Recordatorios de rasgos de arma** *(Consulta las reglas completas.)*
 

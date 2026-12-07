@@ -43,7 +43,7 @@ title: Armería del Aquelarre
 | :--- | :---: |
 | Hoja Maldita | 40p |
 | Gran Maza | 38p |
-| Hacha [[Pesada](/docs/battles/weapon-traits-and-templates#pesada)](/docs/battles/weapon-traits-and-templates#pesada) | 42p |
+| Hacha [Pesada](/docs/battles/weapon-traits-and-templates#pesada) | 42p |
 
 **Armadura**
 
@@ -133,15 +133,15 @@ Puedes usar cualquier arma para representar el Arma encantada.
 
 | Nombre | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| Báculo arcano | 2 | - | 1 | d3 | [[Arcana](/docs/battles/weapon-traits-and-templates#arcana)](/docs/battles/weapon-traits-and-templates#arcana), [[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
+| Báculo arcano | 2 | - | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
 | Hacha | 3 | -1 | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 16p |
-| Garrote/Maza/Martillo | 3 | - | 1 | d3 | [[Contundente](/docs/battles/weapon-traits-and-templates#contundente)](/docs/battles/weapon-traits-and-templates#contundente), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 14p |
-| Hoja Maldita | 3 | -1 | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [[Guardia](/docs/battles/weapon-traits-and-templates#guardia)](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [[Veneno](/docs/battles/weapon-traits-and-templates#veneno)](/docs/battles/weapon-traits-and-templates#veneno) | 40p |
+| Garrote/Maza/Martillo | 3 | - | 1 | d3 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 14p |
+| Hoja Maldita | 3 | -1 | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | 40p |
 | Daga | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
 | Arma encantada | 3 | -1 | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana) | 26p |
-| Mayal | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)](/docs/battles/weapon-traits-and-templates#envolvente) | 14p |
-| Gran Maza | 3 | -1 | 2 | d3+1 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)](/docs/battles/weapon-traits-and-templates#aparatosa) | 38p |
-| Alabarda | 3 | -1 | 1 | d3+1 | [[Preparada](/docs/battles/weapon-traits-and-templates#preparada)](/docs/battles/weapon-traits-and-templates#preparada), [[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 34p |
+| Mayal | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | 14p |
+| Gran Maza | 3 | -1 | 2 | d3+1 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 38p |
+| Alabarda | 3 | -1 | 1 | d3+1 | [Preparada](/docs/battles/weapon-traits-and-templates#preparada), [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 34p |
 | Hacha [Pesada](/docs/battles/weapon-traits-and-templates#pesada) | 3 | -2 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 42p |
 | Hoja de ogro | 3 | -1 | 2 | d3+1 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 36p |
 | Arma a dos manos de ogro | 3 | -2 | 3 | d3+2 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 50p |
@@ -171,7 +171,7 @@ Consulta las reglas completas en las Reglas básicas.
 | **[Preparada](/docs/battles/weapon-traits-and-templates#preparada)** | Iniciativa contra guerreros que cargan |
 | **[Guardia](/docs/battles/weapon-traits-and-templates#guardia)** | 1 fallo puede parar un impacto |
 | **[Pesada](/docs/battles/weapon-traits-and-templates#pesada)** | Mover o Atacar |
-| **[[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
+| **[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
 | **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
 | **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o quedar con 1 de vida |
 | **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) |

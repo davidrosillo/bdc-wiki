@@ -228,9 +228,9 @@ Cualquier guerrero que pueda equiparse con un arma a distancia (que tenga acceso
 
 | Nombre | Alcance | Ataques | Pen. | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Pistola de duelo heredada | 16" | 1 | -1 | 2 | 1d6+2 | [[Recarga](/docs/battles/weapon-traits-and-templates#recarga)](/docs/battles/weapon-traits-and-templates#recarga) | 30p |
-| Carcaj envenenado y arco | 16" | 1 | - | 1 | 1d6 | [[Veneno](/docs/battles/weapon-traits-and-templates#veneno)](/docs/battles/weapon-traits-and-templates#veneno), [[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 35p |
-| Ballesta de repetición | 20" | 3 | -1 | 1 | 1d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Descarga](/docs/battles/weapon-traits-and-templates#descarga)](/docs/battles/weapon-traits-and-templates#descarga) | 40p |
+| Pistola de duelo heredada | 16" | 1 | -1 | 2 | 1d6+2 | [Recarga](/docs/battles/weapon-traits-and-templates#recarga) | 30p |
+| Carcaj envenenado y arco | 16" | 1 | - | 1 | 1d6 | [Veneno](/docs/battles/weapon-traits-and-templates#veneno), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 35p |
+| Ballesta de repetición | 20" | 3 | -1 | 1 | 1d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Descarga](/docs/battles/weapon-traits-and-templates#descarga) | 40p |
 
 **Recordatorio de rasgos de arma**
 
@@ -291,9 +291,9 @@ Cualquier Líder o Campeón puede equiparse con una Alabarda de la Ciudad.
 
 | Nombre | Ataques | Pen. | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Mayal negro | 3 | -1 | 2 | 1d3+2 | [[Contundente](/docs/battles/weapon-traits-and-templates#contundente)](/docs/battles/weapon-traits-and-templates#contundente), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)](/docs/battles/weapon-traits-and-templates#aparatosa), [[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)](/docs/battles/weapon-traits-and-templates#envolvente) | 45p |
-| Hacha enana | 3 | -2 | 1 | 1d3+1 | [[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)](/docs/battles/weapon-traits-and-templates#mano-torpe) | 30p |
-| Alabarda de la Ciudad | 3 | -1 | 1 | 1d3+1 | [[Preparada](/docs/battles/weapon-traits-and-templates#preparada)](/docs/battles/weapon-traits-and-templates#preparada), [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 50p |
+| Mayal negro | 3 | -1 | 2 | 1d3+2 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa), [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | 45p |
+| Hacha enana | 3 | -2 | 1 | 1d3+1 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 30p |
+| Alabarda de la Ciudad | 3 | -1 | 1 | 1d3+1 | [Preparada](/docs/battles/weapon-traits-and-templates#preparada), [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 50p |
 | Hacha de verdugo | 3 | -2 | 2 | 1d6+2 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 60p |
 | Estoque de noble | 4 | -1 | 1 | 1d3 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 40p |
 | Aguja envenenada | 3 | -1 | 1 | 1d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | 25p |
@@ -326,7 +326,7 @@ Cada Hoja legendaria es diferente. Una Hoja legendaria comienza con el perfil mo
 
 | Nombre | Ataques | Pen. | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Hoja legendaria | 3 | -1 | 2 | 1d3+1 | [[Arcana](/docs/battles/weapon-traits-and-templates#arcana)](/docs/battles/weapon-traits-and-templates#arcana) | 80p |
+| Hoja legendaria | 3 | -1 | 2 | 1d3+1 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana) | 80p |
 
 #### Las propiedades de la hoja
 
@@ -350,7 +350,7 @@ Por ejemplo, si sacas un 3 y luego un 1 en la tabla «Hojas de los Santos», la 
 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente) | Los impactos críticos causan 1 de daño aunque se salven |
 | [Preparada](/docs/battles/weapon-traits-and-templates#preparada) | Iniciativa contra guerreros que cargan |
 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia) | 1 fallo puede parar un impacto |
-| [[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)](/docs/battles/weapon-traits-and-templates#arma-natural) | No puede parar |
+| [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural) | No puede parar |
 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | Puede usarse en mano torpe: 1 ataque |
 | [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Hasta ser curado o quedar con 1 de Vida |
 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 1 por guerrero. Sin ataque con mano torpe |

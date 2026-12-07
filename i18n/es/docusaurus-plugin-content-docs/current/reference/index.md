@@ -94,27 +94,27 @@ Consulta las reglas completas en el Capítulo 2 - Batallas (Rasgos de arma).
 
 | Rasgo | Recordatorio |
 | :--- | :--- |
-| **[[Arcana](/docs/battles/weapon-traits-and-templates#arcana)](/docs/battles/weapon-traits-and-templates#arcana)** | Impactos críticos con 5+ |
-| **[[Explosiva](/docs/battles/weapon-traits-and-templates#explosiva)](/docs/battles/weapon-traits-and-templates#explosiva)** | Plantilla de explosión. El fallo se dispersa 1d6×2" |
-| **[[Contundente](/docs/battles/weapon-traits-and-templates#contundente)](/docs/battles/weapon-traits-and-templates#contundente)** | Los impactos críticos causan 1 de daño aunque se salven |
-| **[[Preparada](/docs/battles/weapon-traits-and-templates#preparada)](/docs/battles/weapon-traits-and-templates#preparada)** | Iniciativa contra guerreros que cargan |
-| **[[Llamas](/docs/battles/weapon-traits-and-templates#llamas)](/docs/battles/weapon-traits-and-templates#llamas)** | Plantilla de llamas. Impacta automáticamente |
-| **[[Guardia](/docs/battles/weapon-traits-and-templates#guardia)](/docs/battles/weapon-traits-and-templates#guardia)** | 1 fallo puede parar un impacto |
-| **[[Pesada](/docs/battles/weapon-traits-and-templates#pesada)](/docs/battles/weapon-traits-and-templates#pesada)** | Mover o atacar |
-| **[[Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento)](/docs/battles/weapon-traits-and-templates#encasquillamiento)** | Con un 1 natural |
-| **[[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
-| **[[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
-| **[[De un solo uso](/docs/battles/weapon-traits-and-templates#de-un-solo-uso)](/docs/battles/weapon-traits-and-templates#de-un-solo-uso)** | 1 ataque por batalla |
-| **[[Veneno](/docs/battles/weapon-traits-and-templates#veneno)](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al ser curado o quedar con 1 de vida |
-| **[[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un objeto empuñado, gana [[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)](/docs/battles/weapon-traits-and-templates#aparatosa) |
+| **[Arcana](/docs/battles/weapon-traits-and-templates#arcana)** | Impactos críticos con 5+ |
+| **[Explosiva](/docs/battles/weapon-traits-and-templates#explosiva)** | Plantilla de explosión. El fallo se dispersa 1d6×2" |
+| **[Contundente](/docs/battles/weapon-traits-and-templates#contundente)** | Los impactos críticos causan 1 de daño aunque se salven |
+| **[Preparada](/docs/battles/weapon-traits-and-templates#preparada)** | Iniciativa contra guerreros que cargan |
+| **[Llamas](/docs/battles/weapon-traits-and-templates#llamas)** | Plantilla de llamas. Impacta automáticamente |
+| **[Guardia](/docs/battles/weapon-traits-and-templates#guardia)** | 1 fallo puede parar un impacto |
+| **[Pesada](/docs/battles/weapon-traits-and-templates#pesada)** | Mover o atacar |
+| **[Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento)** | Con un 1 natural |
+| **[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
+| **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
+| **[De un solo uso](/docs/battles/weapon-traits-and-templates#de-un-solo-uso)** | 1 ataque por batalla |
+| **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al ser curado o quedar con 1 de vida |
+| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un objeto empuñado, gana [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) |
 | **Rara** | Limitada por el número indicado |
-| **[[Recarga](/docs/battles/weapon-traits-and-templates#recarga)](/docs/battles/weapon-traits-and-templates#recarga)** | Renuncia a un movimiento o acción para recargar |
-| **[[Miedo](/docs/battles/weapon-traits-and-templates#miedo)](/docs/battles/weapon-traits-and-templates#miedo)** | Guerreros no trabados superan [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o se dispersan 1d6" |
+| **[Recarga](/docs/battles/weapon-traits-and-templates#recarga)** | Renuncia a un movimiento o acción para recargar |
+| **[Miedo](/docs/battles/weapon-traits-and-templates#miedo)** | Guerreros no trabados superan [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o se dispersan 1d6" |
 | **Barrido** | Los impactos críticos también causan 1 de daño a otro guerrero enemigo a 2" o menos del atacante |
-| **[[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque con mano torpe |
+| **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque con mano torpe |
 | **[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)** | -1 a las tiradas de ataque |
-| **[[Descarga](/docs/battles/weapon-traits-and-templates#descarga)](/docs/battles/weapon-traits-and-templates#descarga)** | Múltiples objetivos a 3" o menos |
-| **[[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)](/docs/battles/weapon-traits-and-templates#envolvente)** | No puede parar ni ser parada |
+| **[Descarga](/docs/battles/weapon-traits-and-templates#descarga)** | Múltiples objetivos a 3" o menos |
+| **[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)** | No puede parar ni ser parada |
 
 ---
 

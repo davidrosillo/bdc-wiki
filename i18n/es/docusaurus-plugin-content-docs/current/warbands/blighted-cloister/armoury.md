@@ -90,18 +90,18 @@ Puedes usar cualquier arma para representar el Arma hechizada.
 
 | Nombre | Ataques | Pen. | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| Bastón arcano | 2 | - | 1 | d3 | [[Arcana](/docs/battles/weapon-traits-and-templates#arcana)](/docs/battles/weapon-traits-and-templates#arcana), [[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
+| Bastón arcano | 2 | - | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
 | Hacha | 3 | -1 | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 16p |
-| Garrote/Maza/Martillo | 3 | - | 1 | d3 | [[Contundente](/docs/battles/weapon-traits-and-templates#contundente)](/docs/battles/weapon-traits-and-templates#contundente), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 14p |
+| Garrote/Maza/Martillo | 3 | - | 1 | d3 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 14p |
 | Daga | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
-| Hoja Demoníaca de la Putrefacción | 3 | -1 | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [[Guardia](/docs/battles/weapon-traits-and-templates#guardia)](/docs/battles/weapon-traits-and-templates#guardia), [[Veneno](/docs/battles/weapon-traits-and-templates#veneno)](/docs/battles/weapon-traits-and-templates#veneno) | 45p |
-| Fauces Demoníacas de la Putrefacción | 3 | -1 | 2 | d3+1 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)](/docs/battles/weapon-traits-and-templates#arma-natural), [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | - |
+| Hoja Demoníaca de la Putrefacción | 3 | -1 | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | 45p |
+| Fauces Demoníacas de la Putrefacción | 3 | -1 | 2 | d3+1 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural), [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | - |
 | Golpe Demoníaco de la Putrefacción | 3 | -1 | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural), [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | - |
 | Arma hechizada | 3 | -1 | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana) | 26p |
-| Mayal | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)](/docs/battles/weapon-traits-and-templates#envolvente) | 14p |
-| Gran Hoja Demoníaca de la Putrefacción | 3 | -2 | 3 | d3+2 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [Veneno](/docs/battles/weapon-traits-and-templates#veneno), [[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)](/docs/battles/weapon-traits-and-templates#aparatosa) | 70p |
+| Mayal | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | 14p |
+| Gran Hoja Demoníaca de la Putrefacción | 3 | -2 | 3 | d3+2 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [Veneno](/docs/battles/weapon-traits-and-templates#veneno), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 70p |
 | Gran garrote | 3 | -1 | 2 | d3+1 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 38p |
-| Alabarda | 3 | -1 | 1 | d3+1 | Aprestada, [[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 34p |
+| Alabarda | 3 | -1 | 1 | d3+1 | Aprestada, [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 34p |
 | Hacha pesada | 3 | -2 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 42p |
 | Probóscide | 3 | - | 1 | 1 | [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural), [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | - |
 | Lanza | 3 | - | 1 | d3 | Aprestada, [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 16p |
@@ -128,7 +128,7 @@ Consulta las reglas completas en las Reglas básicas.
 | **[Contundente](/docs/battles/weapon-traits-and-templates#contundente)** | Los impactos críticos infligen 1 de daño al ser salvados |
 | **Aprestada** | Iniciativa contra guerreros que cargan |
 | **[Guardia](/docs/battles/weapon-traits-and-templates#guardia)** | 1 fallo puede parar un impacto |
-| **[[Pesada](/docs/battles/weapon-traits-and-templates#pesada)](/docs/battles/weapon-traits-and-templates#pesada)** | Mover o Atacar |
+| **[Pesada](/docs/battles/weapon-traits-and-templates#pesada)** | Mover o Atacar |
 | **[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
 | **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
 | **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o quedar con 1 de vida |

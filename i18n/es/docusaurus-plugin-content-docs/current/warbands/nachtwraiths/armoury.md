@@ -18,7 +18,7 @@ title: Armería Espectral
 | Daga | 10p |
 | Mayal | 14p |
 | Gran Garrote/Martillo de guerra | 38p |
-| Hacha [[Pesada](/docs/battles/weapon-traits-and-templates#pesada)](/docs/battles/weapon-traits-and-templates#pesada) | 42p |
+| Hacha [Pesada](/docs/battles/weapon-traits-and-templates#pesada) | 42p |
 | Mayal Pesado | 38p |
 | Guadaña | 22p |
 | Lanza | 16p |
@@ -104,22 +104,22 @@ Puedes usar cualquier arma para representar el Arma encantada.
 
 | Nombre | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| Báculo arcano | 2 | - | 1 | d3 | [[Arcana](/docs/battles/weapon-traits-and-templates#arcana)](/docs/battles/weapon-traits-and-templates#arcana), [[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
+| Báculo arcano | 2 | - | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
 | Hacha | 3 | -1 | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 16p |
-| Garrote/Maza/Martillo | 3 | - | 1 | d3 | [[Contundente](/docs/battles/weapon-traits-and-templates#contundente)](/docs/battles/weapon-traits-and-templates#contundente), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 14p |
+| Garrote/Maza/Martillo | 3 | - | 1 | d3 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 14p |
 | Daga | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
 | Arma encantada | 3 | -1 | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana) | 26p |
-| Hacha del Verdugo | 3 | -2 | 2 | d3+2 | [[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)](/docs/battles/weapon-traits-and-templates#aparatosa) | - |
-| Mayal | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)](/docs/battles/weapon-traits-and-templates#envolvente) | 14p |
+| Hacha del Verdugo | 3 | -2 | 2 | d3+2 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | - |
+| Mayal | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | 14p |
 | Gran Garrote/Martillo de guerra | 3 | -1 | 2 | d3+1 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 38p |
-| Alabarda | 3 | -1 | 1 | d3+1 | [[Preparada](/docs/battles/weapon-traits-and-templates#preparada)](/docs/battles/weapon-traits-and-templates#preparada), [[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 34p |
+| Alabarda | 3 | -1 | 1 | d3+1 | [Preparada](/docs/battles/weapon-traits-and-templates#preparada), [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 34p |
 | Hacha [Pesada](/docs/battles/weapon-traits-and-templates#pesada) | 3 | -2 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 42p |
 | Mayal Pesado | 3 | -1 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa), [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | 38p |
 | Guadaña | 3 | - | 1 | d3+1 | Barrido, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 22p |
 | Lanza | 3 | - | 1 | d3 | [Preparada](/docs/battles/weapon-traits-and-templates#preparada), [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 16p |
-| Garras espectrales | 5 | - | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)](/docs/battles/weapon-traits-and-templates#arma-natural), [[Veneno](/docs/battles/weapon-traits-and-templates#veneno)](/docs/battles/weapon-traits-and-templates#veneno) | - |
+| Garras espectrales | 5 | - | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural), [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | - |
 | Toque espectral | 3 | - | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural), [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | - |
-| Espada | 3 | - | 1 | d3 | [[Guardia](/docs/battles/weapon-traits-and-templates#guardia)](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 18p |
+| Espada | 3 | - | 1 | d3 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 18p |
 | Pezuñas aplastantes | 2 | - | 1 | d3 | [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural) | - |
 | Mandoble | 3 | -1 | 2 | d3+1 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 42p |
 
@@ -129,7 +129,7 @@ Puedes usar cualquier arma para representar el Arma encantada.
 
 | Nombre | Alcance | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| Ballesta maldita | 20" | 1 | -1 | 1 | d6 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), Rara: 0-5, [[Recarga](/docs/battles/weapon-traits-and-templates#recarga)](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 30p |
+| Ballesta maldita | 20" | 1 | -1 | 1 | d6 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), Rara: 0-5, [Recarga](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 30p |
 
 ---
 

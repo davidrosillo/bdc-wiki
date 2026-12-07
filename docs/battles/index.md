@@ -121,7 +121,7 @@ There are different types of Moves and Actions, detailed below.
 | [Normal Move](/docs/battles/moving#normal-move) | Melee Attack Action |
 | [Run Move](/docs/battles/moving#run-move) | Ranged Attack Action |
 | [Charge Move](/docs/battles/moving#charge-move) | Hide Action |
-| [Disengage Move](/docs/battles/moving#disengage-move) | [[Arcane](/docs/battles/weapon-traits-and-templates#arcane)](/docs/battles/weapon-traits-and-templates#arcane) Action |
+| [Disengage Move](/docs/battles/moving#disengage-move) | [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Action |
 
 ### Surge Activations
 

@@ -258,7 +258,7 @@ Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este obje
 
 | Alcance | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [[Llamas](/docs/battles/weapon-traits-and-templates#llamas)](/docs/battles/weapon-traits-and-templates#llamas) | 1 | - | 1d3 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), [[Miedo](/docs/battles/weapon-traits-and-templates#miedo)](/docs/battles/weapon-traits-and-templates#miedo) |
+| [Llamas](/docs/battles/weapon-traits-and-templates#llamas) | 1 | - | 1d3 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), [Miedo](/docs/battles/weapon-traits-and-templates#miedo) |
 
 **Recordatorio de rasgos de arma**
 
@@ -286,7 +286,7 @@ Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este obje
 
 | Alcance | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 8" | 1 | -1 | 1d3+1 | - | [[Explosiva](/docs/battles/weapon-traits-and-templates#explosiva)](/docs/battles/weapon-traits-and-templates#explosiva) |
+| 8" | 1 | -1 | 1d3+1 | - | [Explosiva](/docs/battles/weapon-traits-and-templates#explosiva) |
 
 ### 66 - Balas de plata grabadas
 *Curiosidad, Objeto, Consumible, 1d6 de plata por bala*

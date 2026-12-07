@@ -55,7 +55,7 @@ This differs to curiosities which are not included in the cost.
 | 46 | Major Relic | Talisman of Protection *(Iron Ward)* |
 | **51-66** | **Relic Weapons** | |
 | 51 | Relic Weapon | Heirloom Duelling Pistol |
-| 52 | Relic Weapon | [[Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/battles/weapon-traits-and-templates#poison) Quiver & Bow |
+| 52 | Relic Weapon | [Poison](/docs/battles/weapon-traits-and-templates#poison) Quiver & Bow |
 | 53 | Relic Weapon | Repeater Crossbow |
 | 54 | Relic Weapon | [Poison](/docs/battles/weapon-traits-and-templates#poison) Needle |
 | 55 | Relic Weapon | Dwarven Axe |
@@ -228,9 +228,9 @@ Any fighter that can be equipped with a ranged weapon (they have access to one o
 
 | Name | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Heirloom Duelling Pistol | 16" | 1 | -1 | 2 | d6+2 | [[Reload](/docs/battles/weapon-traits-and-templates#reload)](/docs/battles/weapon-traits-and-templates#reload) | 30s |
-| [Poison](/docs/battles/weapon-traits-and-templates#poison) Quiver & Bow | 16" | 1 | - | 1 | d6 | [Poison](/docs/battles/weapon-traits-and-templates#poison), [[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)](/docs/battles/weapon-traits-and-templates#two-handed) | 35s |
-| Repeater Crossbow | 20" | 3 | -1 | 1 | d3+1 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [[Volley](/docs/battles/weapon-traits-and-templates#volley)](/docs/battles/weapon-traits-and-templates#volley) | 40s |
+| Heirloom Duelling Pistol | 16" | 1 | -1 | 2 | d6+2 | [Reload](/docs/battles/weapon-traits-and-templates#reload) | 30s |
+| [Poison](/docs/battles/weapon-traits-and-templates#poison) Quiver & Bow | 16" | 1 | - | 1 | d6 | [Poison](/docs/battles/weapon-traits-and-templates#poison), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 35s |
+| Repeater Crossbow | 20" | 3 | -1 | 1 | d3+1 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Volley](/docs/battles/weapon-traits-and-templates#volley) | 40s |
 
 **Weapon Trait Reminders**
 
@@ -291,9 +291,9 @@ Any Leader or Champion can be equipped with a Halberd of the City.
 
 | Name | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Black Flail | 3 | -1 | 2 | d3+2 | [[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)](/docs/battles/weapon-traits-and-templates#bludgeon), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)](/docs/battles/weapon-traits-and-templates#unwieldy), [[Wrap](/docs/battles/weapon-traits-and-templates#wrap)](/docs/battles/weapon-traits-and-templates#wrap) | 45s |
-| Dwarven Axe | 3 | -2 | 1 | d3+1 | [[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)](/docs/battles/weapon-traits-and-templates#off-hand) | 30s |
-| Halberd of the City | 3 | -1 | 1 | d3+1 | [[Brace](/docs/battles/weapon-traits-and-templates#brace)](/docs/battles/weapon-traits-and-templates#brace), [[Guard](/docs/battles/weapon-traits-and-templates#guard)](/docs/battles/weapon-traits-and-templates#guard), [[Polearm](/docs/battles/weapon-traits-and-templates#polearm)](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 50s |
+| Black Flail | 3 | -1 | 2 | d3+2 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy), [Wrap](/docs/battles/weapon-traits-and-templates#wrap) | 45s |
+| Dwarven Axe | 3 | -2 | 1 | d3+1 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 30s |
+| Halberd of the City | 3 | -1 | 1 | d3+1 | [Brace](/docs/battles/weapon-traits-and-templates#brace), [Guard](/docs/battles/weapon-traits-and-templates#guard), [Polearm](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 50s |
 | Headsman's Axe | 3 | -2 | 2 | d6+2 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 60s |
 | Noble's Rapier | 4 | -1 | 1 | d3 | [Guard](/docs/battles/weapon-traits-and-templates#guard), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 40s |
 | [Poison](/docs/battles/weapon-traits-and-templates#poison) Needle | 3 | -1 | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand), [Poison](/docs/battles/weapon-traits-and-templates#poison) | 25s |
@@ -350,7 +350,7 @@ For example, if you rolled a 3 and then a 1 on the 'Blades of the Saints' table,
 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon) | Critical hits deal 1 damage when saved |
 | [Brace](/docs/battles/weapon-traits-and-templates#brace) | Initiative vs charging fighters |
 | [Guard](/docs/battles/weapon-traits-and-templates#guard) | 1 miss can parry a hit |
-| [[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)](/docs/battles/weapon-traits-and-templates#natural-weapon) | Cannot parry |
+| [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon) | Cannot parry |
 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | Can be used off-hand: 1 attack |
 | [Poison](/docs/battles/weapon-traits-and-templates#poison) | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 1 per fighter. No off-hand attack |

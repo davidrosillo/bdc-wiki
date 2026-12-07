@@ -76,7 +76,7 @@ Treasure from the Chapel is particularly valuable. Each piece of treasure claime
 
 | d6 | Desecrated Ground |
 | :--- | :--- |
-| 1-2 | **Light Rain:** No effect.<br /><br />Roll a dice at the start of each subsequent round. On a 4+, the [[Heavy](/docs/battles/weapon-traits-and-templates#heavy)](/docs/battles/weapon-traits-and-templates#heavy) Rain effect begins (see below). |
+| 1-2 | **Light Rain:** No effect.<br /><br />Roll a dice at the start of each subsequent round. On a 4+, the [Heavy](/docs/battles/weapon-traits-and-templates#heavy) Rain effect begins (see below). |
 | 3 | **[Heavy](/docs/battles/weapon-traits-and-templates#heavy) Rain:**<br />• Fighters can only see for 12". Other fighters and points on the battlefield, are not visible to a fighter while they are more than 12" away.<br />• Subtract 1 from rolls on the misfire table, (to a minimum of 1). |
 | 4 | **Grass sprouts:** It seems the Saints’ presence lingers in this place still.<br /><br />Each time a fighter finishes a move on the battlefield floor, within the chapel, they heal 1 life point. Demons and Undead fighters instead suffer 1 point of damage. |
 | 5 | **Blood Frenzy:** A red mist fills the chapel, sending all into a frenzy of violence.<br /><br />For the rest of the battle, while a fighter is within the chapel, add 1 to the Attacks value of their melee weapons. |

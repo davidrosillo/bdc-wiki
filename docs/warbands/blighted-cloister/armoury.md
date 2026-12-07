@@ -20,7 +20,7 @@ sidebar_position: 2
 | Spear | 16s |
 | Sword | 18s |
 | Great Club | 38s |
-| [[Heavy](/docs/battles/weapon-traits-and-templates#heavy)](/docs/battles/weapon-traits-and-templates#heavy) Axe | 42s |
+| [Heavy](/docs/battles/weapon-traits-and-templates#heavy) Axe | 42s |
 
 **Items**
 
@@ -59,7 +59,7 @@ sidebar_position: 2
 
 | Weapon | Cost |
 | :--- | :--- |
-| [[Arcane](/docs/battles/weapon-traits-and-templates#arcane)](/docs/battles/weapon-traits-and-templates#arcane) Staff | 10s |
+| [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Staff | 10s |
 | Ensorcelled Weapon | 26s |
 | Sword | 18s |
 
@@ -90,18 +90,18 @@ You can use any weapon to represent the Ensorcelled Weapon.
 
 | Name | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Staff | 2 | - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
+| [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Staff | 2 | - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
 | Axe | 3 | -1 | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 16s |
-| Club/Mace/Hammer | 3 | - | 1 | d3 | [[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)](/docs/battles/weapon-traits-and-templates#bludgeon), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 14s |
+| Club/Mace/Hammer | 3 | - | 1 | d3 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 14s |
 | Dagger | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
-| Demonic Rot Blade | 3 | -1 | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [[Guard](/docs/battles/weapon-traits-and-templates#guard)](/docs/battles/weapon-traits-and-templates#guard), [[Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/battles/weapon-traits-and-templates#poison) | 45s |
-| Demonic Rot Maw | 3 | -1 | 2 | d3+1 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)](/docs/battles/weapon-traits-and-templates#natural-weapon), [Poison](/docs/battles/weapon-traits-and-templates#poison) | - |
+| Demonic Rot Blade | 3 | -1 | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Guard](/docs/battles/weapon-traits-and-templates#guard), [Poison](/docs/battles/weapon-traits-and-templates#poison) | 45s |
+| Demonic Rot Maw | 3 | -1 | 2 | d3+1 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon), [Poison](/docs/battles/weapon-traits-and-templates#poison) | - |
 | Demonic Rot Strike | 3 | -1 | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon), [Poison](/docs/battles/weapon-traits-and-templates#poison) | - |
 | Ensorcelled Weapon | 3 | -1 | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane) | 26s |
-| Flail | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand), [[Wrap](/docs/battles/weapon-traits-and-templates#wrap)](/docs/battles/weapon-traits-and-templates#wrap) | 14s |
-| Great Demonic Rot Blade | 3 | -2 | 3 | d3+2 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Poison](/docs/battles/weapon-traits-and-templates#poison), [[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)](/docs/battles/weapon-traits-and-templates#two-handed), [[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)](/docs/battles/weapon-traits-and-templates#unwieldy) | 70s |
+| Flail | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand), [Wrap](/docs/battles/weapon-traits-and-templates#wrap) | 14s |
+| Great Demonic Rot Blade | 3 | -2 | 3 | d3+2 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Poison](/docs/battles/weapon-traits-and-templates#poison), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 70s |
 | Great Club | 3 | -1 | 2 | d3+1 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 38s |
-| Halberd | 3 | -1 | 1 | d3+1 | [[Brace](/docs/battles/weapon-traits-and-templates#brace)](/docs/battles/weapon-traits-and-templates#brace), [[Polearm](/docs/battles/weapon-traits-and-templates#polearm)](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 34s |
+| Halberd | 3 | -1 | 1 | d3+1 | [Brace](/docs/battles/weapon-traits-and-templates#brace), [Polearm](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 34s |
 | [Heavy](/docs/battles/weapon-traits-and-templates#heavy) Axe | 3 | -2 | 2 | d3+1 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 42s |
 | Proboscis | 3 | - | 1 | 1 | [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon), [Poison](/docs/battles/weapon-traits-and-templates#poison) | - |
 | Spear | 3 | - | 1 | d3 | [Brace](/docs/battles/weapon-traits-and-templates#brace), [Polearm](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 16s |

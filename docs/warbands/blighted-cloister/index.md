@@ -81,7 +81,7 @@ By candlelight, the High Sorcerer oversees a host of hooded scribes as they tran
 
 - **Blasphemous Study:** In step 6 of the aftermath sequence, you can pick 1 of the following:
   - **Scry Ancient Scrolls:** Roll a dice for each Wizard in your warband. Record an ongoing tally on your [Warband Roster](/docs/reference#printable-warband-roster-fighter-cards). Each time the tally exceeds a multiple of 20, you can pick a Wizard in your warband to earn enough experience to receive their next advancement.
-  - **Brew Concoctions:** Roll a dice for each Wizard in your warband. For each roll of 5+, you can add 1 [Vial of [Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/campaigns/curiosities#55---vial-of-poison) to your stash.
+  - **Brew Concoctions:** Roll a dice for each Wizard in your warband. For each roll of 5+, you can add 1 [Vial of Poison](/docs/campaigns/curiosities#55---vial-of-poison) to your stash.
 
 ### Unholy Altar
 
