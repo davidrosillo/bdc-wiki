@@ -28,7 +28,7 @@ El Defensor coloca 5 marcadores de tesoro a 3" o menos del centro de la posesió
 
 ### Grupos de batalla
 
-Cada banda se divide en 2 grupos de batalla.
+Cada banda se divide en 2 [grupos de batalla](/docs/scenarios#grupos-de-batalla).
 
 ### Despliegue
 
@@ -74,8 +74,8 @@ De lo contrario, la batalla termina cuando una banda huye; la banda rival gana.
 | d6 | Giro |
 | :--- | :--- |
 | 1 | **1 - EN LLAMAS**<br /><br />Se ha iniciado un incendio en la posesión que amenaza con propagarse rápidamente.<br /><br />Al principio, el fuego está latente y no tiene efecto. A partir de la 3.ª ronda, se tira un dado al inicio de cada ronda. Con un 4+, el fuego se convierte en una llamarada. Si el fuego ya es una llamarada, se convierte en un infierno (y no se tiran más dados por él en esta batalla).<br /><br />**Llamarada:** Cada vez que un guerrero termine un movimiento en el que haya pasado por el interior de la posesión, sufre d3 puntos de daño.<br /><br />**Infierno:** Además del efecto de «llamarada», al final de cada ronda, tira un dado por cada marcador de tesoro dentro de la posesión. Con un 4+ queda destruido y se retira del campo de batalla. |
-| 2 | **2 - RESISTENCIA DESAFIANTE**<br /><br />La banda del Defensor no realiza chequeos de huida en esta batalla. |
+| 2 | **2 - RESISTENCIA DESAFIANTE**<br /><br />La banda del Defensor no realiza [chequeos de huida](/docs/battles#5-chequeo-de-huida) en esta batalla. |
 | 3 | **3 - REFUGIO ATRINCHERADO**<br /><br />Al disponer el campo de batalla, aparta 3 tramos de muro, cada uno de no más de 5" de largo.<br /><br />Cuando el Defensor despliegue guerreros en el Despliegue, puede tirar 1d3 y colocar esa cantidad de tramos de muro en el borde de la posesión. |
-| 4 | **4 - LLEGADA RETRASADA**<br /><br />Al realizar tiradas de refuerzos, los resultados de 3 son «Ni rastro, ni sonido» en lugar de «Llegada». |
+| 4 | **4 - LLEGADA RETRASADA**<br /><br />Al realizar [tiradas de refuerzos](/docs/scenarios#llegada-de-refuerzos), los resultados de 3 son «Ni rastro, ni sonido» en lugar de «Llegada». |
 | 5 | **5 - RODEADOS POR TODAS PARTES**<br /><br />Durante el despliegue, el Atacante puede desplegar guerreros de ambos grupos de batalla en cualquier lugar del campo de batalla completamente dentro de 6" en horizontal de un borde del campo de batalla.<br /><br />Durante la batalla, los guerreros de la banda del Defensor pueden recoger tesoro desde la 1.ª ronda. |
 | 6 | **6 - ANTIGUA CASA DEL COBRADOR DE DEUDAS**<br /><br />Se colocan 8 marcadores de tesoro a 3" o menos del centro de la posesión, en lugar de 5. |

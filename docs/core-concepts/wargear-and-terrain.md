@@ -31,17 +31,17 @@ Every weapon has a profile which details its values and weapon traits. Examples 
 
 | Name | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| Club | 3 | - | 1 | d3 | Bludgeon, Off-hand | 14s |
-| Dagger | 3 | - | 1 | d3 | Off-hand | 10s |
-| Sword | 3 | - | 1 | d3 | Guard, Off-hand | 18s |
+| Club | 3 | - | 1 | d3 | [[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)](/docs/battles/weapon-traits-and-templates#bludgeon), [[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)](/docs/battles/weapon-traits-and-templates#off-hand) | 14s |
+| Dagger | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
+| Sword | 3 | - | 1 | d3 | [[Guard](/docs/battles/weapon-traits-and-templates#guard)](/docs/battles/weapon-traits-and-templates#guard), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 18s |
 
 ### Ranged Weapons
 
 | Name | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| Hand Crossbow | 12" | 1 | - | 1 | d6 | Reload | 16s |
-| Longbow | 28" | 1 | -1 | d3 | d6 | Heavy, Two-handed | 26s |
-| Long Rifle | 30" | 1 | -2 | 2 | d6+2 | Heavy, Misfire, Two-handed, Unwieldy | 90s |
+| Hand Crossbow | 12" | 1 | - | 1 | d6 | [[Reload](/docs/battles/weapon-traits-and-templates#reload)](/docs/battles/weapon-traits-and-templates#reload) | 16s |
+| Longbow | 28" | 1 | -1 | d3 | d6 | [[Heavy](/docs/battles/weapon-traits-and-templates#heavy)](/docs/battles/weapon-traits-and-templates#heavy), [[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)](/docs/battles/weapon-traits-and-templates#two-handed) | 26s |
+| Long Rifle | 30" | 1 | -2 | 2 | d6+2 | [Heavy](/docs/battles/weapon-traits-and-templates#heavy), [[Misfire](/docs/battles/weapon-traits-and-templates#misfire)](/docs/battles/weapon-traits-and-templates#misfire), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)](/docs/battles/weapon-traits-and-templates#unwieldy) | 90s |
 
 ---
 
@@ -73,20 +73,20 @@ The Damage value of a weapon determines how many points of life a fighter loses 
 
 ### Weapon Traits
 
-Weapons can have 1 or more weapon traits. For example the Club has the Bludgeon and Off-hand weapon traits. You can find the full rules for all the different weapon traits on pages xx-xx.
+Weapons can have 1 or more weapon traits. For example the Club has the Bludgeon and Off-hand weapon traits. You can find the full rules for all the different weapon traits.
 
 ### Weapon Trait Reminders
 
 On pages with weapons, there will usually be a box of Weapon Trait Reminders. These are not the full rules, but instead a shorthand reminder of how the rule works. For example:
 
 :::info[Weapon Trait Reminders]
-See the full rules on pages xx-xx.
+See the full rules.
 
 | Trait | Reminder |
 | :--- | :--- |
-| **Bludgeon** | Critical hits deal 1 damage when saved |
-| **Guard** | 1 miss can parry a hit |
-| **Off-hand** | 1 attack |
+| **[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)** | Critical hits deal 1 damage when saved |
+| **[Guard](/docs/battles/weapon-traits-and-templates#guard)** | 1 miss can parry a hit |
+| **[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)** | 1 attack |
 :::
 
 ### Silver
@@ -109,7 +109,7 @@ Here are some example pieces of armour:
 
 *Armour value 4+, 40 silver*
 
-Fighters equipped with this armour cannot be equipped with two-handed ranged weapons with the exception of a Brace of Pistols.
+Fighters equipped with this armour cannot be equipped with two-handed ranged weapons with the exception of a [Brace](/docs/battles/weapon-traits-and-templates#brace) of Pistols.
 
 ---
 
@@ -131,7 +131,7 @@ Once per battle, after this fighter has made a casting roll, you can re-roll the
 
 While this fighter is on the battlefield, you can re-roll flee tests.
 
-You can re-roll Willpower tests made by friendly fighters while they are within 12" of this fighter and this fighter is visible to them.
+You can re-roll [Willpower tests](/docs/core-concepts/fighter-scrolls-and-values#willpower) made by friendly fighters while they are within 12" of this fighter and this fighter is visible to them.
 
 ### Shield
 
@@ -161,13 +161,13 @@ The types of terrain are: low terrain, high terrain, platforms, ladders, windows
 
 *Eg. Rubble, Low Walls, Fences*
 
-Any part of a terrain feature less than 1.5" tall is **low terrain**. How fighters move across low terrain is detailed on pg xx.
+Any part of a terrain feature less than 1.5" tall is **low terrain**. How fighters move across low terrain is detailed.
 
 ### High Terrain
 
 *Eg. High Walls, Sides of a Building*
 
-Any wall 1.5" or greater in height is **high terrain**. High terrain can be climbed (see pg xx).
+Any wall 1.5" or greater in height is **high terrain**. High terrain can be climbed.
 
 ### Platforms
 
@@ -179,13 +179,13 @@ Any horizontally flat surface on a terrain feature with a surface area larger th
 
 When a fighter within ½" of the edge of an open platform (i.e. an edge that is not enclosed by a wall or fence) suffers damage, there is a chance they will fall.
 
-After the action has been resolved, the fighter must pass an Initiative test else they are moved off the platform by the shortest route and fall (see pg xx).
+After the action has been resolved, the fighter must pass an [Initiative test](/docs/core-concepts/fighter-scrolls-and-values#initiative) else they are moved off the platform by the shortest route and fall.
 
 This rule does not affect fighters with the Fly keyword.
 
 ### Ladders, Windows And Doors
 
-Terrain might have ladders, windows or doors. These each have special rules for moving as covered on pg xx.
+Terrain might have ladders, windows or doors. These each have special rules for moving as covered.
 
 ### Deadly Terrain
 

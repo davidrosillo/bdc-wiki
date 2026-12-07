@@ -20,7 +20,7 @@ Una vez por batalla, cuando un guerrero Demonio amigo vaya a ser desplegado desd
 
 Una vez por batalla, si este guerrero no está trabado, puede usar la siguiente acción adicional:
 
-- **Rito de contagio [Acción adicional]:** Cada guerrero enemigo a 12" o menos de este guerrero debe superar una prueba de Voluntad o sufrir 1 punto de daño y quedar envenenado (consulta el rasgo de arma Veneno).
+- **Rito de contagio [Acción adicional]:** Cada guerrero enemigo a 12" o menos de este guerrero debe superar una prueba de Voluntad o sufrir 1 punto de daño y quedar envenenado (consulta el rasgo de arma [Veneno](/docs/battles/weapon-traits-and-templates#veneno)).
 
 ### Extremaunción
 

@@ -20,11 +20,11 @@ El exterior de la capilla debe consistir en calles estrechas y edificios en ruin
 
 ### Tesoro
 
-El desvalido coloca 3 marcadores de tesoro dentro de la capilla. Cada uno debe colocarse a 1" o menos de una esquina distinta de la capilla.
+El [desvalido](/docs/battles#1-determinar-la-banda-en-desventaja) coloca 3 marcadores de tesoro dentro de la capilla. Cada uno debe colocarse a 1" o menos de una esquina distinta de la capilla.
 
 ### Grupos de batalla
 
-Cada banda se divide en 3 grupos de batalla.
+Cada banda se divide en 3 [grupos de batalla](/docs/scenarios#grupos-de-batalla).
 
 ### Despliegue
 
@@ -86,7 +86,7 @@ El tesoro de La capilla es especialmente valioso. Cada pieza de tesoro reclamada
 
 | d6 | El sarcófago del santo |
 | :--- | :--- |
-| 1 | **Maldición impía:** Un grito escalofriante emana del sarcófago.<br /><br />El guerrero que forzó la tapa sufre d6 puntos de daño. Cada otro guerrero dentro de la capilla debe superar un chequeo de Voluntad o sufrirá d6 puntos de daño. Los guerreros Demonios y No Muertos no se ven afectados en ambos casos. |
+| 1 | **Maldición impía:** Un grito escalofriante emana del sarcófago.<br /><br />El guerrero que forzó la tapa sufre d6 puntos de daño. Cada otro guerrero dentro de la capilla debe superar un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o sufrirá d6 puntos de daño. Los guerreros Demonios y No Muertos no se ven afectados en ambos casos. |
 | 2-4 | **Mantillo negro podrido:** No hay nada dentro salvo un mantillo salobre que desprende un hedor terrible.<br /><br />Sin recompensa. |
 | 5 | **Bolsa de monedas:** Dentro del sarcófago yace una bolsa de monedas repleta de plata antigua.<br /><br />El guerrero que forzó la tapa recoge un marcador de tesoro. Este tesoro vale 3d6x5 de plata. Si el guerrero no puede llevar tesoro, el jugador que lo controla coloca en su lugar el marcador de tesoro a 1" o menos del sarcófago. |
-| 6 | **Reliquia familiar:** Aferrada entre las manos esqueléticas de los restos del Santo yace una valiosa reliquia.<br /><br />Al final de la batalla, la banda vencedora puede tirar en la tabla de Reliquias de la pág. xx. |
+| 6 | **Reliquia familiar:** Aferrada entre las manos esqueléticas de los restos del Santo yace una valiosa reliquia.<br /><br />Al final de la batalla, la banda vencedora puede tirar en la [tabla de Reliquias](/docs/campaigns/relics) de la pág. xx. |

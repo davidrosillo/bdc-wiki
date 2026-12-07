@@ -18,7 +18,7 @@ This section includes all the rules for recruiting a Death Covens warband. On th
 
 - Origins
 - Strongholds
-- Stronghold Upgrades
+- [Stronghold Upgrades](/docs/campaigns/strongholds-and-holdings#upgrading-your-stronghold)
 - Death Covens Fighter List
 - The Coven Armoury
 - Death Covens Spell Lores
@@ -113,13 +113,13 @@ During the campaign, Death Covens warbands will be able to upgrade their strongh
 
 Around the grounds of your stronghold grow tangled thickets that flower with black-petaled roses.
 
-- **Dark Harvest:** In step six of the aftermath sequence, roll a dice. On a 5+, you receive 1 **Blackrose Balm**.
+- **Dark Harvest:** In step six of the aftermath sequence, roll a dice. On a 5+, you receive 1 **[Blackrose Balm](/docs/campaigns/curiosities#56---blackrose-balm)**.
 
 ### Ossuary
 
 The bones of generations past are gathered within this morbid chamber, stacked in great piles and arranged in alcoves along its walls. There is no shortage of remains from which to fashion new skeletal thralls.
 
-- **Skeleton Guard:** In step 6 of the aftermath sequence, you can pick 1 friendly Skeleton Warrior to become a Skeleton Guard. Your warband can have up to 3 Skeleton Guards at any time.
+- **Skeleton [Guard](/docs/battles/weapon-traits-and-templates#guard):** In step 6 of the aftermath sequence, you can pick 1 friendly Skeleton Warrior to become a Skeleton Guard. Your warband can have up to 3 Skeleton Guards at any time.
 
   Skeleton Guards have the following profile:
 
@@ -137,7 +137,7 @@ Deep beneath your stronghold lie the remains of an ancient and powerful warrior.
 
 You take a manservant with knowledge of various toxins under your employ. As each night draws to a close, they prepare a fresh vial of poison.
 
-- **A Night's Work:** In step six of the aftermath sequence, you receive 1 **Vial of Poison**.
+- **A Night's Work:** In step six of the aftermath sequence, you receive 1 **[Vial of [Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/campaigns/curiosities#55---vial-of-poison)**.
 
 ### Gargoyle's Tower
 

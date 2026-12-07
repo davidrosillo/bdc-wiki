@@ -16,7 +16,7 @@ This section includes all the rules for recruiting a Nachtwraiths warband. On th
 
 - Origins
 - Strongholds
-- Stronghold Upgrades
+- [Stronghold Upgrades](/docs/campaigns/strongholds-and-holdings#upgrading-your-stronghold)
 - Nachtwraiths Fighter List
 - The Spectral Armoury
 - Nachtwraith Spell Lores
@@ -150,8 +150,8 @@ Set upon the steeple of your stronghold, this rock of dark crystal acts as a pow
 
 Your wretches are put to work, dismantling the trinkets of the living to fashion something of use.
 
-- **Arcane Extraction:** Keep a tally on your warband roster of how many Curiosities you sell. In step 6 of the aftermath sequence, if the tally is 5 or more, you can pick 1 of the following items, then reset the tally to 0:
-  - 3 Vials of Poison
+- **[Arcane](/docs/battles/weapon-traits-and-templates#arcane) Extraction:** Keep a tally on your warband roster of how many Curiosities you sell. In step 6 of the aftermath sequence, if the tally is 5 or more, you can pick 1 of the following items, then reset the tally to 0:
+  - 3 Vials of [Poison](/docs/battles/weapon-traits-and-templates#poison)
   - Book of Funeral Rites
   - Writ of Sorcery
   - Ivory Momento Mori

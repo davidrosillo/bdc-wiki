@@ -18,7 +18,7 @@ Los jugadores disponen el campo de batalla con 2 calles que discurren por las l√
 
 ### Grupos de batalla
 
-Cada banda se divide en 3 grupos de batalla.
+Cada banda se divide en 3 [grupos de batalla](/docs/scenarios#grupos-de-batalla).
 
 ### Despliegue
 

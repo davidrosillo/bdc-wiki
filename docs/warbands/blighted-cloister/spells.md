@@ -13,7 +13,7 @@ sidebar_position: 3
 
 Pick a visible friendly fighter within 9" of the caster to be the target. That fighter is swollen until the end of the round. While a fighter is swollen, they can ignore the first 3 points of damage they suffer.
 
-- **Critical Cast `[10+]`:** Increase the range to 12"
+- **[Critical Cast](/docs/battles/magic-and-spells#critical-cast) `[10+]`:** Increase the range to 12"
 
 ### 2 - Black Mire
 
@@ -29,7 +29,7 @@ Pick a visible point on the battlefield floor within 6" of the caster. Until the
 - **Type:** Attack Spell
 - **Casting Value:** `[8+]`
 
-The closest visible enemy fighter within 9" is targeted and suffers d3 damage. If they are not taken down, they must pass a Willpower test, else scatter d6".
+The closest visible enemy fighter within 9" is targeted and suffers d3 damage. If they are not taken down, they must pass a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower), else scatter d6".
 
 - **Critical Cast `[12+]`:** Increase the range to 12"
 
@@ -49,7 +49,7 @@ Each friendly fighter in the template is targeted and heals d3 life.
 - **Type:** Enchant Spell
 - **Casting Value:** `[8+]`
 
-Pick a friendly fighter within 6" of the casting fighter to be the target. That fighter has a putrid blessing until the end of the round. While a fighter has a putrid blessing, their Melee Weapons gain the Arcane and Poison weapon traits.
+Pick a friendly fighter within 6" of the casting fighter to be the target. That fighter has a putrid blessing until the end of the round. While a fighter has a putrid blessing, their Melee Weapons gain the [Arcane](/docs/battles/weapon-traits-and-templates#arcane) and [Poison](/docs/battles/weapon-traits-and-templates#poison) weapon traits.
 
 - **Critical Cast `[10+]`:** Increase the range of the spell from 6" to 12".
 
@@ -72,8 +72,8 @@ See the full rules in the Core Rules.
 
 | Trait | Effect |
 | :--- | :--- |
-| **Arcane** | Critical hits on 5+ |
-| **Poison** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
+| **[Arcane](/docs/battles/weapon-traits-and-templates#arcane)** | Critical hits on 5+ |
+| **[Poison](/docs/battles/weapon-traits-and-templates#poison)** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
 
 ---
 
@@ -133,7 +133,7 @@ Pick a friendly Demon or Beastman fighter within 6" of the caster to be the targ
 
 Place the blast template centred on a visible point on the battlefield floor within 9" of the caster. A pit opens here. In an order chosen by the commanding player of the caster, each fighter in the template is removed from the battlefield and set up again at the edge of the pit by its commanding player, not engaged in melee. If there is no space, they are set up as close to the edge of the pit as possible, not engaged in melee.
 
-After being set up, the fighter must pass an Initiative test else suffer d3 damage and become poisoned (see the Poison weapon trait).
+After being set up, the fighter must pass an [Initiative test](/docs/core-concepts/fighter-scrolls-and-values#initiative) else suffer d3 damage and become poisoned (see the Poison weapon trait).
 
 The pit remains in play until the end of the round. Fighters cannot move across the pit while they are on the battlefield floor. Any treasure tokens on the pit are destroyed.
 

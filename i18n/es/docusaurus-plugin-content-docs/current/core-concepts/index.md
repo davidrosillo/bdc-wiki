@@ -33,7 +33,7 @@ Al medir entre dos guerreros, utiliza los puntos más cercanos de las peanas de 
 
 Las batallas están pensadas para librarse en un campo de batalla de 36" por 36" (3 pies por 3 pies), o de 30" por 44".
 
-El campo de batalla debe poblarse con elementos de escenografía para crear un distrito en ruinas de la Ciudad. Los jugadores colaboran para crear un campo de batalla temático. Las reglas de escenografía se detallan en la pág. xx.
+El campo de batalla debe poblarse con elementos de escenografía para crear un distrito en ruinas de la Ciudad. Los jugadores colaboran para crear un campo de batalla temático. Las reglas de escenografía se detallan.
 
 ### El campo de batalla frente al suelo del campo de batalla
 
@@ -49,9 +49,9 @@ Los dados estándar de seis caras se denominan d6 o simplemente dados. Si una re
 
 ### Modificadores y tiradas naturales
 
-Las tiradas de dados a menudo se ven modificadas de alguna manera. Por ejemplo, el rasgo de arma Aparatosa resta 1 a las tiradas de ataque. Esto significa que un resultado de 4 se convierte en un 3, un resultado de 5 se convierte en un 4 y así sucesivamente.
+Las tiradas de dados a menudo se ven modificadas de alguna manera. Por ejemplo, el rasgo de arma [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) resta 1 a las tiradas de ataque. Esto significa que un resultado de 4 se convierte en un 3, un resultado de 5 se convierte en un 4 y así sucesivamente.
 
-Si una regla se refiere a una **tirada natural**, significa la tirada del dado sin tener en cuenta ningún modificador. Por ejemplo, al hacer tiradas de ataque (pág. xx), las tiradas naturales de 6 son impactos críticos. Esto significa que si el dado tirado muestra un 6, es un impacto crítico independientemente de cualquier modificador.
+Si una regla se refiere a una **tirada natural**, significa la tirada del dado sin tener en cuenta ningún modificador. Por ejemplo, al hacer tiradas de ataque, las tiradas naturales de 6 son impactos críticos. Esto significa que si el dado tirado muestra un 6, es un impacto crítico independientemente de cualquier modificador.
 
 ### d3
 
@@ -77,7 +77,7 @@ Algunas reglas te permiten **repetir** una tirada de dados (por ejemplo, al hace
 
 Cuando una regla indica que algo se **dispersa**, significa que se mueve en una dirección aleatoria. Cuando algo se dispersa, determina la dirección tirando el dado de dirección y luego muévelo horizontalmente la distancia especificada.
 
-Existen reglas adicionales para los guerreros que se dispersan (pág. xx) y para las plantillas de explosión que se dispersan (pág. xx).
+Existen reglas adicionales para los guerreros que se dispersan y para las [plantillas de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) que se dispersan.
 
 :::note[Nota del diseñador]
 Algunos dados de dirección tienen una cara marcada como «HIT». Estas caras no se usan de forma diferente; utiliza la pequeña flecha encima de HIT para determinar la dirección.
@@ -102,7 +102,7 @@ Por último, los guerreros son visibles para sí mismos (por ejemplo, si una reg
 
 ### Parcialmente oculto
 
-Si algunas partes del cuerpo de un guerrero (cabeza, torso o extremidades) son visibles, pero otras partes quedan ocultas a la vista del guerrero observador, ya sea debido a escenografía sólida interpuesta o a otro guerrero, ese guerrero está **parcialmente oculto** para el observador. Los guerreros parcialmente ocultos están en cobertura frente a ataques a distancia (pág. xx).
+Si algunas partes del cuerpo de un guerrero (cabeza, torso o extremidades) son visibles, pero otras partes quedan ocultas a la vista del guerrero observador, ya sea debido a escenografía sólida interpuesta o a otro guerrero, ese guerrero está **parcialmente oculto** para el observador. Los guerreros parcialmente ocultos están en cobertura frente a ataques a distancia.
 
 > *Este guerrero es visible para el guerrero observador; sin embargo, como parte de su cuerpo queda oculta a la vista debido al muro interpuesto, este guerrero está parcialmente oculto para el guerrero observador.*
 

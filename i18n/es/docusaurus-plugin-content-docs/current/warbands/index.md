@@ -31,7 +31,7 @@ En este capítulo encontrarás las reglas para reclutar bandas de cinco faccione
 
 ## Lista de banda
 
-En la página xx encontrarás una lista de banda en blanco que puedes imprimir y utilizar para llevar el registro de los detalles de tu banda a lo largo de la campaña.
+En la página xx encontrarás una [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles) en blanco que puedes imprimir y utilizar para llevar el registro de los detalles de tu banda a lo largo de la campaña.
 
 ## Mil monedas de plata
 
@@ -51,7 +51,7 @@ Actualmente hay 5 facciones disponibles para elegir en la Prueba de juego de Bla
 
 ## Paso 2 - Elegir un origen
 
-Cada facción tiene cuatro orígenes entre los que elegir. El origen cuenta la historia de cómo llegó tu banda a la Ciudad. La mayoría de los orígenes determinarán quién es el líder de tu banda y te otorgarán un bastión. Algunos también incluyen reglas especiales adicionales. Los bastiones se detallan en el Capítulo 5 (pág. xx).
+Cada facción tiene cuatro orígenes entre los que elegir. El origen cuenta la historia de cómo llegó tu banda a la Ciudad. La mayoría de los orígenes determinarán quién es el líder de tu banda y te otorgarán un bastión. Algunos también incluyen reglas especiales adicionales. Los bastiones se detallan en el Capítulo 5.
 
 ## Paso 3 - Reclutar guerreros
 
@@ -73,7 +73,7 @@ Ciertos guerreros pueden tener una restricción específica junto a su nombre en
 
 ### Experiencia inicial
 
-Cada vez que un guerrero es reclutado para tu banda, cuenta con una cantidad de experiencia inicial. A menudo se trata de una cantidad aleatoria, como 20+d6. Puedes encontrar más información sobre la experiencia en las páginas xx-xx.
+Cada vez que un guerrero es reclutado para tu banda, cuenta con una cantidad de experiencia inicial. A menudo se trata de una cantidad aleatoria, como 20+d6. Puedes encontrar más información sobre la experiencia.
 
 ## Paso 4 - Comprar equipo
 
@@ -91,7 +91,7 @@ La valoración de banda es la suma del coste en plata de todos los guerreros de 
 
 > **Valoración de banda = Coste en plata de todos los guerreros (y su equipo) + Experiencia**
 
-Puedes encontrar la lista de banda en las páginas xx-xx.
+Puedes encontrar la lista de banda.
 
 ---
 
@@ -114,11 +114,11 @@ Una vez que hayas otorgado una habilidad a un guerrero, no podrás otorgar la mi
 | Habilidad | Efecto |
 | --- | --- |
 | **Maestro de dos armas** | Cada vez que este guerrero ataque con un arma en mano torpe, puede realizar 2 ataques con esa arma en lugar de 1. |
-| **Instrucción de tiro** | Cada vez que este guerrero recargue un arma, puede realizar un chequeo de Voluntad. Si lo supera, no necesita renunciar a un Movimiento o Acción (ver rasgo de arma Recarga). |
-| **Maestro de armas a dos manos** | Este guerrero ignora el rasgo de arma «Aparatosa» en las armas cuerpo a cuerpo. |
-| **Inquebrantable** | Este guerrero ignora la regla especial Miedo y todas las reglas que le harían dispersarse (p. ej., el rasgo de arma Terror). |
-| **Tipo duro** | Cada vez que este guerrero se active mientras está malherido, puede realizar un chequeo de Voluntad. Si lo supera, recupera 1 punto de vida y deja de estar malherido. |
-| **Aprendizaje rápido** | En la secuencia posterior a la batalla de cada partida, este guerrero gana d6 de experiencia adicional. |
+| **Instrucción de tiro** | Cada vez que este guerrero recargue un arma, puede realizar un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad). Si lo supera, no necesita renunciar a un Movimiento o Acción (ver rasgo de arma [[Recarga](/docs/battles/weapon-traits-and-templates#recarga)](/docs/battles/weapon-traits-and-templates#recarga)). |
+| **Maestro de armas a dos manos** | Este guerrero ignora el rasgo de arma «[[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)](/docs/battles/weapon-traits-and-templates#aparatosa)» en las armas cuerpo a cuerpo. |
+| **Inquebrantable** | Este guerrero ignora la regla especial [[Miedo](/docs/battles/weapon-traits-and-templates#miedo)](/docs/battles/weapon-traits-and-templates#miedo) y todas las reglas que le harían dispersarse (p. ej., el rasgo de arma Terror). |
+| **Tipo duro** | Cada vez que este guerrero se active mientras está [malherido](/docs/core-concepts/fighter-scrolls-and-values#malherido), puede realizar un chequeo de Voluntad. Si lo supera, recupera 1 punto de vida y deja de estar malherido. |
+| **Aprendizaje rápido** | En la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence) de cada partida, este guerrero gana d6 de experiencia adicional. |
 | **Duelista** | Este guerrero puede parar impactos críticos con cualquier ataque exitoso. |
 | **Puntería firme** | Suma 1 a las tiradas de ataque de los ataques a distancia realizados por este guerrero mientras no se haya movido en la misma activación. |
 

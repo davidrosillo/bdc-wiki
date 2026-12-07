@@ -17,7 +17,7 @@ Una vez por batalla, mientras este guerrero esté realizando ataques cuerpo a cu
 
 Una vez por batalla, si este guerrero no está trabado, puede usar la siguiente acción adicional:
 
-- **Pastorear a los Perdidos [Acción adicional]:** Realiza un chequeo de Voluntad para este guerrero. Si lo supera, elige a un guerrero Secuaz aliado que haya sido abatido. Despliega a ese guerrero aliado a 1" o menos de este guerrero, sin estar trabado en cuerpo a cuerpo. Ese guerrero recupera d3 puntos de vida.
+- **Pastorear a los Perdidos [Acción adicional]:** Realiza un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) para este guerrero. Si lo supera, elige a un guerrero Secuaz aliado que haya sido abatido. Despliega a ese guerrero aliado a 1" o menos de este guerrero, sin estar trabado en cuerpo a cuerpo. Ese guerrero recupera d3 puntos de vida.
 
 ### Alimentarse del Dolor
 
@@ -49,7 +49,7 @@ Cada vez que este guerrero se active, si ha sufrido algún daño, tira un dado. 
 
 ### Alzarse desde Abajo
 
-Cuando realices una tirada de refuerzos para este guerrero, Flanquea automáticamente (no tires ningún dado). Además, puedes desplegarlo en cualquier lugar del suelo del campo de batalla, a más de 6" de todos los guerreros enemigos.
+Cuando realices una [tirada de refuerzos](/docs/scenarios#llegada-de-refuerzos) para este guerrero, Flanquea automáticamente (no tires ningún dado). Además, puedes desplegarlo en cualquier lugar del suelo del campo de batalla, a más de 6" de todos los guerreros enemigos.
 
 ### Segador
 

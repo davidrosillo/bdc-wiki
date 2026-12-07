@@ -16,7 +16,7 @@ Pick the closest visible enemy fighter within 15" of the caster to be the target
 | --- | --- |
 | -1 | d3 |
 
-**Critical Cast [10+]:** Add 1 to the Damage value.
+**[Critical Cast](/docs/battles/magic-and-spells#critical-cast) [10+]:** Add 1 to the Damage value.
 
 ---
 
@@ -25,7 +25,7 @@ Pick the closest visible enemy fighter within 15" of the caster to be the target
 
 Pick a visible friendly fighter within 6" of the caster to be the target, then pick 1 of the target's melee weapons to be ignited until the end of the round. While a weapon is ignited:
 
-- It gains the Arcane Weapon Trait.
+- It gains the [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Weapon Trait.
 - Improve its Rend characteristic by 1.
 
 **Critical Cast [10+]:** Increase the range of the spell from 6" to 12".
@@ -141,7 +141,7 @@ Until the end of the round, the caster has a 6" aura of holy strength. Add 1 to 
 
 Pick a visible point on the battlefield floor within 12" of the caster. While a friendly fighter is within 3" of that point, their armour value is improved by 1.
 
-The spell remains in play. While this spell is in play, the caster must pass a Willpower test at the start of their activation, else the spell ends. If they attempt to cast this spell again while it is still in play, the first instance of it ends (even if they fail to cast it again).
+The spell remains in play. While this spell is in play, the caster must pass a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) at the start of their activation, else the spell ends. If they attempt to cast this spell again while it is still in play, the first instance of it ends (even if they fail to cast it again).
 
 If the caster is taken down, the spell ends.
 

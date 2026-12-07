@@ -15,15 +15,15 @@ Para determinar el escenario, tira en la siguiente tabla:
 
 | 2d6 | Escenario |
 | :--- | :--- |
-| 2-3 | [Escenario VIII: Quemar a la bruja](./scenario-8-burn-the-witch.md) (pág. xx) |
-| 4 | [Escenario VI: La calle de la muerte](./scenario-6-street-of-death.md) (pág. xx) |
-| 5 | [Escenario IV: La capilla](./scenario-4-the-chapel.md) (pág. xx) |
-| 6 | [Escenario II: Destellos en la oscuridad](./scenario-2-glimmers-in-the-dark.md) (pág. xx) |
-| 7 | [Escenario I: Un encuentro mortal](./scenario-1-deadly-encounter.md) (pág. xx) |
-| 8 | [Escenario III: Sin cuartel](./scenario-3-no-quarter.md) (pág. xx) |
-| 9 | [Escenario V: El hallazgo](./scenario-5-the-find.md) (pág. xx) |
-| 10 | [Escenario VII: Salones en ruinas](./scenario-7-ruined-halls.md) (pág. xx) |
-| 11-12 | [Escenario IX: Rumores de reliquias](./scenario-9-rumours-of-relics.md) (pág. xx) |
+| 2-3 | [Escenario VIII: Quemar a la bruja](./scenario-8-burn-the-witch.md) |
+| 4 | [Escenario VI: La calle de la muerte](./scenario-6-street-of-death.md) |
+| 5 | [Escenario IV: La capilla](./scenario-4-the-chapel.md) |
+| 6 | [Escenario II: Destellos en la oscuridad](./scenario-2-glimmers-in-the-dark.md) |
+| 7 | [Escenario I: Un encuentro mortal](./scenario-1-deadly-encounter.md) |
+| 8 | [Escenario III: Sin cuartel](./scenario-3-no-quarter.md) |
+| 9 | [Escenario V: El hallazgo](./scenario-5-the-find.md) |
+| 10 | [Escenario VII: Salones en ruinas](./scenario-7-ruined-halls.md) |
+| 11-12 | [Escenario IX: Rumores de reliquias](./scenario-9-rumours-of-relics.md) |
 
 ## Grupos de batalla
 

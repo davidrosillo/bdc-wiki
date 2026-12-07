@@ -16,7 +16,7 @@ This section includes all the rules for recruiting a Verminkin warband:
 
 - Origins
 - Strongholds
-- Stronghold Upgrades
+- [Stronghold Upgrades](/docs/campaigns/strongholds-and-holdings#upgrading-your-stronghold)
 - Verminkin Fighter List
 - The Verminkin Armoury
 - Verminkin Spell Lores
@@ -111,7 +111,7 @@ During the campaign, Verminkin warbands will be able to upgrade their stronghold
 
 You take captive a rival assassin, who is shackled in the dungeon beneath your stronghold and put to work brewing poisons for the warband. Though they resent their captivity, they are wise enough to know that disobedience will be met with a grisly end.
 
-- **Lethal Concoctions:** In step six of the aftermath sequence, you receive 1 Vial of Poison.
+- **Lethal Concoctions:** In step six of the aftermath sequence, you receive 1 [Vial of [Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/campaigns/curiosities#55---vial-of-poison).
 
 ### Breeding Pens
 
@@ -123,7 +123,7 @@ You order your underlings to construct pens beneath the stronghold, where giant 
 
 You construct a second warlock's den enabling you to bring another to your domain. Unsurprisingly, the two warlocks despise each other and are always trying to one-up the other.
 
-- **Arcane Rivalry:** Your warband can include 0-2 Verminkin Warlocks. In addition, once per battle, when a friendly Verminkin Warlock activates while they are within 6" of another friendly Verminkin Warlock, they can attempt to one-up the other. If they do so, you can re-roll casting rolls for them that activation.
+- **[Arcane](/docs/battles/weapon-traits-and-templates#arcane) Rivalry:** Your warband can include 0-2 Verminkin Warlocks. In addition, once per battle, when a friendly Verminkin Warlock activates while they are within 6" of another friendly Verminkin Warlock, they can attempt to one-up the other. If they do so, you can re-roll casting rolls for them that activation.
 
 ### Splicer
 

@@ -13,7 +13,7 @@ sidebar_position: 3
 
 Elige un guerrero amigo visible a 9" o menos del lanzador como objetivo. Ese guerrero está hinchado hasta el final de la ronda. Mientras un guerrero esté hinchado, puede ignorar los 3 primeros puntos de daño que sufra.
 
-- **Lanzamiento crítico `[10+]`:** Aumenta el alcance a 12".
+- **[Lanzamiento crítico](/docs/battles/magic-and-spells#lanzamiento-crítico) `[10+]`:** Aumenta el alcance a 12".
 
 ### 2 - Cieno Negro
 
@@ -49,7 +49,7 @@ Cada guerrero amigo dentro de la plantilla es objetivo y recupera d3 de vida.
 - **Tipo:** Hechizo de encantamiento
 - **Valor de lanzamiento:** `[8+]`
 
-Elige un guerrero amigo a 6" o menos del guerrero lanzador como objetivo. Ese guerrero tiene una bendición pútrida hasta el final de la ronda. Mientras un guerrero tenga una bendición pútrida, sus Armas cuerpo a cuerpo ganan los rasgos de arma Arcana y Veneno.
+Elige un guerrero amigo a 6" o menos del guerrero lanzador como objetivo. Ese guerrero tiene una bendición pútrida hasta el final de la ronda. Mientras un guerrero tenga una bendición pútrida, sus Armas cuerpo a cuerpo ganan los rasgos de arma [Arcana](/docs/battles/weapon-traits-and-templates#arcana) y [Veneno](/docs/battles/weapon-traits-and-templates#veneno).
 
 - **Lanzamiento crítico `[10+]`:** Aumenta el alcance del hechizo de 6" a 12".
 
@@ -58,7 +58,7 @@ Elige un guerrero amigo a 6" o menos del guerrero lanzador como objetivo. Ese gu
 - **Tipo:** Hechizo de ataque
 - **Valor de lanzamiento:** `[9+]`
 
-Coloca la plantilla de llamas desde el lanzador. Cada guerrero dentro de la plantilla es objetivo y recibe un impacto con el siguiente ataque:
+Coloca la [plantilla de llamas](/docs/battles/weapon-traits-and-templates#plantilla-de-llamas) desde el lanzador. Cada guerrero dentro de la plantilla es objetivo y recibe un impacto con el siguiente ataque:
 
 | Pen. | Daño |
 | :---: | :---: |
@@ -72,8 +72,8 @@ Consulta las reglas completas en las Reglas básicas.
 
 | Rasgo | Efecto |
 | :--- | :--- |
-| **Arcana** | Impactos críticos con 5+ |
-| **Veneno** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o quedar con 1 de vida |
+| **[Arcana](/docs/battles/weapon-traits-and-templates#arcana)** | Impactos críticos con 5+ |
+| **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o quedar con 1 de vida |
 
 ---
 
@@ -133,7 +133,7 @@ Elige un guerrero Demonio u Hombre Bestia amigo a 6" o menos del lanzador como o
 
 Coloca la plantilla de área centrada en un punto visible en el suelo del campo de batalla a 9" o menos del lanzador. Aquí se abre una fosa. En el orden elegido por el jugador que controla al lanzador, cada guerrero dentro de la plantilla es retirado del campo de batalla y vuelto a desplegar en el borde de la fosa por su jugador controlador, sin estar trabado en cuerpo a cuerpo. Si no hay espacio, se despliega lo más cerca posible del borde de la fosa, sin estar trabado en cuerpo a cuerpo.
 
-Después de ser desplegado, el guerrero debe superar una prueba de Iniciativa o sufrir d3 de daño y quedar envenenado (consulta el rasgo de arma Veneno).
+Después de ser desplegado, el guerrero debe superar una [prueba de Iniciativa](/docs/core-concepts/fighter-scrolls-and-values#iniciativa) o sufrir d3 de daño y quedar envenenado (consulta el rasgo de arma Veneno).
 
 La fosa permanece en juego hasta el final de la ronda. Los guerreros no pueden moverse a través de la fosa mientras estén en el suelo del campo de batalla. Cualquier marcador de tesoro sobre la fosa queda destruido.
 

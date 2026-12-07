@@ -31,7 +31,7 @@ If the spell miscasts, make a miscast roll on the table below:
 | 2d6 | Miscast Roll |
 | :---: | :--- |
 | **2** | **Inferno of Sorcery:** The caster erupts into an explosion of balefire.<br />The spell fails and the caster is immediately taken down. Before the caster is removed from the battlefield, centre the blast template on them. All other fighters within the area suffer d6 damage. |
-| **3-5** | **Arcane Explosion:** The air around the caster is set ablaze with eldritch fires.<br />The spell fails. In addition, centre the blast template on the caster. All fighters within the area suffer d3 damage. |
+| **3-5** | **[[Arcane](/docs/battles/weapon-traits-and-templates#arcane)](/docs/battles/weapon-traits-and-templates#arcane) Explosion:** The air around the caster is set ablaze with eldritch fires.<br />The spell fails. In addition, centre the blast template on the caster. All fighters within the area suffer d3 damage. |
 | **6-7** | **Drained Magic:** The well of arcane energy this caster calls upon runs dry.<br />The spell fails. The caster cannot use arcane actions for the rest of the battle. |
 | **8+** | **Uncontrolled Burst of Power:** The caster screams in pain as they seek the tame the sorcery that surges through them.<br />The caster suffers d3 damage. If they are not taken down, the spell is critically cast. |
 
@@ -49,7 +49,7 @@ Most spells have a Critical Casting value (eg: Critical Cast [12+]). If the spel
 
 Spells are found in Spell Lores. Every Wizard and Priest knows one or more Spell Lores as detailed on their scroll.
 
-Here is an example spell, Twilight Translocation from the Lore of Necromancy (pg xx):
+Here is an example spell, Twilight Translocation from the Lore of Necromancy:
 
 > **Twilight Translocation**
 > *Cantrip Spell*
@@ -65,7 +65,7 @@ Every spell has a keyword (eg. Cantrip Spell). Certain rules may interact with t
 
 ### Attack Spells
 
-These spells state the target is hit with an attack. Follow the steps for resolving a hit; Make Armour Rolls, then Allocate Damage, as outlined on pg xx.
+These spells state the target is hit with an attack. Follow the steps for resolving a hit; Make [Armour Rolls](/docs/battles/combat-and-actions#1-make-an-armour-roll), then Allocate Damage, as outlined.
 
 ---
 

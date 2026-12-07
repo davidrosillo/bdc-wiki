@@ -10,7 +10,7 @@ sidebar_position: 4
 
 ### Purveyor of Poisons
 
-This fighter's melee weapons gain the Poison weapon trait. If a weapon already has the Poison weapon trait, improve the Rend value of that weapon by 1 instead.
+This fighter's melee weapons gain the [Poison](/docs/battles/weapon-traits-and-templates#poison) weapon trait. If a weapon already has the Poison weapon trait, improve the Rend value of that weapon by 1 instead.
 
 ### Dirty Fighter
 
@@ -50,7 +50,7 @@ This fighter can climb high terrain in the same manner as ladders. In addition, 
 
 ### Ambush
 
-Add 1 to the Attacks value of this fighter's melee weapons while they have made a Charge Move in the same activation.
+Add 1 to the Attacks value of this fighter's melee weapons while they have made a [Charge Move](/docs/battles/moving#charge-move) in the same activation.
 
 ### Escape Artist
 

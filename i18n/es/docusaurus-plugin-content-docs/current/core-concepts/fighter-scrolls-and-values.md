@@ -48,13 +48,13 @@ De forma similar al valor de Filo, el valor de Arco de un guerrero determina su 
 
 El valor de Armadura de un guerrero determina la probabilidad de que los ataques enemigos sean desviados por su armadura, manteniendo al guerrero a salvo de daños. Cuanto menor sea el número, mejor. Un valor de `6+` representa una armadura mínima (como túnicas o tela acolchada). Un valor de `3+` representa una armadura pesada con escudo.
 
-La mayoría de los guerreros tendrán un valor de Armadura de `6+` al ser reclutados en tu banda. Tendrás la opción de mejorar su valor de Armadura equipándolos con armaduras y escudos (ver pág. xx).
+La mayoría de los guerreros tendrán un valor de Armadura de `6+` al ser reclutados en tu banda. Tendrás la opción de mejorar su valor de Armadura equipándolos con armaduras y escudos.
 
 #### Mejorar y empeorar la Armadura
 
 Si una regla indica que el valor de Armadura mejora en 1, el número se reduce en esa cantidad (p. ej., `6+` pasa a ser `5+`). Del mismo modo, si empeora en 1, el número aumenta en esa cantidad (p. ej., `5+` pasa a ser `6+`).
 
-Un valor de Armadura de `2+` no puede mejorarse más. Si un valor de Armadura de `6+` empeora, pasa a ser `'-'` (lo que significa que no se realiza tirada de armadura, pág. xx). Un valor de Armadura de `'-'` no puede empeorar más.
+Un valor de Armadura de `2+` no puede mejorarse más. Si un valor de Armadura de `6+` empeora, pasa a ser `'-'` (lo que significa que no se realiza [tirada de armadura](/docs/battles/combat-and-actions#1-realizar-una-tirada-de-armadura)). Un valor de Armadura de `'-'` no puede empeorar más.
 
 ### Iniciativa
 
@@ -84,7 +84,7 @@ Durante la batalla deberás llevar la cuenta de cuánta vida tiene cada uno de t
 
 Algunas reglas, como pociones curativas o hechizos, pueden curar a un guerrero. Curar a un guerrero restaura la vida reducida por el daño, pero la vida de un guerrero nunca puede superar su valor de Vida.
 
-Cuando la vida de un guerrero se reduce a cero, queda **abatido** y es retirado del campo de batalla. El guerrero no ha muerto necesariamente; después de la batalla se realiza una tirada de heridas para determinar su destino (ver pág. xx).
+Cuando la vida de un guerrero se reduce a cero, queda **abatido** y es retirado del campo de batalla. El guerrero no ha muerto necesariamente; después de la batalla se realiza una [tirada de heridas](/docs/campaigns/aftermath-sequence#paso-dos---determinar-heridas) para determinar su destino.
 
 ### Malherido
 

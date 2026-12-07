@@ -16,12 +16,12 @@ Las tiradas de ataque realizadas con esta arma con un 5 o 6 natural tienen éxit
 ### Explosiva
 *(Plantilla de explosión. El fallo se dispersa 1d6×2")*
 
-Esta arma utiliza la plantilla de explosión (pág. xx).
+Esta arma utiliza la plantilla de explosión.
 
 ### Contundente
 *(Los impactos críticos causan 1 de daño aunque se salven)*
 
-Cada vez que una tirada de armadura salve con éxito un impacto crítico logrado por esta arma, el objetivo sufre 1 punto de daño.
+Cada vez que una [tirada de armadura](/docs/battles/combat-and-actions#1-realizar-una-tirada-de-armadura) salve con éxito un impacto crítico logrado por esta arma, el objetivo sufre 1 punto de daño.
 
 ### Preparada
 *(Iniciativa contra guerreros que cargan)*
@@ -31,7 +31,7 @@ Si un guerrero usa esta arma mientras es el guerrero defensor, tiene automática
 ### Llamas
 *(Plantilla de llamas. Impacta automáticamente)*
 
-Esta arma utiliza la plantilla de llamas (pág. xx).
+Esta arma utiliza la plantilla de llamas.
 
 ### Guardia
 *(1 fallo puede parar un impacto)*
@@ -92,7 +92,7 @@ Este rasgo limita el número de guerreros de una banda que pueden estar equipado
 Esta arma comienza la batalla cargada. Cada vez que se use esta arma para realizar un ataque, antes de poder volver a usarla, el guerrero debe recargarla. Para recargar un arma, el guerrero debe renunciar a su movimiento o a su acción durante su activación. Un guerrero no puede recargar un arma mientras esté trabado en cuerpo a cuerpo.
 
 ### Miedo
-*(Guerreros no trabados superan chequeo de Voluntad o se dispersan 1d6")*
+*(Guerreros no trabados superan [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o se dispersan 1d6")*
 
 Después de resolver un ataque de esta arma, cada guerrero impactado por el ataque que no esté trabado en cuerpo a cuerpo realiza un chequeo de Voluntad. Si falla, se dispersa 1d6".
 

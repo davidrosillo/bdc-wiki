@@ -81,9 +81,9 @@ If a fighter has no melee weapon, they use the Unarmed Strike melee weapon below
 
 | Weapon | Attacks | Rend | Damage | Critical Damage | Weapon Traits |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Unarmed Strike** | 2 | - | 1 | 1 | Natural Weapon |
+| **Unarmed Strike** | 2 | - | 1 | 1 | [[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)](/docs/battles/weapon-traits-and-templates#natural-weapon) |
 
-**Weapon Trait Reminders** *(See the full rules on pages xx-xx.)*
+**Weapon Trait Reminders** **
 
 - **Natural Weapon:** Cannot parry
 
@@ -158,7 +158,7 @@ The attack rolls for the Verminkin Warrior's Axe are 5, 5, 6; resulting in 2 hit
 
 Now the fighters alternate making attacks or parries.
 
-- **(I):** The Guild Mercenary has the initiative and takes the first turn. They choose to parry. Usually to parry, the fighter must discard one of their successful attack rolls. However, the Sword has the Guard weapon trait which enables the fighter to discard a miss to parry a hit.
+- **(I):** The Guild Mercenary has the initiative and takes the first turn. They choose to parry. Usually to parry, the fighter must discard one of their successful attack rolls. However, the Sword has the [Guard](/docs/battles/weapon-traits-and-templates#guard) weapon trait which enables the fighter to discard a miss to parry a hit.
   They discard their miss and make a parry roll. It is a success. They pick one of the hits made by the Verminkin Warrior's Axe to be parried as it has a better Rend value than the Dagger. That hit is discarded.
 - **(II):** Now it is the Verminkin Warrior's turn. They make an attack with the remaining hit from the Axe. The Guild Mercenary fails their armour roll and suffers damage equal to Axe's Damage value (1). The Guild Mercenary now has 3 life remaining.
 - **(III):** It is the Guild Mercenary's turn. They attack with their critical hit. The Verminkin Warrior fails the armour roll. The Critical Damage value of a Sword is d3. The player commanding the Guild Mercenary rolls a dice to determine the damage and scores a 3. The Verminkin Warrior suffers 3 damage and has 1 life remaining.
@@ -185,7 +185,7 @@ A fighter can make a hide action if:
 If they do so, they become hidden (place a token next to the fighter to indicate so). While a fighter is hidden, they are not visible to enemy fighters that they are obscured from. The fighter remains hidden until the start of their next activation. If a hidden fighter moves and are no longer touching terrain, or they are within 3" of an enemy fighter, they are no longer hidden.
 
 :::info Example
-The fighter moves up behind the wall and uses the hide action. As they are obscured to the Archer and more than 3" away, they are not visible to them and cannot be targeted by a ranged attack (pg xx).
+The fighter moves up behind the wall and uses the hide action. As they are obscured to the Archer and more than 3" away, they are not visible to them and cannot be targeted by a ranged attack.
 :::
 
 ---
@@ -208,7 +208,7 @@ The commanding player picks a ranged weapon their fighter is equipped with to us
 
 The target must be within the Range value of the weapon being used and must be the closest visible enemy fighter that is not engaged in melee.
 
-If the closest eligible enemy fighter is obscured (pg xx), the closest eligible enemy fighter not obscured can be targeted instead.
+If the closest eligible enemy fighter is obscured, the closest eligible enemy fighter not obscured can be targeted instead.
 
 ### 2. Make Attack Rolls
 
@@ -222,7 +222,7 @@ If the attacking fighter is 3" or more vertically above the target, the attackin
 
 Attack rolls of a natural 6 are successful and score a critical hit. In addition, each attack roll that equals or exceeds the fighter's Bow value is successful and scores a hit. All other attack rolls are misses.
 
-Each attack is resolved (pg xx), then the action ends.
+Each attack is resolved, then the action ends.
 
 ---
 

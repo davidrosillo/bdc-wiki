@@ -76,8 +76,8 @@ Treasure from the Chapel is particularly valuable. Each piece of treasure claime
 
 | d6 | Desecrated Ground |
 | :--- | :--- |
-| 1-2 | **Light Rain:** No effect.<br /><br />Roll a dice at the start of each subsequent round. On a 4+, the Heavy Rain effect begins (see below). |
-| 3 | **Heavy Rain:**<br />• Fighters can only see for 12". Other fighters and points on the battlefield, are not visible to a fighter while they are more than 12" away.<br />• Subtract 1 from rolls on the misfire table, (to a minimum of 1). |
+| 1-2 | **Light Rain:** No effect.<br /><br />Roll a dice at the start of each subsequent round. On a 4+, the [[Heavy](/docs/battles/weapon-traits-and-templates#heavy)](/docs/battles/weapon-traits-and-templates#heavy) Rain effect begins (see below). |
+| 3 | **[Heavy](/docs/battles/weapon-traits-and-templates#heavy) Rain:**<br />• Fighters can only see for 12". Other fighters and points on the battlefield, are not visible to a fighter while they are more than 12" away.<br />• Subtract 1 from rolls on the misfire table, (to a minimum of 1). |
 | 4 | **Grass sprouts:** It seems the Saints’ presence lingers in this place still.<br /><br />Each time a fighter finishes a move on the battlefield floor, within the chapel, they heal 1 life point. Demons and Undead fighters instead suffer 1 point of damage. |
 | 5 | **Blood Frenzy:** A red mist fills the chapel, sending all into a frenzy of violence.<br /><br />For the rest of the battle, while a fighter is within the chapel, add 1 to the Attacks value of their melee weapons. |
 | 6 | **Thunder Claps:** The skies above swirl with coiling black clouds, and for a moment, time seems to stop.<br /><br />The round immediately ends (resolve the End of Round step). The next time a fighter is taken down while they are within the chapel, one of the players rolls a dice on this table again. |
@@ -86,7 +86,7 @@ Treasure from the Chapel is particularly valuable. Each piece of treasure claime
 
 | d6 | The Saint's Sarcophagus |
 | :--- | :--- |
-| 1 | **Unholy Curse:** A bloodcurdling scream emits from the sarcophagus.<br /><br />The fighter that pried off the lid suffers d6 damage. Each other fighter within the chapel must pass a Willpower test else suffer d6 damage. Demons and Undead fighters are not affected in both cases. |
+| 1 | **Unholy Curse:** A bloodcurdling scream emits from the sarcophagus.<br /><br />The fighter that pried off the lid suffers d6 damage. Each other fighter within the chapel must pass a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) else suffer d6 damage. Demons and Undead fighters are not affected in both cases. |
 | 2-4 | **Rotten Black Mulch:** There’s nothing inside except a brackish mulch that gives off a terrible smell.<br /><br />No reward. |
 | 5 | **Coin Purse:** Within the sarcophagus sits a coin purse heavy with ancient silver.<br /><br />The fighter who pried off the lid picks up a treasure token. This treasure is worth 3d6x5 silver. If the fighter cannot hold treasure, the commanding player instead places the treasure token within 1" of the sarcophagus. |
-| 6 | **Heirloom:** Clutched in the skeletal hands of the Saint’s remains lies a valuable relic.<br /><br />At the end of the battle, the winning warband can roll on the Relic table on pg xx. |
+| 6 | **Heirloom:** Clutched in the skeletal hands of the Saint’s remains lies a valuable relic.<br /><br />At the end of the battle, the winning warband can roll on the Relic table. |

@@ -30,7 +30,7 @@ Si el hechizo sufre una disfunción mágica, realiza una tirada de disfunción m
 
 | 2d6 | Tirada de disfunción mágica |
 | :---: | :--- |
-| **2** | **Infierno de hechicería:** El lanzador estalla en una explosión de fuego maldito.<br />El hechizo falla y el lanzador es abatido inmediatamente. Antes de retirar al lanzador del campo de batalla, centra la plantilla de explosión sobre él. Todos los demás guerreros dentro del área sufren 1d6 de daño. |
+| **2** | **Infierno de hechicería:** El lanzador estalla en una explosión de fuego maldito.<br />El hechizo falla y el lanzador es abatido inmediatamente. Antes de retirar al lanzador del campo de batalla, centra la [plantilla de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) sobre él. Todos los demás guerreros dentro del área sufren 1d6 de daño. |
 | **3-5** | **Explosión arcana:** El aire alrededor del lanzador arde con llamas sobrenaturales.<br />El hechizo falla. Además, centra la plantilla de explosión sobre el lanzador. Todos los guerreros dentro del área sufren 1d3 de daño. |
 | **6-7** | **Magia agotada:** El pozo de energía arcana al que acude este lanzador se seca.<br />El hechizo falla. El lanzador no puede usar acciones arcanas durante el resto de la batalla. |
 | **8+** | **Estallido de poder descontrolado:** El lanzador grita de dolor mientras intenta domar la hechicería que recorre su cuerpo.<br />El lanzador sufre 1d3 de daño. Si no es abatido, el hechizo se lanza de forma crítica. |
@@ -49,7 +49,7 @@ La mayoría de los hechizos tienen un valor de Lanzamiento crítico (por ej.: La
 
 Los hechizos se encuentran en los Saberes de hechizos. Cada Hechicero y Sacerdote conoce uno o más Saberes de hechizos según se detalla en su pergamino.
 
-Aquí tienes un ejemplo de hechizo, Translocación crepuscular del Saber de la Nigromancia (pág. xx):
+Aquí tienes un ejemplo de hechizo, Translocación crepuscular del Saber de la Nigromancia:
 
 > **Translocación crepuscular**
 > *Hechizo menor*
@@ -65,7 +65,7 @@ Cada hechizo tiene una palabra clave (por ej., Hechizo menor). Ciertas reglas pu
 
 ### Hechizos de ataque
 
-Estos hechizos indican que el objetivo es impactado con un ataque. Sigue los pasos para resolver un impacto: Realizar tiradas de armadura y luego Asignar daño, tal como se indica en la pág. xx.
+Estos hechizos indican que el objetivo es impactado con un ataque. Sigue los pasos para resolver un impacto: Realizar [tiradas de armadura](/docs/battles/combat-and-actions#1-realizar-una-tirada-de-armadura) y luego Asignar daño, tal como se indica.
 
 ---
 

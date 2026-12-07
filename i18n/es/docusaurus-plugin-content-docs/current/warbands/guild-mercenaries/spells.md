@@ -16,7 +16,7 @@ Elige como objetivo al guerrero enemigo visible más cercano a 15" o menos del l
 | --- | --- |
 | -1 | d3 |
 
-**Lanzamiento crítico [10+]:** Suma 1 al valor de Daño.
+**[Lanzamiento crítico](/docs/battles/magic-and-spells#lanzamiento-crítico) [10+]:** Suma 1 al valor de Daño.
 
 ---
 
@@ -25,7 +25,7 @@ Elige como objetivo al guerrero enemigo visible más cercano a 15" o menos del l
 
 Elige como objetivo a un guerrero amigo visible a 6" o menos del lanzador y luego elige 1 de las armas cuerpo a cuerpo del objetivo para que arda en llamas hasta el final de la ronda. Mientras un arma arda en llamas:
 
-- Gana el rasgo de arma Arcana.
+- Gana el rasgo de arma [Arcana](/docs/battles/weapon-traits-and-templates#arcana).
 - Mejora su atributo de Penetración en 1.
 
 **Lanzamiento crítico [10+]:** Aumenta el alcance del hechizo de 6" a 12".
@@ -49,7 +49,7 @@ La barrera permanece en juego hasta el final de la ronda o hasta que el lanzador
 ### 4 - Silencio
 *Hechizo de maldición* — **Valor de lanzamiento [7+]**
 
-Elige como objetivo a un Hechicero o Sacerdote enemigo visible a 12" o menos. Hasta el final de la ronda, ese guerrero no puede realizar acciones arcanas.
+Elige como objetivo a un Hechicero o Sacerdote enemigo visible a 12" o menos. Hasta el final de la ronda, ese guerrero no puede realizar [acciones arcanas](/docs/battles/magic-and-spells#acción-arcana).
 
 **Lanzamiento crítico [10+]:** Aumenta el alcance de 12" a 18".
 
@@ -58,7 +58,7 @@ Elige como objetivo a un Hechicero o Sacerdote enemigo visible a 12" o menos. Ha
 ### 5 - Torrente de fuego
 *Hechizo de ataque* — **Valor de lanzamiento [8+]**
 
-Coloca la plantilla de llamas. Cada guerrero dentro de su área es objetivo y recibe el impacto del siguiente ataque:
+Coloca la [plantilla de llamas](/docs/battles/weapon-traits-and-templates#plantilla-de-llamas). Cada guerrero dentro de su área es objetivo y recibe el impacto del siguiente ataque:
 
 | Penetración | Daño |
 | --- | --- |
@@ -71,7 +71,7 @@ Coloca la plantilla de llamas. Cada guerrero dentro de su área es objetivo y re
 ### 6 - Vórtice umbrío
 *Hechizo de ataque* — **Valor de lanzamiento [9+]**
 
-Coloca la plantilla de explosión centrada en un punto visible a 15" o menos del lanzador; a continuación, se dispersa d6".
+Coloca la [plantilla de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) centrada en un punto visible a 15" o menos del lanzador; a continuación, se dispersa d6".
 
 Cada guerrero dentro de su área recibe el impacto del siguiente ataque:
 
@@ -141,7 +141,7 @@ Hasta el final de la ronda, el lanzador tiene un aura de fuerza sagrada de 6". S
 
 Elige un punto visible en el suelo del campo de batalla a 12" o menos del lanzador. Mientras un guerrero amigo esté a 3" o menos de ese punto, su valor de armadura mejora en 1.
 
-El hechizo permanece en juego. Mientras este hechizo esté en juego, el lanzador debe superar un chequeo de Voluntad al inicio de su activación; de lo contrario, el hechizo termina. Si intenta lanzar este hechizo de nuevo mientras sigue en juego, la primera instancia del mismo termina (incluso si falla al lanzarlo de nuevo).
+El hechizo permanece en juego. Mientras este hechizo esté en juego, el lanzador debe superar un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) al inicio de su activación; de lo contrario, el hechizo termina. Si intenta lanzar este hechizo de nuevo mientras sigue en juego, la primera instancia del mismo termina (incluso si falla al lanzarlo de nuevo).
 
 Si el lanzador es abatido, el hechizo termina.
 

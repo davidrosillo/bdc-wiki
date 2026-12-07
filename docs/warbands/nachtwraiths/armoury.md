@@ -17,8 +17,8 @@ sidebar_position: 2
 | Dagger | 10s |
 | Flail | 14s |
 | Great Club/Warhammer | 38s |
-| Heavy Axe | 42s |
-| Heavy Flail | 38s |
+| [[Heavy](/docs/battles/weapon-traits-and-templates#heavy)](/docs/battles/weapon-traits-and-templates#heavy) Axe | 42s |
+| [Heavy](/docs/battles/weapon-traits-and-templates#heavy) Flail | 38s |
 | Scythe | 22s |
 | Spear | 16s |
 | Sword | 18s |
@@ -59,7 +59,7 @@ sidebar_position: 2
 
 | Item | Cost |
 | :--- | :---: |
-| Arcane Staff | 10s |
+| [[Arcane](/docs/battles/weapon-traits-and-templates#arcane)](/docs/battles/weapon-traits-and-templates#arcane) Staff | 10s |
 | Ensorcelled Weapon | 26s |
 
 :::note Designer's Note
@@ -103,24 +103,24 @@ You can use any weapon to represent the Ensorcelled Weapon.
 
 | Name | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| Arcane Staff | 2 | - | 1 | d3 | Arcane, Off-hand | 10s |
-| Axe | 3 | -1 | 1 | d3 | Off-hand | 16s |
-| Club/Mace/Hammer | 3 | - | 1 | d3 | Bludgeon, Off-hand | 14s |
-| Dagger | 3 | - | 1 | d3 | Off-hand | 10s |
-| Ensorcelled Weapon | 3 | -1 | 1 | d3 | Arcane | 26s |
-| Executioner's Axe | 3 | -2 | 2 | d3+2 | Two-handed, Unwieldy | - |
-| Flail | 3 | - | 1 | d3 | Off-hand, Wrap | 14s |
-| Great Club/Warhammer | 3 | -1 | 2 | d3+1 | Bludgeon, Two-handed, Unwieldy | 38s |
-| Halberd | 3 | -1 | 1 | d3+1 | Brace, Polearm, Two-handed | 34s |
-| Heavy Axe | 3 | -2 | 2 | d3+1 | Two-handed, Unwieldy | 42s |
-| Heavy-Flail | 3 | -1 | 2 | d3+1 | Two-handed, Unwieldy, Wrap | 38s |
-| Scythe | 3 | - | 1 | d3+1 | Sweep, Two-handed | 22s |
-| Spear | 3 | - | 1 | d3 | Brace, Polearm, Two-handed | 16s |
-| Spectral Claws | 5 | - | 1 | d3 | Arcane, Natural Weapon, Poison | - |
-| Spectral Touch | 3 | - | 1 | d3 | Arcane, Natural Weapon, Poison | - |
-| Sword | 3 | - | 1 | d3 | Guard, Off-hand | 18s |
-| Trampling Hooves | 2 | - | 1 | d3 | Natural Weapon | - |
-| Zweihander | 3 | -1 | 2 | d3+1 | Guard, Two-handed, Unwieldy | 42s |
+| [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Staff | 2 | - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
+| Axe | 3 | -1 | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 16s |
+| Club/Mace/Hammer | 3 | - | 1 | d3 | [[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)](/docs/battles/weapon-traits-and-templates#bludgeon), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 14s |
+| Dagger | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
+| Ensorcelled Weapon | 3 | -1 | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane) | 26s |
+| Executioner's Axe | 3 | -2 | 2 | d3+2 | [[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)](/docs/battles/weapon-traits-and-templates#two-handed), [[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)](/docs/battles/weapon-traits-and-templates#unwieldy) | - |
+| Flail | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand), [[Wrap](/docs/battles/weapon-traits-and-templates#wrap)](/docs/battles/weapon-traits-and-templates#wrap) | 14s |
+| Great Club/Warhammer | 3 | -1 | 2 | d3+1 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 38s |
+| Halberd | 3 | -1 | 1 | d3+1 | [[Brace](/docs/battles/weapon-traits-and-templates#brace)](/docs/battles/weapon-traits-and-templates#brace), [[Polearm](/docs/battles/weapon-traits-and-templates#polearm)](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 34s |
+| [Heavy](/docs/battles/weapon-traits-and-templates#heavy) Axe | 3 | -2 | 2 | d3+1 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 42s |
+| [Heavy](/docs/battles/weapon-traits-and-templates#heavy)-Flail | 3 | -1 | 2 | d3+1 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy), [Wrap](/docs/battles/weapon-traits-and-templates#wrap) | 38s |
+| Scythe | 3 | - | 1 | d3+1 | Sweep, [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 22s |
+| Spear | 3 | - | 1 | d3 | [Brace](/docs/battles/weapon-traits-and-templates#brace), [Polearm](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 16s |
+| Spectral Claws | 5 | - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)](/docs/battles/weapon-traits-and-templates#natural-weapon), [[Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/battles/weapon-traits-and-templates#poison) | - |
+| Spectral Touch | 3 | - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon), [Poison](/docs/battles/weapon-traits-and-templates#poison) | - |
+| Sword | 3 | - | 1 | d3 | [[Guard](/docs/battles/weapon-traits-and-templates#guard)](/docs/battles/weapon-traits-and-templates#guard), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 18s |
+| Trampling Hooves | 2 | - | 1 | d3 | [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon) | - |
+| Zweihander | 3 | -1 | 2 | d3+1 | [Guard](/docs/battles/weapon-traits-and-templates#guard), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 42s |
 
 ---
 
@@ -128,7 +128,7 @@ You can use any weapon to represent the Ensorcelled Weapon.
 
 | Name | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| Cursed Crossbow | 20" | 1 | -1 | 1 | d6 | Arcane, Rare: 0-5, Reload, Two-handed | 30s |
+| Cursed Crossbow | 20" | 1 | -1 | 1 | d6 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), Rare: 0-5, [[Reload](/docs/battles/weapon-traits-and-templates#reload)](/docs/battles/weapon-traits-and-templates#reload), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 30s |
 
 ---
 
@@ -138,20 +138,20 @@ See the full rules in Chapter 2.
 
 | Trait | Effect |
 | :--- | :--- |
-| **Arcane** | Critical hits on 5+ |
-| **Bludgeon** | Critical hits deal 1 damage when saved |
-| **Brace** | Initiative vs charging fighters |
-| **Guard** | 1 miss can parry a hit |
-| **Natural Weapon** | Cannot parry |
-| **Off-hand** | Can be used off-hand: 1 attack |
-| **Poison** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
-| **Polearm** | Can be equipped with a Held Item, gains Unwieldy |
+| **[Arcane](/docs/battles/weapon-traits-and-templates#arcane)** | Critical hits on 5+ |
+| **[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)** | Critical hits deal 1 damage when saved |
+| **[Brace](/docs/battles/weapon-traits-and-templates#brace)** | Initiative vs charging fighters |
+| **[Guard](/docs/battles/weapon-traits-and-templates#guard)** | 1 miss can parry a hit |
+| **[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)** | Cannot parry |
+| **[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)** | Can be used off-hand: 1 attack |
+| **[Poison](/docs/battles/weapon-traits-and-templates#poison)** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
+| **[Polearm](/docs/battles/weapon-traits-and-templates#polearm)** | Can be equipped with a Held Item, gains [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) |
 | **Rare** | Limited by the number listed |
-| **Reload** | Forgo a Move or Action to reload |
+| **[Reload](/docs/battles/weapon-traits-and-templates#reload)** | Forgo a Move or Action to reload |
 | **Sweep** | Critical hits also deal 1 damage to another enemy fighter within 2" of the attacker |
-| **Two-handed** | 1 per fighter. No off-hand attack |
-| **Unwieldy** | -1 to Attack Rolls |
-| **Wrap** | Cannot parry or be parried |
+| **[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)** | 1 per fighter. No off-hand attack |
+| **[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)** | -1 to Attack Rolls |
+| **[Wrap](/docs/battles/weapon-traits-and-templates#wrap)** | Cannot parry or be parried |
 
 ---
 
@@ -182,7 +182,7 @@ Once per battle, after this fighter has made a casting roll, you can re-roll the
 
 While this fighter is on the battlefield, you can re-roll flee tests.
 
-You can re-roll Willpower tests made by friendly fighters while they are within 12" of this fighter and this fighter is visible to them.
+You can re-roll [Willpower tests](/docs/core-concepts/fighter-scrolls-and-values#willpower) made by friendly fighters while they are within 12" of this fighter and this fighter is visible to them.
 
 ### Twilight Lantern
 *Held Item, 4 silver*

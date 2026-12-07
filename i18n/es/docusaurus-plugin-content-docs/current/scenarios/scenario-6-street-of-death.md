@@ -10,7 +10,7 @@ sidebar_position: 7
 
 ### Emboscador y Defensor
 
-En esta batalla la banda en desventaja es el Emboscador y su oponente es el Defensor.
+En esta batalla la [banda en desventaja](/docs/battles#1-determinar-la-banda-en-desventaja) es el Emboscador y su oponente es el Defensor.
 
 ### El Giro
 
@@ -24,7 +24,7 @@ Los jugadores disponen el campo de batalla con una calle (de 5-6" de ancho) que 
 
 Los jugadores realizan una tirada enfrentada; el ganador elige 1 Líder o Campeón de la banda del Defensor para que sea el Blanco. El Defensor tira entonces un dado y elige esa cantidad de guerreros de su banda para acompañarlo. No puede elegir ningún otro Líder o Campeón.
 
-El Defensor divide entonces a sus guerreros restantes en 2 grupos de batalla.
+El Defensor divide entonces a sus guerreros restantes en 2 [grupos de batalla](/docs/scenarios#grupos-de-batalla).
 
 El Defensor elige 1 extremo de la calle para que sea el borde de huida del campo de batalla.
 
@@ -51,17 +51,17 @@ El otro grupo de batalla comienza en reserva.
 
 Los refuerzos del Emboscador comienzan a llegar a partir del inicio de la 2.ª ronda. Los refuerzos del Defensor comienzan a llegar al inicio de la 3.ª ronda.
 
-Cuando llegan los refuerzos, en lugar de realizar una tirada de refuerzos para cada guerrero, el jugador tira un dado por cada guerrero. Este resultado corresponde a uno de los bordes del campo de batalla (véase el mapa: `6` = borde de huida del campo de batalla, `2-3` = borde izquierdo, `4-5` = borde derecho, `1` = borde opuesto). El guerrero se despliega completamente dentro de 6" en horizontal de ese borde del campo de batalla y a más de 6" de todos los guerreros enemigos.
+Cuando llegan los refuerzos, en lugar de realizar una [tirada de refuerzos](/docs/scenarios#llegada-de-refuerzos) para cada guerrero, el jugador tira un dado por cada guerrero. Este resultado corresponde a uno de los bordes del campo de batalla (véase el mapa: `6` = borde de huida del campo de batalla, `2-3` = borde izquierdo, `4-5` = borde derecho, `1` = borde opuesto). El guerrero se despliega completamente dentro de 6" en horizontal de ese borde del campo de batalla y a más de 6" de todos los guerreros enemigos.
 
 ### Sin salida fácil
 
-En esta batalla, la banda del Defensor no realiza chequeos de huida y no puede huir voluntariamente.
+En esta batalla, la banda del Defensor no realiza [chequeos de huida](/docs/battles#5-chequeo-de-huida) y no puede huir voluntariamente.
 
 ### Ganar la batalla
 
 **Escapar de los emboscadores:** Si el guerrero que es el Blanco termina un movimiento a 1" o menos del borde de huida del campo de batalla, y no está trabado en cuerpo a cuerpo, la batalla termina inmediatamente y gana el Defensor.
 
-Si el guerrero que es el Blanco es puesto fuera de combate, la batalla termina inmediatamente y ganan los Emboscadores.
+Si el guerrero que es el Blanco es puesto [fuera de combate](/docs/core-concepts/fighter-scrolls-and-values#vida-daño-curación-y-malherido), la batalla termina inmediatamente y ganan los Emboscadores.
 
 De lo contrario, la batalla termina si la banda del Emboscador huye; la banda del Defensor gana.
 

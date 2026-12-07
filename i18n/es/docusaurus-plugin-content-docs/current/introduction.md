@@ -35,7 +35,7 @@ La portada del documento indicará su número de versión (empezando por la 1.00
 
 ### Lista de banda
 
-Además de este documento, os convendrá imprimir algunas copias de la Lista de banda (que podéis encontrar como descarga aparte). Es fundamental para anotar en ella los detalles de vuestra banda.
+Además de este documento, os convendrá imprimir algunas copias de la [Lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles) (que podéis encontrar como descarga aparte). Es fundamental para anotar en ella los detalles de vuestra banda.
 
 ### Hoja de referencia rápida
 
@@ -81,11 +81,11 @@ Para jugar a Black Death City, necesitarás lo siguiente:
 - **Un campo de batalla y escenografía:** El juego está diseñado para jugarse en un campo de batalla de 36 pulgadas por 36 pulgadas (3 pies por 3 pies), aunque también funciona en un campo de batalla de 30 pulgadas por 44 pulgadas. Ambos son tamaños estándar utilizados en otros juegos y se puede encontrar una gran variedad de tapetes de juego a la venta.
 
   Black Death City es un lugar de calles retorcidas, ruinas desmoronadas y edificios incendiados. La escenografía de estilo bajomedieval es la que mejor encaja con la temática del juego.
-- **Una Lista de banda.** Cada jugador necesitará una Lista de banda completada que detalle los pormenores de su banda. Puedes encontrar una lista de banda en blanco en las páginas xx-xx.
+- **Una Lista de banda.** Cada jugador necesitará una Lista de banda completada que detalle los pormenores de su banda. Puedes encontrar una lista de banda en blanco.
 - **Una cinta métrica en pulgadas.** Todas las medidas se expresan en pulgadas (indicadas con `"`).
 - **Dados de 6 caras.** Recomendamos una docena para cada jugador.
-- **Un dado de dirección.** Es un dado con flechas en sus caras para indicar una dirección aleatoria al tirarlo. Si no dispones de uno, puedes usar un dado de 12 caras en su lugar (pág. xx).
-- **2 plantillas.** El juego utiliza 2 plantillas: la plantilla de explosión y la plantilla de llamas.
+- **Un dado de dirección.** Es un dado con flechas en sus caras para indicar una dirección aleatoria al tirarlo. Si no dispones de uno, puedes usar un dado de 12 caras en su lugar.
+- **2 plantillas.** El juego utiliza 2 plantillas: la [plantilla de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) y la [plantilla de llamas](/docs/battles/weapon-traits-and-templates#plantilla-de-llamas).
 
   La plantilla de explosión se utiliza para detonaciones explosivas como bombas y para ciertos hechizos arcanos. Es una plantilla circular de 3" de diámetro.
 
@@ -125,7 +125,7 @@ Este capítulo se centra en reclutar tu banda y detalla todas las diferentes opc
 
 ### Capítulo 5 - Campañas
 
-Las batallas que libras se enlazan en una historia continua llamada campaña. En la práctica, esto significa que después de cada batalla ambos jugadores resuelven una serie de pasos llamada secuencia posterior a la batalla. Esta secuencia determina cosas como las heridas que sufren tus guerreros caídos, la experiencia y las nuevas habilidades que obtienen, así como el cálculo de los ingresos que tu banda recibe de sus posesiones en la Ciudad.
+Las batallas que libras se enlazan en una historia continua llamada campaña. En la práctica, esto significa que después de cada batalla ambos jugadores resuelven una serie de pasos llamada [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence). Esta secuencia determina cosas como las heridas que sufren tus guerreros caídos, la experiencia y las nuevas habilidades que obtienen, así como el cálculo de los ingresos que tu banda recibe de sus posesiones en la Ciudad.
 
 ### Capítulo 6 - Referencia
 

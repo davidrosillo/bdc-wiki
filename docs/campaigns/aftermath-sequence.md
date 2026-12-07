@@ -11,7 +11,7 @@ After every battle fought in the campaign, there is a sequence of steps that bot
 4. Explore the City
 5. Collect Income
 6. Downtime
-7. Update your Warband Roster
+7. Update your [Warband Roster](/docs/reference#printable-warband-roster-fighter-cards)
 
 ---
 
@@ -19,7 +19,7 @@ After every battle fought in the campaign, there is a sequence of steps that bot
 
 Every battle in the campaign reveals a new holding in the City and gives the winning warband the chance to take control of it or to seize one of their opponent's holdings instead.
 
-The winner of the battle first rolls on the Holdings table (pg xx). The resulting holding is referred to as the prize holding. Then, they pick 1 of the following options:
+The winner of the battle first rolls on the Holdings table. The resulting holding is referred to as the prize holding. Then, they pick 1 of the following options:
 
 - Seize the Prize
 - Seize Enemy Holding
@@ -43,12 +43,12 @@ If the winner picks this option, their opponent can decide if their warband will
 
 ### Upgrade Stronghold
 
-Once the fate of the prize holding has been determined, if this battle was either warband's 3rd or 8th battle in the campaign, their stronghold gains a level and the commanding player can pick a stronghold upgrade (see pg xx).
+Once the fate of the prize holding has been determined, if this battle was either warband's 3rd or 8th battle in the campaign, their stronghold gains a level and the commanding player can pick a stronghold upgrade.
 
 :::tip[Example Step One]
 The Grey Lanterns are a Guild Mercenaries warband who have defeated the Death Covens warband, the Solemn Hymn, in battle.
 
-In this step, they roll on the Holdings Table to determine the prize holding, rolling a 31, Burnt Down Smithy.
+In this step, they roll on the [Holdings Table](/docs/campaigns/strongholds-and-holdings#holdings-table-d66) to determine the prize holding, rolling a 31, Burnt Down Smithy.
 
 They look over the holdings of the Solemn Hymn to see if they have a better holding to seize.
 
@@ -81,7 +81,7 @@ Many results on the Injury Table are marked as `[Injury]`. These are lasting eff
 
 When a fighter rolls an `[Injury]` result, determine if the injury is temporary or permanent by rolling a dice. On a 1, it is permanent on a 2+ it is temporary.
 
-Fighters will eventually recover from temporary injuries (pg xx).
+Fighters will eventually recover from temporary injuries.
 
 ### Duplicate Injuries
 
@@ -95,7 +95,7 @@ During the campaign, fighters can gain levels of Black Rot.
 
 Black Rot has no immediate effect on a fighter, but once a fighter gains their 4th level of Black Rot, they succumb to the plague and are killed.
 
-Levels of Black Rot can be removed from a fighter through various means, the most common being blood leeching (pg xx).
+Levels of Black Rot can be removed from a fighter through various means, the most common being blood leeching.
 
 #### Immune to Black Rot
 
@@ -161,7 +161,7 @@ Pick a Champion in the warband to assume command. While a Champion is assuming c
 
 #### Leaderless and Championless
 
-If the warband has no Champion to assume command, the warband must recruit a Leader or Champion before it can recruit any other fighter (see pg xx).
+If the warband has no Champion to assume command, the warband must recruit a Leader or Champion before it can recruit any other fighter.
 
 ---
 
@@ -295,9 +295,9 @@ The Grey Lanterns are a Guild Mercenaries warband. They decide to explore the ci
 
 The scouting party is led by the warband's leader, the Witch Hunter, Albrecht von Krähen. It also includes 2 Guild Mercenaries and a Hunting Dog.
 
-The last battle was 'Deadly Encounter' (pg xx) and the twist was 'Battle For the Tower'. As the Grey Lanterns were the victors they have 1 exploration re-roll.
+The last battle was 'Deadly Encounter' and the twist was 'Battle For the Tower'. As the Grey Lanterns were the victors they have 1 exploration re-roll.
 
-As they control a Ruined Tower holding (pg xx), they have a 2nd exploration re-roll.
+As they control a Ruined Tower holding, they have a 2nd exploration re-roll.
 
 Lastly, as the scouting party includes a Hunting Dog they have 1 exploration re-roll of the units dice only.
 
@@ -328,7 +328,7 @@ Pick 1 of the following options:
 
 **Attempt to Sneak Past:** Roll a dice. If the roll is equal to or greater than the number of fighters in the scouting party, you sneak past (see below), otherwise you are detected (see below).
 
-- *Sneak Past:* Roll on the Curiosity table (pg xx).
+- *Sneak Past:* Roll on the Curiosity table.
 - *Detected:* Roll a dice for each fighter in the scouting party. On a 1, make an injury roll for them.
 
 **Turn Back:** The scouting party returns empty handed.
@@ -346,7 +346,7 @@ You have heard rumours of something of value hidden in the City nearby. You enco
 #### 21-36 - A Curious Find
 As you pass through the husk of a burnt-out ruin, a glimmer in the dark catches your eye.
 
-Roll on the Curiosity table (pg xx).
+Roll on the Curiosity table.
 
 #### 41 - Swarm of Rats
 A distant thrum of chittering grows louder by the second. You have little time to react before a swarm of rats pours down the street towards you.
@@ -375,7 +375,7 @@ Pick 1 of the following options:
 | --- | --- |
 | **1-2** | **Rotten Remains:** Each fighter in the scouting party gains 1 level of Black Rot. |
 | **3-5** | **Buried Silver:** You find d6x5 silver. |
-| **6+** | **Grave Offerings:** You find 2d6x5 silver. In addition, roll once on the Curiosity table (pg xx). |
+| **6+** | **Grave Offerings:** You find 2d6x5 silver. In addition, roll once on the Curiosity table. |
 
 **Turn Back:** The scouting party returns empty handed.
 
@@ -394,7 +394,7 @@ Pick 1 of the following options:
 
 **Bathe:** You can remove 1 level of Black Rot from each fighter in the scouting party.
 
-**Harvest:** Roll a dice for each non-Beast fighter in the scouting party. For each 4+, you receive 1 Jar of Canal Leeches (pg xx).
+**Harvest:** Roll a dice for each non-Beast fighter in the scouting party. For each 4+, you receive 1 [Jar of Canal Leeches](/docs/campaigns/curiosities#21-26---jar-of-canal-leeches).
 
 #### 51-52 - The Belfry
 Amidst the rubble and ruins, an old belfry stands in defiance. Scaling this tower will grant an impressive view of the City beyond.
@@ -407,17 +407,17 @@ On a 2+, add their Initiative value to the dice roll to create a climbing score 
 | --- | --- |
 | **6+** | **Gargoyle Eyes:** The many stone gargoyles have silver coins wedged into their eye sockets. An ancient superstition. You receive d6x2 silver. |
 | **8+** | **Vantage Point:** The fighter ascends high enough to get a good look at the City beyond and spies a site of interest yonder. You can make an additional exploration roll for the scouting party. Any further rolls of 'The Belfry' are ignored, the scouting party returns empty handed instead. |
-| **10+** | **The Top:** A small chest resides beneath the bell. It is locked but can be easily opened with brute force. Roll on the Curiosity table (pg xx). |
+| **10+** | **The Top:** A small chest resides beneath the bell. It is locked but can be easily opened with brute force. Roll on the Curiosity table. |
 
 #### 53-54 - A Hidden Stash
 Hidden between the floorboards of a two-storied town house, you discover a stash of valuables left behind by its former occupants.
 
-You find 2d6x5 silver. In addition, roll on the Curiosity table (pg xx).
+You find 2d6x5 silver. In addition, roll on the Curiosity table.
 
 #### 55-56 - Secluded Holding
 Down a twisting side street flanked by ruined towers that cast long shadows, you come across a building that has thus far escaped the ravages of war and plague.
 
-Roll once on the Holdings Table (pg xx). You can take control of that holding.
+Roll once on the Holdings Table. You can take control of that holding.
 
 Re-roll results of Ruined Hovel (11-16) until you get a different result.
 
@@ -445,8 +445,8 @@ Roll a dice on the following table to see what you find:
 | d6 | Hallowed Ground |
 | --- | --- |
 | **1-2** | **Alms Box:** You find 6d6 silver. |
-| **3-5** | **Reliquary:** You find 2d6 silver. In addition, roll on the Curiosity table (pg xx). |
-| **6** | **Saint's Tomb:** You find d6x5 silver. In addition, roll on the Relics table (pg xx). |
+| **3-5** | **Reliquary:** You find 2d6 silver. In addition, roll on the Curiosity table. |
+| **6** | **Saint's Tomb:** You find d6x5 silver. In addition, roll on the Relics table. |
 
 Then, pick 1 of the following options:
 
@@ -472,8 +472,8 @@ Start rolling dice, one at a time, and keep a total of the score. Stop when you 
 | **1** | **Beset By Ghouls:** Roll a dice for each fighter. On a 1-3, make an injury roll for that fighter. On a 4+, that fighter earns 10 experience. |
 | **3** | **Stagnant Water:** Roll a dice for each fighter. On a 1-3, they gain 1 level of Black Rot. |
 | **4-5** | **Dead End:** The scouting party returns empty handed. |
-| **6-9** | **Lesser Tomb:** You find d6x5 silver. In addition, roll on the Curiosity table (pg xx). |
-| **10+** | **Grand Tomb:** You find 2d6x5 silver. In addition, roll on the Relics table (pg xx). |
+| **6-9** | **Lesser Tomb:** You find d6x5 silver. In addition, roll on the Curiosity table. |
+| **10+** | **Grand Tomb:** You find 2d6x5 silver. In addition, roll on the Relics table. |
 
 ---
 
@@ -491,7 +491,7 @@ You do not need to dispatch fighters to collect the income. It is presumed that 
 
 ### Ransacking Holdings
 
-If you control any holdings marked as Ransack, in this step you ransack them. Collect the Ransack income and then replace the holding with a Ruined Hovel (pg xx). Do not collect income from that Ruined Hovel until the following aftermath sequence.
+If you control any holdings marked as Ransack, in this step you ransack them. Collect the Ransack income and then replace the holding with a Ruined Hovel. Do not collect income from that Ruined Hovel until the following aftermath sequence.
 
 ### Claimed Treasure
 
@@ -520,7 +520,7 @@ You can spend silver to recruit new fighters to your warband, following the rule
 
 #### No Leader or Champions
 
-If your warband has no Leader or Champions, the next fighter your warband recruits must be a Leader or Champion. If it is a Leader, it must be a Leader that matches the origin of your warband. If it is a Champion, they assume command (pg xx).
+If your warband has no Leader or Champions, the next fighter your warband recruits must be a Leader or Champion. If it is a Leader, it must be a Leader that matches the origin of your warband. If it is a Champion, they assume command.
 
 #### Less than 5 Henchmen
 
@@ -565,7 +565,7 @@ Each fighter can only be picked once in this step to have their blood leeched.
 
 ### Other Activities
 
-You will find many other activities that can be conducted in this step. For example, Death Covens warbands with the xx stronghold can attempt to raise a zombie in this step (pg xx).
+You will find many other activities that can be conducted in this step. For example, Death Covens warbands with the xx stronghold can attempt to raise a zombie in this step.
 
 ---
 
@@ -579,4 +579,4 @@ The warband rating is the combined silver cost of all the fighters in your warba
 
 When calculating the warband rating, relics are included in the cost of a fighter's wargear, however curiosities are not.
 
-> **Warband Rating = Silver Cost Of All Fighters (And Their Wargear) + Experience**
+> **[Warband Rating](/docs/warbands#step-6---calculate-your-warband-rating) = Silver Cost Of All Fighters (And Their Wargear) + Experience**

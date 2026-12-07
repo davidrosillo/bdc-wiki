@@ -70,14 +70,14 @@ Otherwise, the battle ends when a warband flees, the opposing warband wins.
 | d6 | Plague Hospice |
 | :--- | :--- |
 | 1-3 | **Infested with Rot:** Make a note of each fighter that finishes an activation within this hall. In step 2 of the aftermath sequence, they gain 1 level of Black Rot in addition to any other injuries they might suffer. (A fighter can only gain 1 additional level of Black Rot in this manner.) |
-| 4-5 | **Blackrose Balm:** The searching fighter is now holding treasure. If the searching fighter cannot hold treasure, the commanding player instead places a treasure token inside the hall.<br /><br />This treasure token is not worth any silver. Instead, the player who claims it receives 1 Blackrose Balm (pg xx). |
-| 6 | **Blackrose Candle:** As the 'Blackrose Balm' result (see above), however the player who claims this treasure token receives 1 Blackrose Candle instead (pg xx). |
+| 4-5 | **[Blackrose Balm](/docs/campaigns/curiosities#56---blackrose-balm):** The searching fighter is now holding treasure. If the searching fighter cannot hold treasure, the commanding player instead places a treasure token inside the hall.<br /><br />This treasure token is not worth any silver. Instead, the player who claims it receives 1 Blackrose Balm. |
+| 6 | **Blackrose Candle:** As the 'Blackrose Balm' result (see above), however the player who claims this treasure token receives 1 Blackrose Candle instead. |
 
 ### Alchemist's Estate Table
 
 | d6 | Alchemist's Estate |
 | :--- | :--- |
-| 1 | **Poison Trap:** Each time a fighter finishes an activation within this hall (including the fighter who searched this hall), they must pass a Willpower test else they become poisoned, (see the Poison weapon trait, pg xx). |
+| 1 | **[[Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/battles/weapon-traits-and-templates#poison) Trap:** Each time a fighter finishes an activation within this hall (including the fighter who searched this hall), they must pass a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) else they become poisoned, (see the [Poison](/docs/battles/weapon-traits-and-templates#poison) weapon trait, pg xx). |
 | 2 | **Stripped Hall:** This hall cannot be controlled. |
 | 3-5 | **Mundane Hall:** No effect. |
 | 6 | **Hidden Vault:** At the end of each round, a player that controls this hall scores 1 additional victory mark.<br /><br />In addition, in step 5 of the aftermath sequence, the winner receives 2d6x5 silver.<br /><br />There is only one Hidden Vault. Treat any further rolls of 6 on this table as 3-5 instead. |
@@ -86,8 +86,8 @@ Otherwise, the battle ends when a warband flees, the opposing warband wins.
 
 | d6 | Guild Hall |
 | :--- | :--- |
-| 1 | **Blackpowder Storage Room:** At the end of each round, a player that controls this hall scores 1 additional victory mark.<br /><br />Each time a fighter in this hall makes an attack, or is targeted by an attack, with any of the following Weapon Traits; Blast, Flame, Misfire, after the attack is resolved, test to see if the blackpowder explodes.<br /><br />To do so, roll 2d6. On a 10+ the blackpowder explodes. If it does so, each fighter in the hall suffers d6 damage. The hall can no longer be controlled, and no more tests are made to see if the blackpowder explodes. |
+| 1 | **Blackpowder Storage Room:** At the end of each round, a player that controls this hall scores 1 additional victory mark.<br /><br />Each time a fighter in this hall makes an attack, or is targeted by an attack, with any of the following Weapon Traits; [[Blast](/docs/battles/weapon-traits-and-templates#blast)](/docs/battles/weapon-traits-and-templates#blast), [[Flame](/docs/battles/weapon-traits-and-templates#flame)](/docs/battles/weapon-traits-and-templates#flame), [[Misfire](/docs/battles/weapon-traits-and-templates#misfire)](/docs/battles/weapon-traits-and-templates#misfire), after the attack is resolved, test to see if the blackpowder explodes.<br /><br />To do so, roll 2d6. On a 10+ the blackpowder explodes. If it does so, each fighter in the hall suffers d6 damage. The hall can no longer be controlled, and no more tests are made to see if the blackpowder explodes. |
 | 2 | **Stripped Hall:** This hall cannot be controlled. |
 | 3 | **Mundane Hall:** No effect. |
 | 4-5 | **Treasure Chamber:** The searching fighter is now holding treasure. If the searching fighter cannot hold treasure, the commanding player instead places a treasure token inside the hall. |
-| 6 | **Guildmaster's Office:** At the end of each round, a player that controls this hall scores 1 additional victory mark.<br /><br />In addition, in step 6 of the aftermath sequence, the winner of the battle can make 1 additional roll on the Curiosity table (pg xx).<br /><br />There is only one Guildmaster's Office. Treat any further rolls of 6 on this table as 3 instead. |
+| 6 | **Guildmaster's Office:** At the end of each round, a player that controls this hall scores 1 additional victory mark.<br /><br />In addition, in step 6 of the aftermath sequence, the winner of the battle can make 1 additional roll on the Curiosity table.<br /><br />There is only one Guildmaster's Office. Treat any further rolls of 6 on this table as 3 instead. |

@@ -30,7 +30,7 @@ Esta sección incluye todas las reglas para reclutar una banda de los Aquelarres
 
 ## Orígenes
 
-Antes de contratar a ningún guerrero, elige un origen para tu banda y anótalo en tu lista de banda. Cada origen incluye diferentes reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
+Antes de contratar a ningún guerrero, elige un origen para tu banda y anótalo en tu [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles). Cada origen incluye diferentes reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
 
 ### Aristócratas de la Sangre
 
@@ -74,7 +74,7 @@ Situada en el distrito noble, esta hacienda parece haber sobrevivido intacta a l
 
 **Reglas especiales**
 
-- **Banquete de Sangre:** En el paso 3 de la secuencia posterior a la batalla, elige hasta 3 guerreros **Vampiro** aliados para que se sienten a la mesa. Cada uno de esos guerreros gana d6 de experiencia adicional. Si ganaste la batalla, cada uno de esos guerreros gana 2d6 de experiencia adicional en su lugar.
+- **Banquete de Sangre:** En el paso 3 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), elige hasta 3 guerreros **Vampiro** aliados para que se sienten a la mesa. Cada uno de esos guerreros gana d6 de experiencia adicional. Si ganaste la batalla, cada uno de esos guerreros gana 2d6 de experiencia adicional en su lugar.
 
 ### Salón del Embalsamador
 
@@ -101,7 +101,7 @@ Situados bajo las colinas orientales a las afueras de la Ciudad, estos antiguos 
 
 **Reglas especiales**
 
-- **Ofrenda del Túmulo:** En el paso 6 de la secuencia posterior a la batalla, tira un dado. Con un 6, mortales de la Ciudad han dejado una ofrenda. Tira una vez en la tabla de Curiosidades.
+- **Ofrenda del Túmulo:** En el paso 6 de la secuencia posterior a la batalla, tira un dado. Con un 6, mortales de la Ciudad han dejado una ofrenda. Tira una vez en la [tabla de Curiosidades](/docs/campaigns/curiosities#tabla-de-curiosidades-1d66).
 - **Letargo Inmortal:** Si tu Líder recibe el resultado «Sepultado», no es eliminado de tu banda. En su lugar, se pierde las próximas d3 batallas mientras duerme. Puedes elegir a un Campeón para que asuma el mando hasta que regrese.
 
 ---
@@ -120,7 +120,7 @@ Alrededor de los terrenos de tu bastión crecen enmarañados matorrales en los q
 
 Los huesos de generaciones pasadas se acumulan en esta cámara mórbida, apilados en grandes montones y dispuestos en hornacinas a lo largo de sus muros. No faltan restos con los que dar forma a nuevos siervos esqueléticos.
 
-- **Guardia Esqueleto:** En el paso 6 de la secuencia posterior a la batalla, puedes elegir 1 Guerrero Esqueleto amigo para que se convierta en un Guardia Esqueleto. Tu banda puede tener hasta 3 Guardias Esqueleto en cualquier momento.
+- **[Guardia](/docs/battles/weapon-traits-and-templates#guardia) Esqueleto:** En el paso 6 de la secuencia posterior a la batalla, puedes elegir 1 Guerrero Esqueleto amigo para que se convierta en un Guardia Esqueleto. Tu banda puede tener hasta 3 Guardias Esqueleto en cualquier momento.
 
   Los Guardias Esqueleto tienen el siguiente perfil:
 
@@ -132,19 +132,19 @@ Los huesos de generaciones pasadas se acumulan en esta cámara mórbida, apilado
 
 En lo profundo bajo tu bastión yacen los restos de un guerrero antiguo y poderoso. Exhumas su cripta con la esperanza de hallar una poderosa reliquia en su interior...
 
-- **Tesoro de la Cripta:** Cuando se elige esta mejora, puedes tirar una vez en la tabla de Reliquias.
+- **Tesoro de la Cripta:** Cuando se elige esta mejora, puedes tirar una vez en la [tabla de Reliquias](/docs/campaigns/relics).
 
 ### Envenenador de la Casa
 
 Contratas a un criado con conocimientos sobre diversas toxinas. Al caer cada noche, prepara un frasco fresco de veneno.
 
-- **Trabajo Nocturno:** En el paso seis de la secuencia posterior a la batalla, recibes 1 **Frasco de Veneno**.
+- **Trabajo Nocturno:** En el paso seis de la secuencia posterior a la batalla, recibes 1 **Frasco de [Veneno](/docs/battles/weapon-traits-and-templates#veneno)**.
 
 ### Torre de las Gárgolas
 
 Esta elevada torre es un lugar al que ningún mortal se atrevería a ascender, pues sus almenas albergan una bandada de gárgolas. Desde aquí alzan el vuelo, describiendo círculos en lo alto sobre la Ciudad antes de lanzarse sobre su presa.
 
-- **Sobrevolar los Cielos:** Si una **Gárgola** aliada comienza la batalla en reserva, en lugar de hacer una tirada de refuerzos por ella, puedes declarar que está sobrevolando los cielos. Si lo haces, llega en el paso de Inicio de ronda de la siguiente ronda, antes de que se realice ninguna tirada de refuerzos. Puede desplegarse en cualquier lugar del campo de batalla a más de 9" de todos los guerreros enemigos.
+- **Sobrevolar los Cielos:** Si una **Gárgola** aliada comienza la batalla en reserva, en lugar de hacer una [tirada de refuerzos](/docs/scenarios#llegada-de-refuerzos) por ella, puedes declarar que está sobrevolando los cielos. Si lo haces, llega en el paso de Inicio de ronda de la siguiente ronda, antes de que se realice ninguna tirada de refuerzos. Puede desplegarse en cualquier lugar del campo de batalla a más de 9" de todos los guerreros enemigos.
 
 ### Mausoleo del Nigromante
 

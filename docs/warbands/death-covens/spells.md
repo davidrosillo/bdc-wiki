@@ -18,7 +18,7 @@ Place d3 witchfire tokens by the caster, to a maximum of 3. Once per activation,
 | :---: | :---: |
 | - | d3 |
 
-**Critical Cast [12+]:** Place 3 witchfire tokens by the caster (to a maximum of 3) instead of d3.
+**[Critical Cast](/docs/battles/magic-and-spells#critical-cast) [12+]:** Place 3 witchfire tokens by the caster (to a maximum of 3) instead of d3.
 
 ---
 
@@ -100,7 +100,7 @@ Pick the closest visible enemy fighter within 9" of the casting fighter to be th
 
 *Enchant Spell — Casting Value [7+]*
 
-Pick a friendly fighter within 6" of the caster to be the target, then pick 1 of the target's melee weapons to be cursed until the end of the round. While a weapon is cursed it gains the Arcane and Poison weapon traits.
+Pick a friendly fighter within 6" of the caster to be the target, then pick 1 of the target's melee weapons to be cursed until the end of the round. While a weapon is cursed it gains the [Arcane](/docs/battles/weapon-traits-and-templates#arcane) and [Poison](/docs/battles/weapon-traits-and-templates#poison) weapon traits.
 
 **Critical Cast [10+]:** Increase the range of the spell from 6" to 12".
 
@@ -134,7 +134,7 @@ Pick a friendly Thrall on the battlefield to be the target. Remove them from the
 
 *Hex Spell — Casting Value [8+]*
 
-Place the flame template from the caster. Each fighter in its area is targeted. Each targeted fighter suffers 1 damage. In addition they must pass a Willpower test else they become disorientated until the end of the round. While a fighter is disorientated, subtract 1 from their Attack and Parry rolls.
+Place the flame template from the caster. Each fighter in its area is targeted. Each targeted fighter suffers 1 damage. In addition they must pass a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) else they become disorientated until the end of the round. While a fighter is disorientated, subtract 1 from their Attack and Parry rolls.
 
 **Critical Cast [10+]:** Subtract 1 from the Willpower tests targeted fighters make.
 
@@ -162,5 +162,5 @@ See the full rules in the Core Rules.
 
 | Trait | Reminder |
 | :--- | :--- |
-| **Arcane** | Critical hits on 5+ |
-| **Poison** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
+| **[Arcane](/docs/battles/weapon-traits-and-templates#arcane)** | Critical hits on 5+ |
+| **[Poison](/docs/battles/weapon-traits-and-templates#poison)** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |

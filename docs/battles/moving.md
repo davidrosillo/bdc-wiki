@@ -45,7 +45,7 @@ If it is not possible to finish within 1" of any enemy fighters, they can forgo 
 
 ### Disengage Move
 
-A fighter can make a disengage move while they are engaged in melee. The fighter must first pass an Initiative test. If failed, the disengage move fails; the fighter cannot move but still counts as having made their move. If they have an action available to make, they can still do so.
+A fighter can make a disengage move while they are engaged in melee. The fighter must first pass an [Initiative test](/docs/core-concepts/fighter-scrolls-and-values#initiative). If failed, the disengage move fails; the fighter cannot move but still counts as having made their move. If they have an action available to make, they can still do so.
 
 If passed, the fighter can move up to a maximum distance of 3" in any direction but must finish that move more than 1" from all enemy fighters.
 
@@ -113,7 +113,7 @@ If a fighter suffers impact damage, roll a number of dice equal to the number of
 
 ### Climbing
 
-During a move, if a fighter is touching a ladder or high terrain (pg xx), they can begin to climb.
+During a move, if a fighter is touching a ladder or high terrain, they can begin to climb.
 
 Beasts cannot climb.
 

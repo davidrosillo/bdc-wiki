@@ -24,7 +24,7 @@ Each time another fighter is taken down within 6" of this fighter, this fighter 
 
 ### Ghastly Visage
 
-This fighter causes fear. Enemy fighters that start their activation engaged in melee with a fighter that causes fear must pass a Willpower test. If they fail, their activation immediately ends.
+This fighter causes fear. Enemy fighters that start their activation engaged in melee with a fighter that causes fear must pass a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower). If they fail, their activation immediately ends.
 
 Enemy fighters that also cause fear can ignore this rule.
 

@@ -25,7 +25,7 @@ Esta sección incluye todas las reglas para reclutar una banda del Claustro Corr
 
 ## Orígenes
 
-Antes de contratar guerreros, elige un origen para tu banda y anótalo en tu Lista de banda. Cada origen incluye distintas reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
+Antes de contratar guerreros, elige un origen para tu banda y anótalo en tu [Lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles). Cada origen incluye distintas reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
 
 ### Caballeros Militantes
 
@@ -70,8 +70,8 @@ Antaño abandonado, este torreón desgastado por el tiempo ha sido recuperado po
 
 **Reglas especiales**
 
-- **Entrenamiento marcial:** En el paso 3 de la secuencia posterior a la batalla puedes elegir hasta 3 guerreros Caballero amigos para que participen en el entrenamiento marcial. Cada uno de esos guerreros gana d6 de experiencia adicional.
-- **Registrar la Ciudad:** En el paso 4 de la secuencia posterior a la batalla, si ganaste la batalla, obtienes 1 repetición de tirada de exploración.
+- **Entrenamiento marcial:** En el paso 3 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence) puedes elegir hasta 3 guerreros Caballero amigos para que participen en el entrenamiento marcial. Cada uno de esos guerreros gana d6 de experiencia adicional.
+- **Registrar la Ciudad:** En el paso 4 de la secuencia posterior a la batalla, si ganaste la batalla, obtienes 1 repetición de [tirada de exploración](/docs/campaigns/aftermath-sequence#la-tirada-de-exploración).
 
 ### Scriptorium aislado
 
@@ -81,7 +81,7 @@ A la luz de las velas, el Sumo Hechicero supervisa a una hueste de escribas enca
 
 - **Estudio blasfemo:** En el paso 6 de la secuencia posterior a la batalla, puedes elegir 1 de las siguientes opciones:
   - **Escrutar pergaminos antiguos:** Tira un dado por cada Hechicero de tu banda. Lleva un recuento continuo en tu Lista de banda. Cada vez que el recuento supere un múltiplo de 20, puedes elegir a un Hechicero de tu banda para que gane la experiencia suficiente para recibir su siguiente avance.
-  - **Destilar brebajes:** Tira un dado por cada Hechicero de tu banda. Por cada resultado de 5+, puedes añadir 1 Vial de veneno a tu alijo.
+  - **Destilar brebajes:** Tira un dado por cada Hechicero de tu banda. Por cada resultado de 5+, puedes añadir 1 [Vial de veneno](/docs/campaigns/curiosities#55---vial-de-veneno) a tu alijo.
 
 ### Altar profano
 
@@ -112,7 +112,7 @@ Cada noche, bajo este púlpito curtido por la intemperie, los aquejados por la P
 
 ## Mejoras de bastión
 
-Durante la campaña, las bandas del Claustro Corrompido podrán mejorar su bastión con las siguientes mejoras de bastión:
+Durante la campaña, las bandas del Claustro Corrompido podrán mejorar su bastión con las siguientes [mejoras de bastión](/docs/campaigns/strongholds-and-holdings#mejorar-tu-bastión):
 
 ### Hospicio
 
@@ -137,7 +137,7 @@ En lo profundo del Claustro consagras una cámara a los poderes profanos. Se gra
 Construyes un colosal campanario sobre tu bastión. Cuando tañe su campana, el sonido puede oírse en toda la Ciudad.
 
 - **Doblan las campanas:** Una vez por batalla, cuando actives a tu Líder, puedes declarar que tañe el Campanario. Si lo haces, los guerreros amigos ganan la regla **Inquebrantable** hasta el final de la ronda:
-  - **Inquebrantable:** Este guerrero ignora la regla especial Miedo y cualquier regla que le obligue a dispersarse (por ejemplo, el rasgo de arma Aterrador).
+  - **Inquebrantable:** Este guerrero ignora la regla especial [Miedo](/docs/battles/weapon-traits-and-templates#miedo) y cualquier regla que le obligue a dispersarse (por ejemplo, el rasgo de arma Aterrador).
 
 ### Cuidador de moscas
 

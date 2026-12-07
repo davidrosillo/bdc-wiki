@@ -33,7 +33,7 @@ When measuring between two fighters, use the closest points of the bases of the 
 
 Battles are intended to be fought on a battlefield either 36" by 36" in size (3 foot by 3 foot), or 30" by 44" in size.
 
-The battlefield should be populated with terrain features to create a ruined district of the City. Players work together to create a thematic battlefield. The rules for terrain are detailed on pg xx.
+The battlefield should be populated with terrain features to create a ruined district of the City. Players work together to create a thematic battlefield. The rules for terrain are detailed.
 
 ### The Battlefield vs The Battlefield Floor
 
@@ -49,9 +49,9 @@ Standard six-sided dice are referred to either as a d6 or as dice. If a rule ref
 
 ### Modifiers and Natural Rolls
 
-Dice rolls are often modified in some way. For example, the Unwieldy weapon trait subtracts 1 from attack rolls. This means a roll of a 4 becomes a 3, a roll of a 5 becomes a 4 and so on.
+Dice rolls are often modified in some way. For example, the [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) weapon trait subtracts 1 from attack rolls. This means a roll of a 4 becomes a 3, a roll of a 5 becomes a 4 and so on.
 
-If a rule refers to a **natural roll**, it means the dice roll without considering any modifiers. For example, when making attack rolls (pg xx), natural rolls of 6 are critical hits. This means if the dice rolled shows a 6, it is a critical hit regardless of any modifiers.
+If a rule refers to a **natural roll**, it means the dice roll without considering any modifiers. For example, when making attack rolls, natural rolls of 6 are critical hits. This means if the dice rolled shows a 6, it is a critical hit regardless of any modifiers.
 
 ### d3
 
@@ -77,7 +77,7 @@ Some rules allow you to **re-roll** a dice roll (for example, when making an att
 
 When a rule calls for something to **scatter**, it means it moves in a random direction. When something scatters, determine the direction by rolling the direction dice then move it horizontally the specified amount.
 
-There are additional rules for fighters scattering (pg xx) and blast templates scattering (pg xx).
+There are additional rules for fighters scattering and blast templates scattering.
 
 :::note[Designer's Note]
 Some direction dice have a face marked ‘HIT’. These faces are not used any differently, use the small arrow above HIT to determine the direction.
@@ -102,7 +102,7 @@ Lastly, fighters are visible to themselves, (for example, if a rule stated “Pi
 
 ### Obscured
 
-If some parts of a fighter’s body (head, torso or limbs) are visible, but other parts are hidden from view to the observing fighter, either due to intervening solid terrain or another fighter, that fighter is **obscured** from the observer. Obscured fighters are in cover from ranged attacks (pg xx).
+If some parts of a fighter’s body (head, torso or limbs) are visible, but other parts are hidden from view to the observing fighter, either due to intervening solid terrain or another fighter, that fighter is **obscured** from the observer. Obscured fighters are in cover from ranged attacks.
 
 > *This fighter is visible to the observing fighter, however as part of its body is hidden from view due to the intervening wall, this fighter is obscured to the observing fighter.*
 

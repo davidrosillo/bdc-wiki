@@ -24,7 +24,7 @@ Ciertos objetos tienen la palabra clave **Objeto de alijo**. Los objetos de alij
 
 ### Curiosidades y Valoración de banda
 
-No incluyas el coste de las curiosidades con las que esté equipado un guerrero al calcular la Valoración de banda de tu banda.
+No incluyas el coste de las curiosidades con las que esté equipado un guerrero al calcular la [Valoración de banda](/docs/warbands#paso-6---calcular-la-valoración-de-tu-banda) de tu banda.
 
 :::note[Nota del diseñador]
 Esto difiere de las reliquias, cuyo coste sí se incluye.
@@ -208,7 +208,7 @@ Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este obje
 
 *Una cartera de cuero que contiene vendas de lino limpias, remedios y hierbas secas.*
 
-Puedes usar este objeto después de realizar una tirada de heridas para un guerrero aliado. Repite la tirada de heridas.
+Puedes usar este objeto después de realizar una [tirada de heridas](/docs/campaigns/aftermath-sequence#paso-dos---determinar-heridas) para un guerrero aliado. Repite la tirada de heridas.
 
 ### 54 - Polvo cegador
 *Curiosidad, Objeto, Consumible, 2d6 de plata*
@@ -224,12 +224,12 @@ Mientras este guerrero esté trabado en cuerpo a cuerpo, puede usar este objeto 
 
 Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
 
-**Aplicar veneno [Acción adicional]:** Elige 1 de las armas cuerpo a cuerpo de este guerrero; durante el resto de la batalla tendrá el rasgo de arma Veneno.
+**Aplicar veneno [Acción adicional]:** Elige 1 de las armas cuerpo a cuerpo de este guerrero; durante el resto de la batalla tendrá el rasgo de arma [Veneno](/docs/battles/weapon-traits-and-templates#veneno).
 
 ### 56 - Bálsamo de rosa negra
 *Curiosidad, Objeto de alijo, 3d6 de plata*
 
-Puedes usar este objeto en el paso 6 de la secuencia posterior a la batalla. Elige un guerrero aliado que tenga una herida temporal y tira un dado. Con un 2+, deja de tener esa herida temporal.
+Puedes usar este objeto en el paso 6 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence). Elige un guerrero aliado que tenga una herida temporal y tira un dado. Con un 2+, deja de tener esa herida temporal.
 
 ---
 
@@ -258,24 +258,24 @@ Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este obje
 
 | Alcance | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Llamas | 1 | - | 1d3 | - | Llamas, Miedo |
+| [[Llamas](/docs/battles/weapon-traits-and-templates#llamas)](/docs/battles/weapon-traits-and-templates#llamas) | 1 | - | 1d3 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), [[Miedo](/docs/battles/weapon-traits-and-templates#miedo)](/docs/battles/weapon-traits-and-templates#miedo) |
 
 **Recordatorio de rasgos de arma**
 
 | Rasgo | Efecto |
 | :--- | :--- |
-| Llamas | Plantilla de llamas. Impacta automáticamente |
-| Miedo | Guerreros no trabados superan chequeo de Voluntad o se dispersan 1d6" |
+| [Llamas](/docs/battles/weapon-traits-and-templates#llamas) | Plantilla de llamas. Impacta automáticamente |
+| [Miedo](/docs/battles/weapon-traits-and-templates#miedo) | Guerreros no trabados superan [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o se dispersan 1d6" |
 
 ### 64 - Mapa del tesoro
 *Curiosidad, Objeto de alijo, 2d6×5 de plata*
 
-Puedes usar este objeto al explorar la Ciudad. En lugar de realizar una tirada de exploración, tira en la tabla siguiente:
+Puedes usar este objeto al explorar la Ciudad. En lugar de realizar una [tirada de exploración](/docs/campaigns/aftermath-sequence#la-tirada-de-exploración), tira en la tabla siguiente:
 
 | 1d6 | Mapa del tesoro |
 | :--- | :--- |
 | 1 | **Falsificación:** Tras dar vueltas durante horas, concluyes que este mapa no lleva a ninguna parte. No encuentras nada. |
-| 2+ | **La X marca el lugar:** Recibes 3d6×5 de plata. Además, tira una vez en la tabla de Reliquias. |
+| 2+ | **La X marca el lugar:** Recibes 3d6×5 de plata. Además, tira una vez en la [tabla de Reliquias](/docs/campaigns/relics). |
 
 ### 65 - Bomba enana
 *Curiosidad, Objeto, Consumible, 4d6 de plata*
@@ -286,7 +286,7 @@ Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este obje
 
 | Alcance | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 8" | 1 | -1 | 1d3+1 | - | Explosiva |
+| 8" | 1 | -1 | 1d3+1 | - | [[Explosiva](/docs/battles/weapon-traits-and-templates#explosiva)](/docs/battles/weapon-traits-and-templates#explosiva) |
 
 ### 66 - Balas de plata grabadas
 *Curiosidad, Objeto, Consumible, 1d6 de plata por bala*
@@ -297,11 +297,11 @@ El objeto contiene 3+1d3 balas de plata. Lleva la cuenta de cuántas quedan dura
 
 **Cargar bala de plata [Acción adicional]:** Para el siguiente ataque a distancia que realice este guerrero en esta activación con un arma válida, se aplica lo siguiente:
 - Mejora en 1 el valor de Penetración.
-- Obtiene el rasgo de arma Arcana.
+- Obtiene el rasgo de arma [Arcana](/docs/battles/weapon-traits-and-templates#arcana).
 
 **Recordatorio de rasgos de arma**
 
 | Rasgo | Efecto |
 | :--- | :--- |
-| Arcana | Impactos críticos con 5+ |
-| Explosiva | Plantilla de explosión. El fallo se dispersa 1d6×2" |
+| [Arcana](/docs/battles/weapon-traits-and-templates#arcana) | Impactos críticos con 5+ |
+| [Explosiva](/docs/battles/weapon-traits-and-templates#explosiva) | Plantilla de explosión. El fallo se dispersa 1d6×2" |

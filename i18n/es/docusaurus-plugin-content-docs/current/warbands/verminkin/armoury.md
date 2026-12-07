@@ -191,25 +191,25 @@ Puedes usar cualquier arma para representar el Arma hechizada.
 
 | Nombre | Ataques | Pen. | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| Bastón arcano | 2 | - | 1 | d3 | Arcana, Mano torpe | 10p |
-| Hacha | 3 | -1 | 1 | d3 | Mano torpe | 16p |
-| Garrote / Maza / Martillo | 3 | - | 1 | d3 | Contundente, Mano torpe | 14p |
-| Mole aplastante | 3 | -1 | 2 | d3+1 | Contundente, Arma natural | - |
-| Daga / Daga de puño | 3 | - | 1 | d3 | Mano torpe | 10p |
-| Alabarda hechizada | 3 | -1 | 1 | d3+1 | Arcana, Preparada, Arma de asta, A dos manos | 48p |
-| Arma hechizada | 3 | -1 | 1 | d3 | Arcana | 26p |
-| Mangual | 3 | - | 1 | d3 | Mano torpe, Envolvente | 14p |
-| Alabarda | 3 | -1 | 1 | d3+1 | Preparada, Arma de asta, A dos manos | 34p |
-| Mangual pesado | 3 | -1 | 2 | d3+1 | A dos manos, Aparatosa, Envolvente | 38p |
-| Garra de hierro | 4 | - | 1 | 1 | Mano torpe | 12p |
-| Mordisco infecto | 4 | - | 1 | 1 | Arma natural, Veneno | - |
-| Garra descomunal | 3 | - | 2 | d3+1 | Contundente, Arma natural | - |
-| Hoja envenenada | 3 | -1 | 1 | d3 | Guardia, Mano torpe, Veneno | 25p |
-| Hoja de Rata Mutante | 3 | -1 | 2 | d3+1 | Mano torpe | 36p |
-| Taladro de chispa | 3 | -3 | 1 | d3+1 | Arcana, A dos manos | 62p |
-| Puños potenciados por chispa | 3 | -2 | 2 | d3+1 | Arcana, Contundente, A dos manos | 60p |
-| Lanza | 3 | - | 1 | d3 | Preparada, Arma de asta, A dos manos | 16p |
-| Espada | 3 | - | 1 | d3 | Guardia, Mano torpe | 18p |
+| Bastón arcano | 2 | - | 1 | d3 | [[Arcana](/docs/battles/weapon-traits-and-templates#arcana)](/docs/battles/weapon-traits-and-templates#arcana), [[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
+| Hacha | 3 | -1 | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 16p |
+| Garrote / Maza / Martillo | 3 | - | 1 | d3 | [[Contundente](/docs/battles/weapon-traits-and-templates#contundente)](/docs/battles/weapon-traits-and-templates#contundente), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 14p |
+| Mole aplastante | 3 | -1 | 2 | d3+1 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)](/docs/battles/weapon-traits-and-templates#arma-natural) | - |
+| Daga / Daga de puño | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
+| Alabarda hechizada | 3 | -1 | 1 | d3+1 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [[Preparada](/docs/battles/weapon-traits-and-templates#preparada)](/docs/battles/weapon-traits-and-templates#preparada), [[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)](/docs/battles/weapon-traits-and-templates#arma-de-asta), [[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 48p |
+| Arma hechizada | 3 | -1 | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana) | 26p |
+| Mangual | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)](/docs/battles/weapon-traits-and-templates#envolvente) | 14p |
+| Alabarda | 3 | -1 | 1 | d3+1 | [Preparada](/docs/battles/weapon-traits-and-templates#preparada), [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 34p |
+| Mangual pesado | 3 | -1 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)](/docs/battles/weapon-traits-and-templates#aparatosa), [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | 38p |
+| Garra de hierro | 4 | - | 1 | 1 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 12p |
+| Mordisco infecto | 4 | - | 1 | 1 | [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural), [[Veneno](/docs/battles/weapon-traits-and-templates#veneno)](/docs/battles/weapon-traits-and-templates#veneno) | - |
+| Garra descomunal | 3 | - | 2 | d3+1 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural) | - |
+| Hoja envenenada | 3 | -1 | 1 | d3 | [[Guardia](/docs/battles/weapon-traits-and-templates#guardia)](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | 25p |
+| Hoja de Rata Mutante | 3 | -1 | 2 | d3+1 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 36p |
+| Taladro de chispa | 3 | -3 | 1 | d3+1 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 62p |
+| Puños potenciados por chispa | 3 | -2 | 2 | d3+1 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 60p |
+| Lanza | 3 | - | 1 | d3 | [Preparada](/docs/battles/weapon-traits-and-templates#preparada), [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 16p |
+| Espada | 3 | - | 1 | d3 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 18p |
 
 ### Recordatorios de rasgos de arma (cuerpo a cuerpo)
 
@@ -217,17 +217,17 @@ Consulta las reglas completas en las Reglas básicas.
 
 | Rasgo | Efecto |
 | :--- | :--- |
-| **Arcana** | Impactos críticos con 5+ |
-| **Contundente** | Los impactos críticos infligen 1 de daño aunque se salven |
-| **Preparada** | Iniciativa contra guerreros que cargan |
-| **Guardia** | 1 fallo puede parar un impacto |
-| **Arma natural** | No puede parar |
-| **Mano torpe** | Puede usarse con la mano torpe: 1 ataque |
-| **Veneno** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o si queda 1 de vida |
-| **Arma de asta** | Puede equiparse con un Objeto sostenido, gana Aparatosa |
-| **A dos manos** | 1 por guerrero. Sin ataque con la mano torpe |
-| **Aparatosa** | -1 a las tiradas de ataque |
-| **Envolvente** | No puede parar ni ser parada |
+| **[Arcana](/docs/battles/weapon-traits-and-templates#arcana)** | Impactos críticos con 5+ |
+| **[Contundente](/docs/battles/weapon-traits-and-templates#contundente)** | Los impactos críticos infligen 1 de daño aunque se salven |
+| **[Preparada](/docs/battles/weapon-traits-and-templates#preparada)** | Iniciativa contra guerreros que cargan |
+| **[Guardia](/docs/battles/weapon-traits-and-templates#guardia)** | 1 fallo puede parar un impacto |
+| **[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
+| **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse con la mano torpe: 1 ataque |
+| **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o si queda 1 de vida |
+| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) |
+| **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque con la mano torpe |
+| **[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)** | -1 a las tiradas de ataque |
+| **[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)** | No puede parar ni ser parada |
 
 ---
 
@@ -235,18 +235,18 @@ Consulta las reglas completas en las Reglas básicas.
 
 | Nombre | Alcance | Ataques | Pen. | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| Cañón de arco eléctrico | 18" | 6 | - | 1 | d3 | Arcana, Pesada, Encasquillamiento, Rara 0-1, A dos manos, Descarga | 90p |
-| Pistola de pólvora negra | 12" | 1 | -1 | 2 | d6+1 | Encasquillamiento, Recarga | 18p |
-| Lanzallamas portátil | Llamas | 1 | - | d3+1 | - | Llamas, Un solo uso, Rara 0-2, Miedo | 40p |
-| Ametralladora pesada | 16" | 3 | -1 | 2 | d6+1 | Pesada, Encasquillamiento, Rara 0-1, A dos manos, Descarga | 110p |
-| Rifle largo | 30" | 1 | -2 | 2 | d6+2 | Pesada, Encasquillamiento, A dos manos | 70p |
+| Cañón de arco eléctrico | 18" | 6 | - | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [[Pesada](/docs/battles/weapon-traits-and-templates#pesada)](/docs/battles/weapon-traits-and-templates#pesada), [[Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento)](/docs/battles/weapon-traits-and-templates#encasquillamiento), Rara 0-1, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Descarga](/docs/battles/weapon-traits-and-templates#descarga)](/docs/battles/weapon-traits-and-templates#descarga) | 90p |
+| Pistola de pólvora negra | 12" | 1 | -1 | 2 | d6+1 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [[Recarga](/docs/battles/weapon-traits-and-templates#recarga)](/docs/battles/weapon-traits-and-templates#recarga) | 18p |
+| Lanzallamas portátil | [[Llamas](/docs/battles/weapon-traits-and-templates#llamas)](/docs/battles/weapon-traits-and-templates#llamas) | 1 | - | d3+1 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), Un solo uso, Rara 0-2, [[Miedo](/docs/battles/weapon-traits-and-templates#miedo)](/docs/battles/weapon-traits-and-templates#miedo) | 40p |
+| Ametralladora pesada | 16" | 3 | -1 | 2 | d6+1 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), Rara 0-1, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Descarga](/docs/battles/weapon-traits-and-templates#descarga) | 110p |
+| Rifle largo | 30" | 1 | -2 | 2 | d6+2 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 70p |
 | Bombas orbe | 8" | 1 | - | d3+1 | - | Explosión, Un solo uso, Rara 0-5 | 32p |
-| Lanzador de orbes | 20" | 1 | - | d3+1 | - | Explosión, Encasquillamiento, Rara 0-1, Recarga, A dos manos | 100p |
-| Pistola de repetición | 12" | 1 | -1 | 2 | d6+1 | Encasquillamiento | 30p |
-| Lanzacohetes | 30" | 1 | -1 | d6+1 | - | Explosión, Pesada, Encasquillamiento, Un solo uso, Rara 0-1, A dos manos | 75p |
+| Lanzador de orbes | 20" | 1 | - | d3+1 | - | Explosión, [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), Rara 0-1, [Recarga](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 100p |
+| Pistola de repetición | 12" | 1 | -1 | 2 | d6+1 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento) | 30p |
+| Lanzacohetes | 30" | 1 | -1 | d6+1 | - | Explosión, [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), Un solo uso, Rara 0-1, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 75p |
 | Honda | 16" | 1 | - | 1 | d3 | - | 12p |
-| Estrellas arrojadizas | 8" | 1 | - | 1 | d3 | Veneno | 10p |
-| Estrellas arrojadizas hechizadas | 8" | 1 | - | 1 | d3 | Arcana, Veneno | 20p |
+| Estrellas arrojadizas | 8" | 1 | - | 1 | d3 | [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | 10p |
+| Estrellas arrojadizas hechizadas | 8" | 1 | - | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | 20p |
 
 ### Recordatorios de rasgos de arma (a distancia)
 
@@ -254,18 +254,18 @@ Consulta las reglas completas en las Reglas básicas.
 
 | Rasgo | Efecto |
 | :--- | :--- |
-| **Arcana** | Impactos críticos con 5+ |
+| **[Arcana](/docs/battles/weapon-traits-and-templates#arcana)** | Impactos críticos con 5+ |
 | **Explosión** | Plantilla de explosión. El fallo se desvía d6x2" |
-| **Llamas** | Plantilla de llamas. Impacta automáticamente |
-| **Pesada** | Mover o Atacar |
-| **Encasquillamiento** | Con un 1 natural |
+| **[Llamas](/docs/battles/weapon-traits-and-templates#llamas)** | Plantilla de llamas. Impacta automáticamente |
+| **[Pesada](/docs/battles/weapon-traits-and-templates#pesada)** | Mover o Atacar |
+| **[Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento)** | Con un 1 natural |
 | **Un solo uso** | 1 ataque por batalla |
-| **Veneno** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o si queda 1 de vida |
+| **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o si queda 1 de vida |
 | **Rara** | Limitada al número indicado |
-| **Recarga** | Renuncia a un Movimiento o Acción para recargar |
-| **Miedo** | Los guerreros no trabados deben superar un chequeo de Voluntad o desviarse d6" |
-| **A dos manos** | 1 por guerrero. Sin ataque con la mano torpe |
-| **Descarga** | Múltiples objetivos en un radio de 3" |
+| **[Recarga](/docs/battles/weapon-traits-and-templates#recarga)** | Renuncia a un Movimiento o Acción para recargar |
+| **[Miedo](/docs/battles/weapon-traits-and-templates#miedo)** | Los guerreros no trabados deben superar un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o desviarse d6" |
+| **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque con la mano torpe |
+| **[Descarga](/docs/battles/weapon-traits-and-templates#descarga)** | Múltiples objetivos en un radio de 3" |
 
 ---
 
@@ -303,7 +303,7 @@ Una vez por batalla, mientras este guerrero no esté trabado en combate cuerpo a
 
 Cada vez que esa Rata Gigante se active, tira un dado. Si el resultado es mayor que la longitud de la mecha, la bomba detona. Si el resultado es igual o menor que la longitud de la mecha, la Rata Gigante se activa de forma normal y la longitud de la mecha se reduce en 1 (hasta un mínimo de 1).
 
-Cuando la bomba detona, la plantilla de explosión se centra en la Rata Gigante. Cada otro guerrero dentro de la plantilla recibe el siguiente ataque, y después la Rata Gigante es abatida (no cuenta para los chequeos de huida):
+Cuando la bomba detona, la [plantilla de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) se centra en la Rata Gigante. Cada otro guerrero dentro de la plantilla recibe el siguiente ataque, y después la Rata Gigante es abatida (no cuenta para los [chequeos de huida](/docs/battles#5-chequeo-de-huida)):
 
 | Pen. | Daño |
 | :---: | :---: |

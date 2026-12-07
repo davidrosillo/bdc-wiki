@@ -31,7 +31,7 @@ In this chapter you will find rules for recruiting warbands from five different 
 
 ## Warband Roster
 
-On page xx is a blank warband roster that can be printed and used to keep track of the particulars of your warband across the campaign.
+In the Reference chapter is a blank warband roster that can be printed and used to keep track of the particulars of your warband across the campaign.
 
 ## A Thousand Silver Coins
 
@@ -51,7 +51,7 @@ There are currently 5 factions available to pick from in the Black Death City Pl
 
 ## Step 2 - Pick an Origin
 
-Each faction has four Origins to pick from. The Origin tells the story of how your warband came to be in the City. Most Origins will dictate who the leader of your warband is, and will give you a stronghold. Some also come with additional special rules. Strongholds are detailed in Chapter 5 (pg xx).
+Each faction has four Origins to pick from. The Origin tells the story of how your warband came to be in the City. Most Origins will dictate who the leader of your warband is, and will give you a stronghold. Some also come with additional special rules. Strongholds are detailed in Chapter 5.
 
 ## Step 3 - Recruit Fighters
 
@@ -73,7 +73,7 @@ Certain fighters might have a specific restriction next to their name on their f
 
 ### Starting Experience
 
-Each time a fighter is recruited to your warband, they have an amount of starting experience. This is often a random amount, such as 20+d6. You can find out more about experience on pages xx-xx.
+Each time a fighter is recruited to your warband, they have an amount of starting experience. This is often a random amount, such as 20+d6. You can find out more about experience.
 
 ## Step 4 - Buy Wargear
 
@@ -91,7 +91,7 @@ The warband rating is the combined silver cost of all the fighters in your warba
 
 > **Warband Rating = Silver Cost Of All Fighters (And Their Wargear) + Experience**
 
-You can find the warband roster on pages xx-xx.
+You can find the warband roster.
 
 ---
 
@@ -114,9 +114,9 @@ Once you have given a skill to a fighter, you cannot give another fighter in you
 | Skill | Effect |
 | --- | --- |
 | **Dual-weapon Wielder** | Each time this fighter attacks with an off-hand weapon, they can make 2 attacks with that weapon instead of 1. |
-| **Shooting Drills** | Each time this fighter reloads a weapon, they can make a Willpower test. If they pass, they do not need to forgo a Move or Action, (see Reload weapon trait). |
-| **Great Weapon Master** | This fighter ignores the 'Unwieldy' weapon trait on Melee Weapons. |
-| **Unshakeable** | This fighter ignores the Fear special rule and all rules that would make them scatter (eg. the Scare weapon trait). |
+| **Shooting Drills** | Each time this fighter reloads a weapon, they can make a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower). If they pass, they do not need to forgo a Move or Action, (see [[Reload](/docs/battles/weapon-traits-and-templates#reload)](/docs/battles/weapon-traits-and-templates#reload) weapon trait). |
+| **Great Weapon Master** | This fighter ignores the '[[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)](/docs/battles/weapon-traits-and-templates#unwieldy)' weapon trait on Melee Weapons. |
+| **Unshakeable** | This fighter ignores the Fear special rule and all rules that would make them scatter (eg. the [[Scare](/docs/battles/weapon-traits-and-templates#scare)](/docs/battles/weapon-traits-and-templates#scare) weapon trait). |
 | **Tough Bastard** | Each time this fighter activates while they are bloodied, they can take a Willpower test. If they pass, they heal 1 life point and are no longer bloodied. |
 | **Fast Learner** | In the aftermath sequence of each battle, this fighter earns d6 bonus experience. |
 | **Duellist** | This fighter can parry critical hits with any successful attack. |

@@ -24,7 +24,7 @@ Certain relics are melee weapons or ranged weapons. The entry will detail which 
 
 ### Relics and Warband Rating
 
-Do include the cost of relics a fighter is equipped with when calculating the Warband Rating of your warband.
+Do include the cost of relics a fighter is equipped with when calculating the [Warband Rating](/docs/warbands#step-6---calculate-your-warband-rating) of your warband.
 
 :::note[Designer's Note]
 This differs to curiosities which are not included in the cost.
@@ -55,9 +55,9 @@ This differs to curiosities which are not included in the cost.
 | 46 | Major Relic | Talisman of Protection *(Iron Ward)* |
 | **51-66** | **Relic Weapons** | |
 | 51 | Relic Weapon | Heirloom Duelling Pistol |
-| 52 | Relic Weapon | Poison Quiver & Bow |
+| 52 | Relic Weapon | [[Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/battles/weapon-traits-and-templates#poison) Quiver & Bow |
 | 53 | Relic Weapon | Repeater Crossbow |
-| 54 | Relic Weapon | Poison Needle |
+| 54 | Relic Weapon | [Poison](/docs/battles/weapon-traits-and-templates#poison) Needle |
 | 55 | Relic Weapon | Dwarven Axe |
 | 56 | Relic Weapon | Noble's Rapier |
 | 61 | Relic Weapon | Black Flail |
@@ -179,7 +179,7 @@ Each time this fighter makes a ranged attack or a melee attack, you can re-roll 
 
 Only Wizards and Priests can be equipped with this item.
 
-Once per battle, when this fighter makes an Arcane Action to Cast a Spell, they can use the Golden Newt. If they do so, they are considered to have drawn power.
+Once per battle, when this fighter makes an [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Action to Cast a Spell, they can use the Golden Newt. If they do so, they are considered to have drawn power.
 
 ### 45 - Shield of Thorns
 *Held Item, Relic, 20 silver*
@@ -228,18 +228,18 @@ Any fighter that can be equipped with a ranged weapon (they have access to one o
 
 | Name | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Heirloom Duelling Pistol | 16" | 1 | -1 | 2 | d6+2 | Reload | 30s |
-| Poison Quiver & Bow | 16" | 1 | - | 1 | d6 | Poison, Two-handed | 35s |
-| Repeater Crossbow | 20" | 3 | -1 | 1 | d3+1 | Two-handed, Volley | 40s |
+| Heirloom Duelling Pistol | 16" | 1 | -1 | 2 | d6+2 | [[Reload](/docs/battles/weapon-traits-and-templates#reload)](/docs/battles/weapon-traits-and-templates#reload) | 30s |
+| [Poison](/docs/battles/weapon-traits-and-templates#poison) Quiver & Bow | 16" | 1 | - | 1 | d6 | [Poison](/docs/battles/weapon-traits-and-templates#poison), [[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)](/docs/battles/weapon-traits-and-templates#two-handed) | 35s |
+| Repeater Crossbow | 20" | 3 | -1 | 1 | d3+1 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [[Volley](/docs/battles/weapon-traits-and-templates#volley)](/docs/battles/weapon-traits-and-templates#volley) | 40s |
 
 **Weapon Trait Reminders**
 
 | Trait | Effect |
 | :--- | :--- |
-| Poison | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
-| Reload | Forgo a Move or Action to reload |
-| Two-handed | 1 per fighter. No off-hand attack |
-| Volley | Multiple targets within 3" |
+| [Poison](/docs/battles/weapon-traits-and-templates#poison) | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
+| [Reload](/docs/battles/weapon-traits-and-templates#reload) | Forgo a Move or Action to reload |
+| [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 1 per fighter. No off-hand attack |
+| [Volley](/docs/battles/weapon-traits-and-templates#volley) | Multiple targets within 3" |
 
 ---
 
@@ -291,26 +291,26 @@ Any Leader or Champion can be equipped with a Halberd of the City.
 
 | Name | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Black Flail | 3 | -1 | 2 | d3+2 | Bludgeon, Two-handed, Unwieldy, Wrap | 45s |
-| Dwarven Axe | 3 | -2 | 1 | d3+1 | Off-hand | 30s |
-| Halberd of the City | 3 | -1 | 1 | d3+1 | Brace, Guard, Polearm, Two-handed | 50s |
-| Headsman's Axe | 3 | -2 | 2 | d6+2 | Two-handed, Unwieldy | 60s |
-| Noble's Rapier | 4 | -1 | 1 | d3 | Guard, Off-hand | 40s |
-| Poison Needle | 3 | -1 | 1 | d3 | Off-hand, Poison | 25s |
+| Black Flail | 3 | -1 | 2 | d3+2 | [[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)](/docs/battles/weapon-traits-and-templates#bludgeon), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)](/docs/battles/weapon-traits-and-templates#unwieldy), [[Wrap](/docs/battles/weapon-traits-and-templates#wrap)](/docs/battles/weapon-traits-and-templates#wrap) | 45s |
+| Dwarven Axe | 3 | -2 | 1 | d3+1 | [[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)](/docs/battles/weapon-traits-and-templates#off-hand) | 30s |
+| Halberd of the City | 3 | -1 | 1 | d3+1 | [[Brace](/docs/battles/weapon-traits-and-templates#brace)](/docs/battles/weapon-traits-and-templates#brace), [[Guard](/docs/battles/weapon-traits-and-templates#guard)](/docs/battles/weapon-traits-and-templates#guard), [[Polearm](/docs/battles/weapon-traits-and-templates#polearm)](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 50s |
+| Headsman's Axe | 3 | -2 | 2 | d6+2 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 60s |
+| Noble's Rapier | 4 | -1 | 1 | d3 | [Guard](/docs/battles/weapon-traits-and-templates#guard), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 40s |
+| [Poison](/docs/battles/weapon-traits-and-templates#poison) Needle | 3 | -1 | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand), [Poison](/docs/battles/weapon-traits-and-templates#poison) | 25s |
 
 **Weapon Trait Reminders**
 
 | Trait | Effect |
 | :--- | :--- |
-| Bludgeon | Critical hits deal 1 damage when saved |
-| Brace | Initiative vs charging fighters |
-| Guard | 1 miss can parry a hit |
-| Off-hand | Can be used off-hand: 1 attack |
-| Poison | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
-| Polearm | Can be equipped with a held item, gains Unwieldy |
-| Two-handed | 1 per fighter. No off-hand attack |
-| Unwieldy | -1 to attack rolls |
-| Wrap | Cannot parry or be parried |
+| [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon) | Critical hits deal 1 damage when saved |
+| [Brace](/docs/battles/weapon-traits-and-templates#brace) | Initiative vs charging fighters |
+| [Guard](/docs/battles/weapon-traits-and-templates#guard) | 1 miss can parry a hit |
+| [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | Can be used off-hand: 1 attack |
+| [Poison](/docs/battles/weapon-traits-and-templates#poison) | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
+| [Polearm](/docs/battles/weapon-traits-and-templates#polearm) | Can be equipped with a held item, gains [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) |
+| [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 1 per fighter. No off-hand attack |
+| [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | -1 to attack rolls |
+| [Wrap](/docs/battles/weapon-traits-and-templates#wrap) | Cannot parry or be parried |
 
 ---
 
@@ -326,7 +326,7 @@ Every Legendary Blade is different. A Legendary Blade begins with the profile sh
 
 | Name | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Legendary Blade | 3 | -1 | 2 | d3+1 | Arcane | 80s |
+| Legendary Blade | 3 | -1 | 2 | d3+1 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane) | 80s |
 
 #### The Properties of the Blade
 
@@ -346,24 +346,24 @@ For example, if you rolled a 3 and then a 1 on the 'Blades of the Saints' table,
 
 | Trait | Effect |
 | :--- | :--- |
-| Arcane | Critical hits on 5+ |
-| Bludgeon | Critical hits deal 1 damage when saved |
-| Brace | Initiative vs charging fighters |
-| Guard | 1 miss can parry a hit |
-| Natural Weapon | Cannot parry |
-| Off-hand | Can be used off-hand: 1 attack |
-| Poison | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
-| Two-handed | 1 per fighter. No off-hand attack |
-| Unwieldy | -1 to attack rolls |
-| Wrap | Cannot parry or be parried |
+| [Arcane](/docs/battles/weapon-traits-and-templates#arcane) | Critical hits on 5+ |
+| [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon) | Critical hits deal 1 damage when saved |
+| [Brace](/docs/battles/weapon-traits-and-templates#brace) | Initiative vs charging fighters |
+| [Guard](/docs/battles/weapon-traits-and-templates#guard) | 1 miss can parry a hit |
+| [[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)](/docs/battles/weapon-traits-and-templates#natural-weapon) | Cannot parry |
+| [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | Can be used off-hand: 1 attack |
+| [Poison](/docs/battles/weapon-traits-and-templates#poison) | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
+| [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 1 per fighter. No off-hand attack |
+| [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | -1 to attack rolls |
+| [Wrap](/docs/battles/weapon-traits-and-templates#wrap) | Cannot parry or be parried |
 
 #### Blades of the Saints
 
 | d6 | Name: Prefix | 1st Property | Name: Suffix | 2nd Property |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | The Hallowed | It has the Guard weapon trait. | Defender | It has the Brace weapon trait. |
-| 2 | The Quicksilver | Increase the Attacks value to 4 | Smiter | It has the Bludgeon weapon trait. |
-| 3 | The Argent | Increase the Rend value by 1 | Greatblade | - It has the Two-handed and Unwieldy weapon traits.<br/>- Increase the Damage and Critical Damage values by 1. |
+| 1 | The Hallowed | It has the [Guard](/docs/battles/weapon-traits-and-templates#guard) weapon trait. | Defender | It has the [Brace](/docs/battles/weapon-traits-and-templates#brace) weapon trait. |
+| 2 | The Quicksilver | Increase the Attacks value to 4 | Smiter | It has the [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon) weapon trait. |
+| 3 | The Argent | Increase the Rend value by 1 | Greatblade | - It has the [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) and [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) weapon traits.<br/>- Increase the Damage and Critical Damage values by 1. |
 | 4 | The Righteous | Increase the Critical Damage value by 1. | Exorcism | **Special rule:** Exorcism: You can re-roll attack rolls of a natural 1 for attacks made with this weapon that target an Undead. |
 | 5 | The Pious | **Special rule:** Pious: A fighter cannot be poisoned while they are equipped with this weapon. | Demonsbane | **Special rule:** Demonsbane: You can re-roll attack rolls of a natural 1 for attacks made with this weapon that target a Demon. |
 | 6 | The Saint-blessed | **Special rule:** Saint-blessed: Each time a fighter equipped with this weapon activates, they can heal 1 life. | Martyr | **Special rule:** Martyr: If a fighter equipped with this weapon is taken down during a melee attack action, they are not taken down until the action ends and can continue to make attacks and parry. |
@@ -372,9 +372,9 @@ For example, if you rolled a 3 and then a 1 on the 'Blades of the Saints' table,
 
 | d6 | Name: Prefix | 1st Property | Name: Suffix | 2nd Property |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | The Spectral | It has the Wrap weapon trait. | Mace | It has the Bludgeon weapon trait. |
-| 2 | The Accursed | It has the Poison weapon trait. | Reaper | Increase the Attacks value to 4. |
-| 3 | The Unholy | Increase the Rend value by 1 | Greatblade | - It has the Two-handed and Unwieldy weapon traits.<br/>- Increase the Damage and Critical Damage values by 1. |
+| 1 | The Spectral | It has the [Wrap](/docs/battles/weapon-traits-and-templates#wrap) weapon trait. | Mace | It has the [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon) weapon trait. |
+| 2 | The Accursed | It has the [Poison](/docs/battles/weapon-traits-and-templates#poison) weapon trait. | Reaper | Increase the Attacks value to 4. |
+| 3 | The Unholy | Increase the Rend value by 1 | Greatblade | - It has the [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) and [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) weapon traits.<br/>- Increase the Damage and Critical Damage values by 1. |
 | 4 | The Frenzied | **Special rule:** Frenzied: Add 3 to charge rolls for fighters equipped with this weapon. | Blasphemy | Increase the Critical Damage value by 1. |
 | 5 | The Shrouded | **Special rule:** Shrouded: Subtract 1 from melee attack rolls that target a fighter equipped with this weapon. | Witchslayer | **Special rule:** Witchslayer: You can re-roll attack rolls of a natural 1 for attacks that target a Wizard or Priest. |
 | 6 | The Plaguewrought | **Special rule:** Plaguewrought: When making injury rolls for a fighter taken down with this weapon, they gain 1 level of Black Rot in addition to the injury roll. | Soul-drinker | **Special rule:** Soul-drinker: Each time an attack made with this weapon scores a critical hit, the fighter equipped with this weapon heals 1 life. |

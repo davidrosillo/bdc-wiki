@@ -15,15 +15,15 @@ To determine the scenario, roll on the table below:
 
 | 2d6 | Scenario |
 | :--- | :--- |
-| 2-3 | [Scenario VIII: Burn the Witch](./scenario-8-burn-the-witch.md) (pg xx) |
-| 4 | [Scenario VI: Street of Death](./scenario-6-street-of-death.md) (pg xx) |
-| 5 | [Scenario IV: The Chapel](./scenario-4-the-chapel.md) (pg xx) |
-| 6 | [Scenario II: Glimmers in the Dark](./scenario-2-glimmers-in-the-dark.md) (pg xx) |
-| 7 | [Scenario I: A Deadly Encounter](./scenario-1-deadly-encounter.md) (pg xx) |
-| 8 | [Scenario III: No Quarter](./scenario-3-no-quarter.md) (pg xx) |
-| 9 | [Scenario V: The Find](./scenario-5-the-find.md) (pg xx) |
-| 10 | [Scenario VII: Ruined Halls](./scenario-7-ruined-halls.md) (pg xx) |
-| 11-12 | [Scenario IX: Rumours of Relics](./scenario-9-rumours-of-relics.md) (pg xx) |
+| 2-3 | [Scenario VIII: Burn the Witch](./scenario-8-burn-the-witch.md) |
+| 4 | [Scenario VI: Street of Death](./scenario-6-street-of-death.md) |
+| 5 | [Scenario IV: The Chapel](./scenario-4-the-chapel.md) |
+| 6 | [Scenario II: Glimmers in the Dark](./scenario-2-glimmers-in-the-dark.md) |
+| 7 | [Scenario I: A Deadly Encounter](./scenario-1-deadly-encounter.md) |
+| 8 | [Scenario III: No Quarter](./scenario-3-no-quarter.md) |
+| 9 | [Scenario V: The Find](./scenario-5-the-find.md) |
+| 10 | [Scenario VII: Ruined Halls](./scenario-7-ruined-halls.md) |
+| 11-12 | [Scenario IX: Rumours of Relics](./scenario-9-rumours-of-relics.md) |
 
 ## Battle Groups
 
@@ -53,7 +53,7 @@ In some scenarios treasure is placed on the battlefield. Treasure is represented
 
 ### Picking up Treasure
 
-While a fighter is making a Normal Move, they can pick up treasure while they are within ½" of it. Doing so reduces the maximum distance they can move in that Normal Move by 1" (if they have less than 1" of their move remaining, they cannot pick up the treasure).
+While a fighter is making a [Normal Move](/docs/battles/moving#normal-move), they can pick up treasure while they are within ½" of it. Doing so reduces the maximum distance they can move in that Normal Move by 1" (if they have less than 1" of their move remaining, they cannot pick up the treasure).
 
 When a fighter picks up treasure, remove the treasure token from the battlefield. That fighter is now holding the treasure.
 

@@ -20,13 +20,13 @@ While this fighter is the defending fighter and the attacking fighter has not ch
 
 ### Unholy Strength
 
-This fighter's melee weapons gain the Bludgeon weapon trait.
+This fighter's melee weapons gain the [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon) weapon trait.
 
 ### Supernatural Healing
 
 This fighter cannot suffer permanent injuries. If they suffer an injury it is always temporary.
 
-In addition, if this fighter is killed, you can immediately make a Willpower test for them. If passed, they are not killed but miss the next d3 battles as they slumber. If they are your Leader, pick a Champion in your warband to assume command in their absence.
+In addition, if this fighter is killed, you can immediately make a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) for them. If passed, they are not killed but miss the next d3 battles as they slumber. If they are your Leader, pick a Champion in your warband to assume command in their absence.
 
 ### Leech Blood
 
@@ -72,7 +72,7 @@ When this fighter is taken down while engaged in melee, pick 1 fighter it is eng
 
 This skill can only be picked for a Champion.
 
-If an enemy fighter finishes a Charge Move engaged in melee with a friendly Leader, and this fighter is not engaged, this fighter can make a Charge Move. This fighter must finish that Charge Move engaged in melee with that enemy fighter. If it does so, the enemy fighter must target this fighter with any melee attack actions it makes this activation.
+If an enemy fighter finishes a [Charge Move](/docs/battles/moving#charge-move) engaged in melee with a friendly Leader, and this fighter is not engaged, this fighter can make a Charge Move. This fighter must finish that Charge Move engaged in melee with that enemy fighter. If it does so, the enemy fighter must target this fighter with any melee attack actions it makes this activation.
 
 ---
 

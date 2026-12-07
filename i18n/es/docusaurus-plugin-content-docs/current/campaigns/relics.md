@@ -24,7 +24,7 @@ Ciertas reliquias son armas cuerpo a cuerpo o armas a distancia. Su entrada deta
 
 ### Reliquias y Valoración de banda
 
-Sí debes incluir el coste de las reliquias con las que esté equipado un guerrero al calcular la Valoración de banda de tu banda.
+Sí debes incluir el coste de las reliquias con las que esté equipado un guerrero al calcular la [Valoración de banda](/docs/warbands#paso-6---calcular-la-valoración-de-tu-banda) de tu banda.
 
 :::note[Nota del diseñador]
 Esto difiere de las curiosidades, cuyo coste no se incluye.
@@ -81,14 +81,14 @@ Al final de la activación de este guerrero, si no lleva ningún tesoro y está 
 
 *Aunque nunca equivaldrá al rescate de un noble, cada atardecer aparece un puñado de monedas de plata en el interior de esta modesta bolsa.*
 
-En el paso 3 de la secuencia posterior a la batalla, si este guerrero participó en la batalla, su banda gana 2d6 de plata adicionales.
+En el paso 3 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), si este guerrero participó en la batalla, su banda gana 2d6 de plata adicionales.
 
 ### 15-16 - Reloj de bolsillo Von Zikmund
 *Objeto, Reliquia, 20 de plata*
 
 *Este reloj finamente labrado lleva la marca del taller Von Zikmund, antaño célebre en toda la Ciudad y más allá.*
 
-Puedes repetir las tiradas de refuerzos realizadas para este guerrero.
+Puedes repetir las [tiradas de refuerzos](/docs/scenarios#llegada-de-refuerzos) realizadas para este guerrero.
 
 ### 21-22 - Anillo de rosas
 *Objeto, Reliquia, 25 de plata*
@@ -102,7 +102,7 @@ Este guerrero no puede quedar envenenado. Además, en el paso 7 de cada secuenci
 
 *Cuando se hace rodar este extraño ojo de porcelana por el suelo, su mirada se posa sobre su próximo destino, o eso dicen.*
 
-Este objeto otorga 1 repetición de exploración (solo el dado de las decenas) si este guerrero forma parte de la partida de exploración.
+Este objeto otorga 1 [repetición de exploración](/docs/campaigns/aftermath-sequence#la-tirada-de-exploración) (solo el dado de las decenas) si este guerrero forma parte de la partida de exploración.
 
 Si el dado repetido saca un 1, el objeto se hace añicos.
 
@@ -188,7 +188,7 @@ Una vez por batalla, cuando este guerrero realice una Acción arcana para lanzar
 
 Mejora en 1 el valor de Armadura de este guerrero, hasta un máximo de 2+ (por ejemplo, 6+ pasa a ser 5+).
 
-Además, cada vez que este guerrero obtenga un 6 natural en una tirada de armadura contra un ataque cuerpo a cuerpo, el guerrero atacante sufre 1 de daño.
+Además, cada vez que este guerrero obtenga un 6 natural en una [tirada de armadura](/docs/battles/combat-and-actions#1-realizar-una-tirada-de-armadura) contra un ataque cuerpo a cuerpo, el guerrero atacante sufre 1 de daño.
 
 ### 46 - Custodia de hierro
 *Objeto, Reliquia, 50 de plata*
@@ -228,18 +228,18 @@ Cualquier guerrero que pueda equiparse con un arma a distancia (que tenga acceso
 
 | Nombre | Alcance | Ataques | Pen. | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Pistola de duelo heredada | 16" | 1 | -1 | 2 | 1d6+2 | Recarga | 30p |
-| Carcaj envenenado y arco | 16" | 1 | - | 1 | 1d6 | Veneno, A dos manos | 35p |
-| Ballesta de repetición | 20" | 3 | -1 | 1 | 1d3+1 | A dos manos, Descarga | 40p |
+| Pistola de duelo heredada | 16" | 1 | -1 | 2 | 1d6+2 | [[Recarga](/docs/battles/weapon-traits-and-templates#recarga)](/docs/battles/weapon-traits-and-templates#recarga) | 30p |
+| Carcaj envenenado y arco | 16" | 1 | - | 1 | 1d6 | [[Veneno](/docs/battles/weapon-traits-and-templates#veneno)](/docs/battles/weapon-traits-and-templates#veneno), [[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 35p |
+| Ballesta de repetición | 20" | 3 | -1 | 1 | 1d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Descarga](/docs/battles/weapon-traits-and-templates#descarga)](/docs/battles/weapon-traits-and-templates#descarga) | 40p |
 
 **Recordatorio de rasgos de arma**
 
 | Rasgo | Efecto |
 | :--- | :--- |
-| Veneno | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Hasta ser curado o quedar con 1 de Vida |
-| Recarga | Renuncia a un movimiento o acción para recargar |
-| A dos manos | 1 por guerrero. Sin ataque con mano torpe |
-| Descarga | Múltiples objetivos a 3" o menos |
+| [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Hasta ser curado o quedar con 1 de Vida |
+| [Recarga](/docs/battles/weapon-traits-and-templates#recarga) | Renuncia a un movimiento o acción para recargar |
+| [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 1 por guerrero. Sin ataque con mano torpe |
+| [Descarga](/docs/battles/weapon-traits-and-templates#descarga) | Múltiples objetivos a 3" o menos |
 
 ---
 
@@ -283,7 +283,7 @@ Cualquier Líder o Campeón puede equiparse con un Hacha de verdugo.
 #### 63 - Alabarda de la Ciudad
 *Arma cuerpo a cuerpo, Reliquia, 50 de plata*
 
-*Inscrita con la insignia de la Ciudad, esta arma de asta fue empuñada antaño por un oficial de la Guardia de la Ciudad, encargado de mantener el orden en sus calles.*
+*Inscrita con la insignia de la Ciudad, esta arma de asta fue empuñada antaño por un oficial de la [Guardia](/docs/battles/weapon-traits-and-templates#guardia) de la Ciudad, encargado de mantener el orden en sus calles.*
 
 Cualquier Líder o Campeón puede equiparse con una Alabarda de la Ciudad.
 
@@ -291,26 +291,26 @@ Cualquier Líder o Campeón puede equiparse con una Alabarda de la Ciudad.
 
 | Nombre | Ataques | Pen. | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Mayal negro | 3 | -1 | 2 | 1d3+2 | Contundente, A dos manos, Aparatosa, Envolvente | 45p |
-| Hacha enana | 3 | -2 | 1 | 1d3+1 | Mano torpe | 30p |
-| Alabarda de la Ciudad | 3 | -1 | 1 | 1d3+1 | Preparada, Guardia, Arma de asta, A dos manos | 50p |
-| Hacha de verdugo | 3 | -2 | 2 | 1d6+2 | A dos manos, Aparatosa | 60p |
-| Estoque de noble | 4 | -1 | 1 | 1d3 | Guardia, Mano torpe | 40p |
-| Aguja envenenada | 3 | -1 | 1 | 1d3 | Mano torpe, Veneno | 25p |
+| Mayal negro | 3 | -1 | 2 | 1d3+2 | [[Contundente](/docs/battles/weapon-traits-and-templates#contundente)](/docs/battles/weapon-traits-and-templates#contundente), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)](/docs/battles/weapon-traits-and-templates#aparatosa), [[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)](/docs/battles/weapon-traits-and-templates#envolvente) | 45p |
+| Hacha enana | 3 | -2 | 1 | 1d3+1 | [[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)](/docs/battles/weapon-traits-and-templates#mano-torpe) | 30p |
+| Alabarda de la Ciudad | 3 | -1 | 1 | 1d3+1 | [[Preparada](/docs/battles/weapon-traits-and-templates#preparada)](/docs/battles/weapon-traits-and-templates#preparada), [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 50p |
+| Hacha de verdugo | 3 | -2 | 2 | 1d6+2 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 60p |
+| Estoque de noble | 4 | -1 | 1 | 1d3 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 40p |
+| Aguja envenenada | 3 | -1 | 1 | 1d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | 25p |
 
 **Recordatorio de rasgos de arma**
 
 | Rasgo | Efecto |
 | :--- | :--- |
-| Contundente | Los impactos críticos causan 1 de daño aunque se salven |
-| Preparada | Iniciativa contra guerreros que cargan |
-| Guardia | 1 fallo puede parar un impacto |
-| Mano torpe | Puede usarse en mano torpe: 1 ataque |
-| Veneno | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Hasta ser curado o quedar con 1 de Vida |
-| Arma de asta | Puede equiparse con un objeto empuñado, gana Aparatosa |
-| A dos manos | 1 por guerrero. Sin ataque con mano torpe |
-| Aparatosa | -1 a las tiradas de ataque |
-| Envolvente | No puede parar ni ser parada |
+| [Contundente](/docs/battles/weapon-traits-and-templates#contundente) | Los impactos críticos causan 1 de daño aunque se salven |
+| [Preparada](/docs/battles/weapon-traits-and-templates#preparada) | Iniciativa contra guerreros que cargan |
+| [Guardia](/docs/battles/weapon-traits-and-templates#guardia) | 1 fallo puede parar un impacto |
+| [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | Puede usarse en mano torpe: 1 ataque |
+| [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Hasta ser curado o quedar con 1 de Vida |
+| [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta) | Puede equiparse con un objeto empuñado, gana [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) |
+| [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 1 por guerrero. Sin ataque con mano torpe |
+| [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | -1 a las tiradas de ataque |
+| [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | No puede parar ni ser parada |
 
 ---
 
@@ -326,7 +326,7 @@ Cada Hoja legendaria es diferente. Una Hoja legendaria comienza con el perfil mo
 
 | Nombre | Ataques | Pen. | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Hoja legendaria | 3 | -1 | 2 | 1d3+1 | Arcana | 80p |
+| Hoja legendaria | 3 | -1 | 2 | 1d3+1 | [[Arcana](/docs/battles/weapon-traits-and-templates#arcana)](/docs/battles/weapon-traits-and-templates#arcana) | 80p |
 
 #### Las propiedades de la hoja
 
@@ -346,24 +346,24 @@ Por ejemplo, si sacas un 3 y luego un 1 en la tabla «Hojas de los Santos», la 
 
 | Rasgo | Efecto |
 | :--- | :--- |
-| Arcana | Impactos críticos con 5+ |
-| Contundente | Los impactos críticos causan 1 de daño aunque se salven |
-| Preparada | Iniciativa contra guerreros que cargan |
-| Guardia | 1 fallo puede parar un impacto |
-| Arma natural | No puede parar |
-| Mano torpe | Puede usarse en mano torpe: 1 ataque |
-| Veneno | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Hasta ser curado o quedar con 1 de Vida |
-| A dos manos | 1 por guerrero. Sin ataque con mano torpe |
-| Aparatosa | -1 a las tiradas de ataque |
-| Envolvente | No puede parar ni ser parada |
+| [Arcana](/docs/battles/weapon-traits-and-templates#arcana) | Impactos críticos con 5+ |
+| [Contundente](/docs/battles/weapon-traits-and-templates#contundente) | Los impactos críticos causan 1 de daño aunque se salven |
+| [Preparada](/docs/battles/weapon-traits-and-templates#preparada) | Iniciativa contra guerreros que cargan |
+| [Guardia](/docs/battles/weapon-traits-and-templates#guardia) | 1 fallo puede parar un impacto |
+| [[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)](/docs/battles/weapon-traits-and-templates#arma-natural) | No puede parar |
+| [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | Puede usarse en mano torpe: 1 ataque |
+| [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Hasta ser curado o quedar con 1 de Vida |
+| [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 1 por guerrero. Sin ataque con mano torpe |
+| [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | -1 a las tiradas de ataque |
+| [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | No puede parar ni ser parada |
 
 #### Hojas de los Santos
 
 | 1d6 | Nombre: Prefijo | 1.ª propiedad | Nombre: Sufijo | 2.ª propiedad |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | La Consagrada | Tiene el rasgo de arma Guardia. | Defensora | Tiene el rasgo de arma Preparada. |
-| 2 | La Argentada (Azogue) | Aumenta el valor de Ataques a 4. | Castigadora | Tiene el rasgo de arma Contundente. |
-| 3 | La Argéntea | Mejora en 1 el valor de Penetración. | Gran Hoja | - Tiene los rasgos de arma A dos manos y Aparatosa.<br/>- Aumenta en 1 los valores de Daño y Daño crítico. |
+| 1 | La Consagrada | Tiene el rasgo de arma [Guardia](/docs/battles/weapon-traits-and-templates#guardia). | Defensora | Tiene el rasgo de arma [Preparada](/docs/battles/weapon-traits-and-templates#preparada). |
+| 2 | La Argentada (Azogue) | Aumenta el valor de Ataques a 4. | Castigadora | Tiene el rasgo de arma [Contundente](/docs/battles/weapon-traits-and-templates#contundente). |
+| 3 | La Argéntea | Mejora en 1 el valor de Penetración. | Gran Hoja | - Tiene los rasgos de arma [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) y [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa).<br/>- Aumenta en 1 los valores de Daño y Daño crítico. |
 | 4 | La Justa | Aumenta en 1 el valor de Daño crítico. | del Exorcismo | **Regla especial:** Exorcismo: Puedes repetir las tiradas de ataque de 1 natural en ataques cuyo objetivo sea un No muerto. |
 | 5 | La Piadosa | **Regla especial:** Piadosa: Un guerrero no puede quedar envenenado mientras esté equipado con esta arma. | Azote de Demonios | **Regla especial:** Azote de Demonios: Puedes repetir las tiradas de ataque de 1 natural en ataques cuyo objetivo sea un Demonio. |
 | 6 | La Bendita por los Santos | **Regla especial:** Bendita por los Santos: Cada vez que un guerrero equipado con esta arma se active, puede curar 1 de Vida. | del Mártir | **Regla especial:** Mártir: Si un guerrero equipado con esta arma es abatido durante una acción de ataque cuerpo a cuerpo, no es abatido hasta que termine la acción y puede seguir realizando ataques y paradas. |
@@ -372,9 +372,9 @@ Por ejemplo, si sacas un 3 y luego un 1 en la tabla «Hojas de los Santos», la 
 
 | 1d6 | Nombre: Prefijo | 1.ª propiedad | Nombre: Sufijo | 2.ª propiedad |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | La Espectral | Tiene el rasgo de arma Envolvente. | Maza | Tiene el rasgo de arma Contundente. |
-| 2 | La Maldita | Tiene el rasgo de arma Veneno. | Segadora | Aumenta el valor de Ataques a 4. |
-| 3 | La Impía | Mejora en 1 el valor de Penetración. | Gran Hoja | - Tiene los rasgos de arma A dos manos y Aparatosa.<br/>- Aumenta en 1 los valores de Daño y Daño crítico. |
+| 1 | La Espectral | Tiene el rasgo de arma [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente). | Maza | Tiene el rasgo de arma [Contundente](/docs/battles/weapon-traits-and-templates#contundente). |
+| 2 | La Maldita | Tiene el rasgo de arma [Veneno](/docs/battles/weapon-traits-and-templates#veneno). | Segadora | Aumenta el valor de Ataques a 4. |
+| 3 | La Impía | Mejora en 1 el valor de Penetración. | Gran Hoja | - Tiene los rasgos de arma [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) y [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa).<br/>- Aumenta en 1 los valores de Daño y Daño crítico. |
 | 4 | La Frenética | **Regla especial:** Frenética: Suma 3 a las tiradas de carga de los guerreros equipados con esta arma. | Blasfemia | Aumenta en 1 el valor de Daño crítico. |
 | 5 | La Velada | **Regla especial:** Velada: Resta 1 a las tiradas de ataque cuerpo a cuerpo cuyo objetivo sea un guerrero equipado con esta arma. | Matabrujas | **Regla especial:** Matabrujas: Puedes repetir las tiradas de ataque de 1 natural en ataques cuyo objetivo sea un Hechicero o Sacerdote. |
-| 6 | La Forjada en Plaga | **Regla especial:** Forjada en Plaga: Al realizar tiradas de heridas para un guerrero abatido con esta arma, gana 1 nivel de Putrefacción Negra además de la tirada de heridas. | Bebedora de Almas | **Regla especial:** Bebedora de Almas: Cada vez que un ataque realizado con esta arma logre un impacto crítico, el guerrero equipado con esta arma cura 1 de Vida. |
+| 6 | La Forjada en Plaga | **Regla especial:** Forjada en Plaga: Al realizar [tiradas de heridas](/docs/campaigns/aftermath-sequence#paso-dos---determinar-heridas) para un guerrero abatido con esta arma, gana 1 nivel de Putrefacción Negra además de la tirada de heridas. | Bebedora de Almas | **Regla especial:** Bebedora de Almas: Cada vez que un ataque realizado con esta arma logre un impacto crítico, el guerrero equipado con esta arma cura 1 de Vida. |

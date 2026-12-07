@@ -20,7 +20,7 @@ sidebar_position: 2
 | Spear | 16s |
 | Sword | 18s |
 | Great Club | 38s |
-| Heavy Axe | 42s |
+| [[Heavy](/docs/battles/weapon-traits-and-templates#heavy)](/docs/battles/weapon-traits-and-templates#heavy) Axe | 42s |
 
 **Items**
 
@@ -59,7 +59,7 @@ sidebar_position: 2
 
 | Weapon | Cost |
 | :--- | :--- |
-| Arcane Staff | 10s |
+| [[Arcane](/docs/battles/weapon-traits-and-templates#arcane)](/docs/battles/weapon-traits-and-templates#arcane) Staff | 10s |
 | Ensorcelled Weapon | 26s |
 | Sword | 18s |
 
@@ -90,22 +90,22 @@ You can use any weapon to represent the Ensorcelled Weapon.
 
 | Name | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| Arcane Staff | 2 | - | 1 | d3 | Arcane, Off-hand | 10s |
-| Axe | 3 | -1 | 1 | d3 | Off-hand | 16s |
-| Club/Mace/Hammer | 3 | - | 1 | d3 | Bludgeon, Off-hand | 14s |
-| Dagger | 3 | - | 1 | d3 | Off-hand | 10s |
-| Demonic Rot Blade | 3 | -1 | 1 | d3 | Arcane, Guard, Poison | 45s |
-| Demonic Rot Maw | 3 | -1 | 2 | d3+1 | Arcane, Bludgeon, Natural Weapon, Poison | - |
-| Demonic Rot Strike | 3 | -1 | 1 | d3 | Arcane, Natural Weapon, Poison | - |
-| Ensorcelled Weapon | 3 | -1 | 1 | d3 | Arcane | 26s |
-| Flail | 3 | - | 1 | d3 | Off-hand, Wrap | 14s |
-| Great Demonic Rot Blade | 3 | -2 | 3 | d3+2 | Arcane, Bludgeon, Poison, Two-handed, Unwieldy | 70s |
-| Great Club | 3 | -1 | 2 | d3+1 | Bludgeon, Two-handed, Unwieldy | 38s |
-| Halberd | 3 | -1 | 1 | d3+1 | Brace, Polearm, Two-handed | 34s |
-| Heavy Axe | 3 | -2 | 2 | d3+1 | Two-handed, Unwieldy | 42s |
-| Proboscis | 3 | - | 1 | 1 | Natural Weapon, Poison | - |
-| Spear | 3 | - | 1 | d3 | Brace, Polearm, Two-handed | 16s |
-| Sword | 3 | - | 1 | d3 | Guard, Off-hand | 18s |
+| [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Staff | 2 | - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
+| Axe | 3 | -1 | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 16s |
+| Club/Mace/Hammer | 3 | - | 1 | d3 | [[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)](/docs/battles/weapon-traits-and-templates#bludgeon), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 14s |
+| Dagger | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
+| Demonic Rot Blade | 3 | -1 | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [[Guard](/docs/battles/weapon-traits-and-templates#guard)](/docs/battles/weapon-traits-and-templates#guard), [[Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/battles/weapon-traits-and-templates#poison) | 45s |
+| Demonic Rot Maw | 3 | -1 | 2 | d3+1 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)](/docs/battles/weapon-traits-and-templates#natural-weapon), [Poison](/docs/battles/weapon-traits-and-templates#poison) | - |
+| Demonic Rot Strike | 3 | -1 | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon), [Poison](/docs/battles/weapon-traits-and-templates#poison) | - |
+| Ensorcelled Weapon | 3 | -1 | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane) | 26s |
+| Flail | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand), [[Wrap](/docs/battles/weapon-traits-and-templates#wrap)](/docs/battles/weapon-traits-and-templates#wrap) | 14s |
+| Great Demonic Rot Blade | 3 | -2 | 3 | d3+2 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Poison](/docs/battles/weapon-traits-and-templates#poison), [[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)](/docs/battles/weapon-traits-and-templates#two-handed), [[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)](/docs/battles/weapon-traits-and-templates#unwieldy) | 70s |
+| Great Club | 3 | -1 | 2 | d3+1 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 38s |
+| Halberd | 3 | -1 | 1 | d3+1 | [[Brace](/docs/battles/weapon-traits-and-templates#brace)](/docs/battles/weapon-traits-and-templates#brace), [[Polearm](/docs/battles/weapon-traits-and-templates#polearm)](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 34s |
+| [Heavy](/docs/battles/weapon-traits-and-templates#heavy) Axe | 3 | -2 | 2 | d3+1 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 42s |
+| Proboscis | 3 | - | 1 | 1 | [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon), [Poison](/docs/battles/weapon-traits-and-templates#poison) | - |
+| Spear | 3 | - | 1 | d3 | [Brace](/docs/battles/weapon-traits-and-templates#brace), [Polearm](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 16s |
+| Sword | 3 | - | 1 | d3 | [Guard](/docs/battles/weapon-traits-and-templates#guard), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 18s |
 
 ---
 
@@ -114,7 +114,7 @@ You can use any weapon to represent the Ensorcelled Weapon.
 | Name | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | Sling | 16" | 1 | - | 1 | d3 | - | 12s |
-| Blowpipe | 12" | 1 | - | 1 | d3 | Poison | 16s |
+| Blowpipe | 12" | 1 | - | 1 | d3 | [Poison](/docs/battles/weapon-traits-and-templates#poison) | 16s |
 
 ---
 
@@ -124,18 +124,18 @@ See the full rules in the Core Rules.
 
 | Trait | Effect |
 | :--- | :--- |
-| **Arcane** | Critical hits on 5+ |
-| **Bludgeon** | Critical hits deal 1 damage when saved |
-| **Brace** | Initiative vs charging fighters |
-| **Guard** | 1 miss can parry a hit |
-| **Heavy** | Move or Attack |
-| **Natural Weapon** | Cannot parry |
-| **Off-hand** | Can be used off-hand: 1 attack |
-| **Poison** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
-| **Polearm** | Can be equipped with a Held Item, gains Unwieldy |
-| **Two-handed** | 1 per fighter. No off-hand attack |
-| **Unwieldy** | -1 to Attack Rolls |
-| **Wrap** | Cannot parry or be parried |
+| **[Arcane](/docs/battles/weapon-traits-and-templates#arcane)** | Critical hits on 5+ |
+| **[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)** | Critical hits deal 1 damage when saved |
+| **[Brace](/docs/battles/weapon-traits-and-templates#brace)** | Initiative vs charging fighters |
+| **[Guard](/docs/battles/weapon-traits-and-templates#guard)** | 1 miss can parry a hit |
+| **[Heavy](/docs/battles/weapon-traits-and-templates#heavy)** | Move or Attack |
+| **[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)** | Cannot parry |
+| **[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)** | Can be used off-hand: 1 attack |
+| **[Poison](/docs/battles/weapon-traits-and-templates#poison)** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
+| **[Polearm](/docs/battles/weapon-traits-and-templates#polearm)** | Can be equipped with a Held Item, gains [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) |
+| **[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)** | 1 per fighter. No off-hand attack |
+| **[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)** | -1 to Attack Rolls |
+| **[Wrap](/docs/battles/weapon-traits-and-templates#wrap)** | Cannot parry or be parried |
 
 ---
 
@@ -157,7 +157,7 @@ Roll a dice each time a fighter equipped with this armour is targeted by a spell
 
 Held Item, Rare: 0-1, 40 silver
 
-**[Action]** This fighter can use this item as an action. The fighter takes a Willpower test. If they pass, pick a spell from a spell lore they know to be prepared.
+**[Action]** This fighter can use this item as an action. The fighter takes a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower). If they pass, pick a spell from a spell lore they know to be prepared.
 
 ### Cloister Icon
 
@@ -175,7 +175,7 @@ Each time this fighter makes a melee attack, they can make 1 additional attack w
 
 | Rend | Damage | Critical Damage | Weapon Traits |
 | :---: | :---: | :---: | :--- |
-| - | 1 | d3 | Arcane, Natural Weapon, Poison |
+| - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon), [Poison](/docs/battles/weapon-traits-and-templates#poison) |
 
 :::note Designer’s Note
 This item is designed for miniatures that feature other small demonic creatures on the same base. The demonic familiar is not considered a separate fighter for any rules.

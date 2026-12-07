@@ -17,9 +17,9 @@ title: Guild Mercenaries
 
 This section includes all the rules for recruiting a Guild Mercenaries warband:
 
-- **Origins**
-- **Strongholds**
-- **Stronghold Upgrades**
+- [**Origins**](#origins)
+- [**Strongholds**](#strongholds)
+- **[Stronghold Upgrades](/docs/campaigns/strongholds-and-holdings#upgrading-your-stronghold)**
 - **Guild Mercenaries Fighters List**
 - **[The Guild Armoury](./armoury)**
 - **[Guild Mercenaries Spell Lores](./spells)**
@@ -64,7 +64,7 @@ Led by a High Wizard of the Guild, this expedition to the City has been funded a
 
 ## Strongholds
 
-Every Guild Mercenaries warband controls one of the following strongholds during the campaign. The stronghold is determined by the origin picked for the warband. You can find out more about strongholds in Chapter 5 on page xx.
+Every Guild Mercenaries warband controls one of the following strongholds during the campaign. The stronghold is determined by the origin picked for the warband. You can find out more about strongholds in Chapter 5.
 
 ### Guild Barracks
 
@@ -90,8 +90,8 @@ Every Guild Mercenaries warband controls one of the following strongholds during
 
 **Special Rules:**
 
-- **Atonement for Sin:** If your warband lost the battle, in step 3 of the Aftermath sequence, make a Willpower test for each Witch Hunter and Priest in your warband. If they pass, they earn 5 bonus experience.
-- **Holy Relics:** Keep a tally of how many enemy Undead and Demon Champions and Leaders are taken down in battle against your warband. Each time the tally reaches a multiple of 10, the Witch Hunters' Guild rewards you with a holy relic, you can roll once on the Relic table (pg xx).
+- **Atonement for Sin:** If your warband lost the battle, in step 3 of the Aftermath sequence, make a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) for each Witch Hunter and Priest in your warband. If they pass, they earn 5 bonus experience.
+- **Holy Relics:** Keep a tally of how many enemy Undead and Demon Champions and Leaders are taken down in battle against your warband. Each time the tally reaches a multiple of 10, the Witch Hunters' Guild rewards you with a holy relic, you can roll once on the Relic table.
 
 ### Hidden Library
 
@@ -100,13 +100,13 @@ Every Guild Mercenaries warband controls one of the following strongholds during
 **Special Rules:**
 
 - **Sorcerous Study:** Each battle, before you determine prepared spells, you can pick 1 friendly Wizard in your warband. Instead of randomly determining the spell they have prepared from a Spell Lore, you can pick.
-- **Master the Arcane:** Each battle, keep a tally of how many spells each friendly Wizard critically casts. In step 3 of the aftermath sequence, each friendly Wizard earns 5 bonus experience for each spell they critically cast in the battle.
+- **Master the [Arcane](/docs/battles/weapon-traits-and-templates#arcane):** Each battle, keep a tally of how many spells each friendly Wizard critically casts. In step 3 of the aftermath sequence, each friendly Wizard earns 5 bonus experience for each spell they critically cast in the battle.
 
 ---
 
 ## Stronghold Upgrades
 
-During the campaign, Guild Mercenaries warbands will be able to upgrade their stronghold with the following stronghold upgrades. You can find out more about stronghold upgrades on page xx:
+During the campaign, Guild Mercenaries warbands will be able to upgrade their stronghold with the following stronghold upgrades. You can find out more about stronghold upgrades:
 
 ### Prayer Room
 
@@ -118,7 +118,7 @@ During the campaign, Guild Mercenaries warbands will be able to upgrade their st
 
 *Fitted with shelves of dried herbs, glass bottles and curious preparations, this room serves an apothecary who you employ to prepare potions and remedies.*
 
-- **The Apothecary's Potion:** In step 6 of the aftermath sequence, you receive 1 Healing Tonic (pg xx).
+- **The Apothecary's Potion:** In step 6 of the aftermath sequence, you receive 1 Healing Tonic.
 
 ### Kennels
 
@@ -142,7 +142,7 @@ During the campaign, Guild Mercenaries warbands will be able to upgrade their st
 
 *You employ an armourer to keep the warband's equipment in good condition. A small forge is built at the rear of the stronghold, and day and night you hear the ringing of their hammer.*
 
-- **Heavy Infantry:** Up to 3 Henchmen in your warband can be equipped with Full-plate Armour.
+- **[Heavy](/docs/battles/weapon-traits-and-templates#heavy) Infantry:** Up to 3 Henchmen in your warband can be equipped with Full-plate Armour.
   In addition, keep an armourer tally on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to the tally. Then, if the tally is 10 or more, you can add a set of Full-plate armour to your stash and reset the tally to zero.
 
 ---

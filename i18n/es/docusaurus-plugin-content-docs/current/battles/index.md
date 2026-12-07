@@ -22,7 +22,7 @@ Para preparar una batalla, sigue esta secuencia:
 
 ### 1. Determinar la banda en desventaja
 
-Cada banda tiene una valoración de banda (pág. xx); en cada batalla, la banda con menor valoración de banda es la banda en desventaja. Durante la batalla, la banda en desventaja puede recibir ciertas bonificaciones que le den ventaja frente a sus rivales para ayudar a equilibrar las probabilidades.
+Cada banda tiene una [valoración de banda](/docs/warbands#paso-6---calcular-la-valoración-de-tu-banda); en cada batalla, la banda con menor valoración de banda es la banda en desventaja. Durante la batalla, la banda en desventaja puede recibir ciertas bonificaciones que le den ventaja frente a sus rivales para ayudar a equilibrar las probabilidades.
 
 En el improbable caso de que dos bandas tengan valoraciones de banda idénticas, los jugadores realizan una tirada de desempate y el ganador es la banda en desventaja para esa batalla.
 
@@ -30,9 +30,9 @@ En el improbable caso de que dos bandas tengan valoraciones de banda idénticas,
 
 Cada batalla se libra según un escenario. El escenario establece la narrativa de la batalla, dicta los giros o reglas especiales en juego y, lo más importante, lo que cada banda debe hacer para ganar la batalla.
 
-Los jugadores tiran en la tabla de escenarios (pág. xx) para determinar el escenario utilizado en la batalla.
+Los jugadores tiran en la [tabla de escenarios](/docs/scenarios#determinar-el-escenario) para determinar el escenario utilizado en la batalla.
 
-Los escenarios se detallan en el Capítulo 3 (pág. xx).
+Los escenarios se detallan en el Capítulo 3.
 
 ### 3. Seguir los pasos «Antes de la batalla» del escenario
 
@@ -40,7 +40,7 @@ El escenario detallará cómo se despliega el campo de batalla y todo lo que deb
 
 ### 4. Determinar los hechizos preparados
 
-Si alguna de las bandas incluye lanzadores de conjuros (Hechiceros o Sacerdotes), ahora se determinan los hechizos que tienen preparados (véase pág. xx).
+Si alguna de las bandas incluye lanzadores de conjuros (Hechiceros o Sacerdotes), ahora se determinan los hechizos que tienen preparados.
 
 ### 5. Resolver cualquier otra regla de «Antes de la batalla»
 
@@ -64,7 +64,7 @@ Una vez que comienza la batalla, se libra en una serie de rondas hasta que termi
 | **2. Paso de inicio de ronda** | Ciertas reglas pueden activarse en este paso; de lo contrario, se omite. |
 | **3. Activación de guerreros** | Los jugadores se alternan activando guerreros de su banda hasta que todos los guerreros hayan sido activados. |
 | **4. Paso de fin de ronda** | Después de que todos los guerreros hayan sido activados, pueden activarse reglas al final de la ronda. |
-| **5. Chequeo de huida** | Las bandas con 5 o más guerreros malheridos o abatidos deben realizar un chequeo de huida (si ambas bandas cumplen la condición, la banda en desventaja tira primero). |
+| **5. Chequeo de huida** | Las bandas con 5 o más guerreros [malheridos](/docs/core-concepts/fighter-scrolls-and-values#malherido) o abatidos deben realizar un chequeo de huida (si ambas bandas cumplen la condición, la banda en desventaja tira primero). |
 
 ### 1. Tirada de prioridad
 
@@ -119,9 +119,9 @@ Hay distintos tipos de movimientos y acciones, detallados a continuación.
 | Movimientos | Acciones |
 | :--- | :--- |
 | Movimiento normal | Acción de ataque cuerpo a cuerpo |
-| Movimiento de carrera | Acción de ataque a distancia |
-| Movimiento de carga | Acción de ocultarse |
-| Movimiento de retirada | Acción arcana |
+| [Movimiento de carrera](/docs/battles/moving#movimiento-de-carrera) | Acción de ataque a distancia |
+| [Movimiento de carga](/docs/battles/moving#movimiento-de-carga) | Acción de ocultarse |
+| [Movimiento de retirada](/docs/battles/moving#movimiento-de-retirada) | Acción arcana |
 
 ### Activaciones de impulso
 

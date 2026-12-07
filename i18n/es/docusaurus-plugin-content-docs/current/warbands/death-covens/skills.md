@@ -21,13 +21,13 @@ Mientras este guerrero sea el guerrero defensor y el guerrero atacante no haya c
 
 ### Fuerza Impía
 
-Las armas cuerpo a cuerpo de este guerrero ganan el rasgo de arma Contundente.
+Las armas cuerpo a cuerpo de este guerrero ganan el rasgo de arma [Contundente](/docs/battles/weapon-traits-and-templates#contundente).
 
 ### Curación Sobrenatural
 
 Este guerrero no puede sufrir lesiones permanentes. Si sufre una lesión, siempre es temporal.
 
-Además, si este guerrero resulta muerto, puedes realizar inmediatamente un chequeo de Voluntad por él. Si lo supera, no muere, sino que se pierde las próximas d3 batallas mientras duerme. Si es tu Líder, elige a un Campeón de tu banda para que asuma el mando en su ausencia.
+Además, si este guerrero resulta muerto, puedes realizar inmediatamente un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) por él. Si lo supera, no muere, sino que se pierde las próximas d3 batallas mientras duerme. Si es tu Líder, elige a un Campeón de tu banda para que asuma el mando en su ausencia.
 
 ### Drenar Sangre
 
@@ -73,7 +73,7 @@ Cuando este guerrero sea abatido mientras está trabado en cuerpo a cuerpo, elig
 
 Esta habilidad solo puede elegirse para un Campeón.
 
-Si un guerrero enemigo finaliza un Movimiento de carga trabado en cuerpo a cuerpo con un Líder aliado y este guerrero no está trabado, este guerrero puede realizar un Movimiento de carga. Este guerrero debe finalizar ese Movimiento de carga trabado en cuerpo a cuerpo con ese guerrero enemigo. Si lo hace, el guerrero enemigo debe tomar como objetivo a este guerrero con cualquier acción de ataque cuerpo a cuerpo que realice durante esta activación.
+Si un guerrero enemigo finaliza un [Movimiento de carga](/docs/battles/moving#movimiento-de-carga) trabado en cuerpo a cuerpo con un Líder aliado y este guerrero no está trabado, este guerrero puede realizar un Movimiento de carga. Este guerrero debe finalizar ese Movimiento de carga trabado en cuerpo a cuerpo con ese guerrero enemigo. Si lo hace, el guerrero enemigo debe tomar como objetivo a este guerrero con cualquier acción de ataque cuerpo a cuerpo que realice durante esta activación.
 
 ---
 

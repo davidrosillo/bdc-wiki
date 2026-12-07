@@ -18,7 +18,7 @@ title: Guild Armoury
 | Dagger | 10s |
 | Flail | 14s |
 | Halberd | 34s |
-| Heavy Axe | 42s |
+| [[Heavy](/docs/battles/weapon-traits-and-templates#heavy)](/docs/battles/weapon-traits-and-templates#heavy) Axe | 42s |
 | Spear | 16s |
 | Sword | 18s |
 | Warhammer | 38s |
@@ -61,7 +61,7 @@ title: Guild Armoury
 | Arbalest | 90s |
 | Flamethrower | 70s |
 | Fire Bombs | 34s |
-| Volley Rifle | 75s |
+| [[Volley](/docs/battles/weapon-traits-and-templates#volley)](/docs/battles/weapon-traits-and-templates#volley) Rifle | 75s |
 
 **Items:**
 
@@ -77,7 +77,7 @@ title: Guild Armoury
 
 | Weapon | Cost |
 | --- | --- |
-| Brace of Pistols | 30s |
+| [[Brace](/docs/battles/weapon-traits-and-templates#brace)](/docs/battles/weapon-traits-and-templates#brace) of Pistols | 30s |
 | Long Rifle | 70s |
 | Repeater Pistol | 30s |
 
@@ -128,7 +128,7 @@ title: Guild Armoury
 
 | Weapon | Cost |
 | --- | --- |
-| Arcane Staff | 10s |
+| [[Arcane](/docs/battles/weapon-traits-and-templates#arcane)](/docs/battles/weapon-traits-and-templates#arcane) Staff | 10s |
 | Club/Mace/Hammer | 14s |
 | Warhammer | 38s |
 
@@ -169,7 +169,7 @@ title: Guild Armoury
 
 | Weapon | Cost |
 | --- | --- |
-| Arcane Staff | 10s |
+| [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Staff | 10s |
 | Ensorcelled Weapon | 26s |
 | Sword | 18s |
 | Shield | 10s |
@@ -196,23 +196,23 @@ You can use any weapon to represent the Ensorcelled Weapon.
 
 | Name | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | --- | --- | --- | --- | --- | --- | --- |
-| Arcane Staff | 2 | - | 1 | d3 | Arcane, Off-hand | 10s |
-| Axe | 3 | -1 | 1 | d3 | Off-hand | 16s |
-| Club/Mace/Hammer | 3 | - | 1 | d3 | Bludgeon, Off-hand | 14s |
-| Dagger | 3 | - | 1 | d3 | Off-hand | 10s |
-| Ensorcelled Weapon | 3 | -1 | 1 | d3 | Arcane | 26s |
-| Flail | 3 | - | 1 | d3 | Off-hand, Wrap | 14s |
-| Halberd | 3 | -1 | 1 | d3+1 | Brace, Polearm, Two-handed | 34s |
-| Heavy Axe | 3 | -2 | 2 | d3+1 | Two-handed, Unwieldy | 42s |
-| Noble's Rapier | 4 | -1 | 1 | d3 | Guard, Off-hand | - |
-| Ogre Blade | 3 | -1 | 2 | d3+1 | Off-hand | 36s |
-| Ogre Great Weapon | 3 | -2 | 3 | d3+2 | Two-handed | 50s |
-| Ogre Mace | 3 | -1 | 2 | d3+1 | Bludgeon, Off-hand | 38s |
-| Spear | 3 | - | 1 | d3 | Brace, Polearm, Two-handed | 16s |
-| Sword | 3 | - | 1 | d3 | Guard, Off-hand | 18s |
-| Vicious Bite | 3 | - | 1 | d3 | Natural Weapon | - |
-| Warhammer | 3 | -1 | 2 | d3+1 | Bludgeon, Two-handed, Unwieldy | 38s |
-| Zweihander | 3 | -1 | 2 | d3+1 | Guard, Two-handed, Unwieldy | 42s |
+| [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Staff | 2 | - | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane), [[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
+| Axe | 3 | -1 | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 16s |
+| Club/Mace/Hammer | 3 | - | 1 | d3 | [[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)](/docs/battles/weapon-traits-and-templates#bludgeon), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 14s |
+| Dagger | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 10s |
+| Ensorcelled Weapon | 3 | -1 | 1 | d3 | [Arcane](/docs/battles/weapon-traits-and-templates#arcane) | 26s |
+| Flail | 3 | - | 1 | d3 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand), [[Wrap](/docs/battles/weapon-traits-and-templates#wrap)](/docs/battles/weapon-traits-and-templates#wrap) | 14s |
+| Halberd | 3 | -1 | 1 | d3+1 | [Brace](/docs/battles/weapon-traits-and-templates#brace), [[Polearm](/docs/battles/weapon-traits-and-templates#polearm)](/docs/battles/weapon-traits-and-templates#polearm), [[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)](/docs/battles/weapon-traits-and-templates#two-handed) | 34s |
+| [Heavy](/docs/battles/weapon-traits-and-templates#heavy) Axe | 3 | -2 | 2 | d3+1 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)](/docs/battles/weapon-traits-and-templates#unwieldy) | 42s |
+| Noble's Rapier | 4 | -1 | 1 | d3 | [[Guard](/docs/battles/weapon-traits-and-templates#guard)](/docs/battles/weapon-traits-and-templates#guard), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | - |
+| Ogre Blade | 3 | -1 | 2 | d3+1 | [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 36s |
+| Ogre Great Weapon | 3 | -2 | 3 | d3+2 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 50s |
+| Ogre Mace | 3 | -1 | 2 | d3+1 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 38s |
+| Spear | 3 | - | 1 | d3 | [Brace](/docs/battles/weapon-traits-and-templates#brace), [Polearm](/docs/battles/weapon-traits-and-templates#polearm), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 16s |
+| Sword | 3 | - | 1 | d3 | [Guard](/docs/battles/weapon-traits-and-templates#guard), [Off-hand](/docs/battles/weapon-traits-and-templates#off-hand) | 18s |
+| Vicious Bite | 3 | - | 1 | d3 | [[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)](/docs/battles/weapon-traits-and-templates#natural-weapon) | - |
+| Warhammer | 3 | -1 | 2 | d3+1 | [Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 38s |
+| Zweihander | 3 | -1 | 2 | d3+1 | [Guard](/docs/battles/weapon-traits-and-templates#guard), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 42s |
 
 :::note Designer's Note
 The Noble's Rapier cannot be purchased. Nobles are equipped with it when recruited.
@@ -220,20 +220,20 @@ The Noble's Rapier cannot be purchased. Nobles are equipped with it when recruit
 
 ### Melee Weapon Trait Reminders
 
-See the full rules on pages xx-xx.
+See the full rules.
 
 | Trait | Reminder |
 | --- | --- |
-| **Arcane** | Critical hit on 5+ |
-| **Bludgeon** | Critical hits deal 1 damage when saved |
-| **Brace** | Initiative vs charging fighters |
-| **Guard** | 1 miss can parry a hit |
-| **Natural Weapon** | Cannot parry |
-| **Off-hand** | Can be used off-hand: 1 attack |
-| **Polearm** | Can be equipped with a Held Item, gains Unwieldy |
-| **Two-handed** | 1 per fighter. No off-hand attack |
-| **Unwieldy** | -1 to attack rolls |
-| **Wrap** | Cannot parry or be parried |
+| **[Arcane](/docs/battles/weapon-traits-and-templates#arcane)** | Critical hit on 5+ |
+| **[Bludgeon](/docs/battles/weapon-traits-and-templates#bludgeon)** | Critical hits deal 1 damage when saved |
+| **[Brace](/docs/battles/weapon-traits-and-templates#brace)** | Initiative vs charging fighters |
+| **[Guard](/docs/battles/weapon-traits-and-templates#guard)** | 1 miss can parry a hit |
+| **[Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon)** | Cannot parry |
+| **[Off-hand](/docs/battles/weapon-traits-and-templates#off-hand)** | Can be used off-hand: 1 attack |
+| **[Polearm](/docs/battles/weapon-traits-and-templates#polearm)** | Can be equipped with a Held Item, gains [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) |
+| **[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)** | 1 per fighter. No off-hand attack |
+| **[Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy)** | -1 to attack rolls |
+| **[Wrap](/docs/battles/weapon-traits-and-templates#wrap)** | Cannot parry or be parried |
 
 ---
 
@@ -241,40 +241,40 @@ See the full rules on pages xx-xx.
 
 | Name | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Arbalest | 24" | 1 | -2 | 3 | d6+2 | Heavy, Rare 0-1, Two-handed | 90s |
-| Blackpowder Pistol | 12" | 1 | -1 | 2 | d6+1 | Misfire, Reload | 18s |
-| Blackpowder Rifle | 18" | 1 | -1 | 2 | d6+1 | Misfire, Reload, Two-handed | 24s |
-| Blunderbuss | 8" | d3 | - | 1 | d3 | Misfire, Reload, Two-handed | 14s |
-| Brace of Pistols | 12" | 2 | -1 | 2 | d6+1 | Misfire, Reload, Two-handed | 30s |
-| Crossbow | 20" | 1 | -1 | 1 | d6 | Reload, Two-handed | 20s |
-| Fire Bombs | 8" | 1 | - | d3+1 | - | Blast, One-use, Rare 0-1, Scare | 34s |
-| Flamethrower | Flame | 1 | - | d3+1 | - | Flame, Rare 0-1, Reload, Scare, Two-handed | 70s |
-| Hand Crossbow | 12" | 1 | - | 1 | d6 | Reload | 16s |
-| Longbow | 28" | 1 | -1 | d3 | d6 | Heavy, Two-handed | 26s |
-| Long Rifle | 30" | 1 | -2 | 2 | d6+2 | Heavy, Misfire, Two-handed | 70s |
-| Ogre Arbalest | 24" | 1 | -2 | 3 | d6+2 | Rare 0-1, Reload, Two-handed | 90s |
-| Ogre Cannon | 18" | 1 | -3 | d6+1 | - | Blast, Misfire, Rare 0-1, Reload, Two-handed | 112s |
-| Ogre Pistol | 16" | 1 | -1 | 3 | d6+2 | Misfire, Reload | 30s |
-| Repeater Pistol | 12" | 1 | -1 | 2 | d6+1 | Misfire | 30s |
-| Shortbow | 16" | 1 | - | 1 | d6 | Two-handed | 16s |
-| Volley Rifle | 16" | 3 | -1 | 2 | d6+1 | Misfire, Rare 0-1, Reload, Two-handed, Volley | 75s |
+| Arbalest | 24" | 1 | -2 | 3 | d6+2 | [Heavy](/docs/battles/weapon-traits-and-templates#heavy), Rare 0-1, [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 90s |
+| Blackpowder Pistol | 12" | 1 | -1 | 2 | d6+1 | [[Misfire](/docs/battles/weapon-traits-and-templates#misfire)](/docs/battles/weapon-traits-and-templates#misfire), [[Reload](/docs/battles/weapon-traits-and-templates#reload)](/docs/battles/weapon-traits-and-templates#reload) | 18s |
+| Blackpowder Rifle | 18" | 1 | -1 | 2 | d6+1 | [Misfire](/docs/battles/weapon-traits-and-templates#misfire), [Reload](/docs/battles/weapon-traits-and-templates#reload), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 24s |
+| Blunderbuss | 8" | d3 | - | 1 | d3 | [Misfire](/docs/battles/weapon-traits-and-templates#misfire), [Reload](/docs/battles/weapon-traits-and-templates#reload), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 14s |
+| [Brace](/docs/battles/weapon-traits-and-templates#brace) of Pistols | 12" | 2 | -1 | 2 | d6+1 | [Misfire](/docs/battles/weapon-traits-and-templates#misfire), [Reload](/docs/battles/weapon-traits-and-templates#reload), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 30s |
+| Crossbow | 20" | 1 | -1 | 1 | d6 | [Reload](/docs/battles/weapon-traits-and-templates#reload), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 20s |
+| Fire Bombs | 8" | 1 | - | d3+1 | - | [[Blast](/docs/battles/weapon-traits-and-templates#blast)](/docs/battles/weapon-traits-and-templates#blast), [[One-use](/docs/battles/weapon-traits-and-templates#one-use)](/docs/battles/weapon-traits-and-templates#one-use), Rare 0-1, [[Scare](/docs/battles/weapon-traits-and-templates#scare)](/docs/battles/weapon-traits-and-templates#scare) | 34s |
+| Flamethrower | [[Flame](/docs/battles/weapon-traits-and-templates#flame)](/docs/battles/weapon-traits-and-templates#flame) | 1 | - | d3+1 | - | [Flame](/docs/battles/weapon-traits-and-templates#flame), Rare 0-1, [Reload](/docs/battles/weapon-traits-and-templates#reload), [Scare](/docs/battles/weapon-traits-and-templates#scare), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 70s |
+| Hand Crossbow | 12" | 1 | - | 1 | d6 | [Reload](/docs/battles/weapon-traits-and-templates#reload) | 16s |
+| Longbow | 28" | 1 | -1 | d3 | d6 | [Heavy](/docs/battles/weapon-traits-and-templates#heavy), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 26s |
+| Long Rifle | 30" | 1 | -2 | 2 | d6+2 | [Heavy](/docs/battles/weapon-traits-and-templates#heavy), [Misfire](/docs/battles/weapon-traits-and-templates#misfire), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 70s |
+| Ogre Arbalest | 24" | 1 | -2 | 3 | d6+2 | Rare 0-1, [Reload](/docs/battles/weapon-traits-and-templates#reload), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 90s |
+| Ogre Cannon | 18" | 1 | -3 | d6+1 | - | [Blast](/docs/battles/weapon-traits-and-templates#blast), [Misfire](/docs/battles/weapon-traits-and-templates#misfire), Rare 0-1, [Reload](/docs/battles/weapon-traits-and-templates#reload), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 112s |
+| Ogre Pistol | 16" | 1 | -1 | 3 | d6+2 | [Misfire](/docs/battles/weapon-traits-and-templates#misfire), [Reload](/docs/battles/weapon-traits-and-templates#reload) | 30s |
+| Repeater Pistol | 12" | 1 | -1 | 2 | d6+1 | [Misfire](/docs/battles/weapon-traits-and-templates#misfire) | 30s |
+| Shortbow | 16" | 1 | - | 1 | d6 | [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 16s |
+| [Volley](/docs/battles/weapon-traits-and-templates#volley) Rifle | 16" | 3 | -1 | 2 | d6+1 | [Misfire](/docs/battles/weapon-traits-and-templates#misfire), Rare 0-1, [Reload](/docs/battles/weapon-traits-and-templates#reload), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Volley](/docs/battles/weapon-traits-and-templates#volley) | 75s |
 
 ### Ranged Weapon Trait Reminders
 
-See the full rules on pages xx-xx.
+See the full rules.
 
 | Trait | Reminder |
 | --- | --- |
-| **Blast** | Blast template. Miss scatters d6x2" |
-| **Flame** | Flame template. Auto-hits |
-| **Heavy** | Move or Attack |
-| **Misfire** | On a natural 1 |
-| **One-use** | 1 attack per battle |
+| **[Blast](/docs/battles/weapon-traits-and-templates#blast)** | [Blast](/docs/battles/weapon-traits-and-templates#blast) template. Miss scatters d6x2" |
+| **[Flame](/docs/battles/weapon-traits-and-templates#flame)** | [Flame](/docs/battles/weapon-traits-and-templates#flame) template. Auto-hits |
+| **[Heavy](/docs/battles/weapon-traits-and-templates#heavy)** | Move or Attack |
+| **[Misfire](/docs/battles/weapon-traits-and-templates#misfire)** | On a natural 1 |
+| **[One-use](/docs/battles/weapon-traits-and-templates#one-use)** | 1 attack per battle |
 | **Rare** | Limited by the number listed |
-| **Reload** | Forgo a Move or Action to reload |
-| **Scare** | Unengaged fighters pass Willpower test or scatter d6" |
-| **Two-handed** | 1 per fighter. No off-hand attack |
-| **Volley** | Multiple targets within 3" |
+| **[Reload](/docs/battles/weapon-traits-and-templates#reload)** | Forgo a Move or Action to reload |
+| **[Scare](/docs/battles/weapon-traits-and-templates#scare)** | Unengaged fighters pass [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) or scatter d6" |
+| **[Two-handed](/docs/battles/weapon-traits-and-templates#two-handed)** | 1 per fighter. No off-hand attack |
+| **[Volley](/docs/battles/weapon-traits-and-templates#volley)** | Multiple targets within 3" |
 
 ---
 
@@ -307,11 +307,11 @@ Roll a dice each time a fighter equipped with this armour is targeted by a spell
 
 This item requires the fighter to be equipped with a Crossbow.
 
-Once per battle, this fighter can make a Ranged Attack action with the following weapon:
+Once per battle, this fighter can make a [Ranged Attack action](/docs/battles/combat-and-actions#ranged-attack-action) with the following weapon:
 
 | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits |
 | --- | --- | --- | --- | --- | --- |
-| 20" | 1 | -1 | d3+1 | - | Blast |
+| 20" | 1 | -1 | d3+1 | - | [Blast](/docs/battles/weapon-traits-and-templates#blast) |
 
 #### Grappling Hook
 *Item, Rare: 0-2, 5 silver*
@@ -337,7 +337,7 @@ Each time the bearer makes a melee attack, they can make 1 additional attack wit
 
 | Rend | Damage | Critical Damage | Weapon Traits |
 | --- | --- | --- | --- |
-| -1 | 1 | d3 | Natural Weapon |
+| -1 | 1 | d3 | [Natural Weapon](/docs/battles/weapon-traits-and-templates#natural-weapon) |
 
 :::note Designer's Note
 This item is designed for miniatures that feature other creatures such as leashed attack dogs on the same base. The Loyal Companion is not considered a separate fighter for any rules.

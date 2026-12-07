@@ -16,7 +16,7 @@ Attack rolls made with this weapon of a natural 5 or 6 are successful and score 
 ### Blast
 *(Blast template. Miss scatters d6x2")*
 
-This weapon uses the Blast template (pg xx).
+This weapon uses the Blast template.
 
 ### Bludgeon
 *(Critical hits deal 1 damage when saved)*
@@ -31,7 +31,7 @@ If a fighter uses this weapon while they are the defending fighter, they automat
 ### Flame
 *(Flame template. Auto-hits)*
 
-This weapon uses the Flame template (pg xx).
+This weapon uses the Flame template.
 
 ### Guard
 *(1 miss can parry a hit)*
@@ -92,7 +92,7 @@ This trait limits the number of fighters in a warband that can be equipped with 
 This weapon begins the battle loaded. Each time this weapon is used to make an attack, before it can be used again, the fighter must reload it. To reload a weapon, the fighter must forgo either their Move or their Action during their activation. A fighter cannot reload a weapon while engaged in melee.
 
 ### Scare
-*(Unengaged fighters pass Willpower test or scatter d6")*
+*(Unengaged fighters pass [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) or scatter d6")*
 
 After an attack by this weapon has been resolved, each fighter hit by the attack that is not engaged in melee takes a Willpower test. If they fail, they scatter d6".
 

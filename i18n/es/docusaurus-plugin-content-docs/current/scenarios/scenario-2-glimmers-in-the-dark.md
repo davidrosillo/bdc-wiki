@@ -18,13 +18,13 @@ Los jugadores disponen el campo de batalla con agrupaciones de edificios en ruin
 
 ### Tesoro
 
-Empezando por el desvalido, los jugadores se alternan colocando marcadores de tesoro hasta colocar 3 en total.
+Empezando por el [desvalido](/docs/battles#1-determinar-la-banda-en-desventaja), los jugadores se alternan colocando marcadores de tesoro hasta colocar 3 en total.
 
 El primer marcador de tesoro debe colocarse a 3" o menos del centro del campo de batalla. Cada otro marcador de tesoro debe colocarse a 8" o menos en horizontal del centro del campo de batalla y a más de 3" de todos los demás marcadores de tesoro.
 
 ### Grupos de batalla
 
-Cada banda se divide en 3 grupos de batalla.
+Cada banda se divide en 3 [grupos de batalla](/docs/scenarios#grupos-de-batalla).
 
 ### Despliegue
 
@@ -61,7 +61,7 @@ De lo contrario, la batalla termina cuando una banda huye; la banda rival gana.
 
 | d6 | Giro |
 | :--- | :--- |
-| 1 | **1 - MONEDA MALDITA**<br /><br />Al final de la activación de un guerrero, si lleva un tesoro debe superar un chequeo de Voluntad o sufrirá 1 punto de daño (no realiza tirada para ver si suelta el tesoro tras sufrir este daño).<br /><br />Los guerreros Demonio y No Muerto no se ven afectados. |
+| 1 | **1 - MONEDA MALDITA**<br /><br />Al final de la activación de un guerrero, si lleva un tesoro debe superar un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o sufrirá 1 punto de daño (no realiza tirada para ver si suelta el tesoro tras sufrir este daño).<br /><br />Los guerreros Demonio y No Muerto no se ven afectados. |
 | 2 | **2 - FALSAS RIQUEZAS**<br /><br />Los jugadores se alternan colocando marcadores de tesoro hasta que haya 5 colocados en el campo de batalla en lugar de 3.<br /><br />Para cada marcador de tesoro, la primera vez que un guerrero se mueva a 3" o menos de él, se tira un dado. Con un 1-2, se descubre que el marcador de tesoro no tiene valor y se retira del juego. |
 | 3 | **3 - LADRONES EN LA OSCURIDAD**<br /><br />La batalla tiene lugar en plena noche. Los guerreros solo pueden ver hasta 9". Otros guerreros y puntos del campo de batalla no son visibles para un guerrero mientras estén a más de 9" de distancia. |
 | 4 | **4 - DESESPERACIÓN DE MENDIGO**<br /><br />Suma 1 a las tiradas de ataque para ataques cuerpo a cuerpo realizados por guerreros mientras no lleven tesoro y estén trabados en cuerpo a cuerpo con un guerrero enemigo que sí lo lleve. |

@@ -18,14 +18,14 @@ Los bastiones tienen un nivel que va del 1.º al 3.º. El nivel viene determinad
 Después de que una banda haya librado 3 batallas en una campaña, el bastión pasa a ser de nivel 2.º. Después de que una banda haya librado 8 batallas en una campaña, el bastión pasa a ser de nivel 3.º.
 
 :::note[Nota del diseñador]
-En la Lista de banda hay un marcador para llevar la cuenta de cuántas batallas ha librado la banda en la campaña.
+En la [Lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles) hay un marcador para llevar la cuenta de cuántas batallas ha librado la banda en la campaña.
 :::
 
 Cada vez que el bastión alcanza un nuevo nivel, la cantidad de ingresos que proporciona aumenta y el jugador que lo dirige puede elegir 1 mejora para él.
 
 ### Ingresos
 
-El bastión de una banda le proporciona unos ingresos en plata. La cantidad de ingresos viene determinada por el nivel del bastión (ver más abajo). Los ingresos se recaudan en el paso 5 de la secuencia posterior a la batalla (pág. xx).
+El bastión de una banda le proporciona unos ingresos en plata. La cantidad de ingresos viene determinada por el nivel del bastión (ver más abajo). Los ingresos se recaudan en el paso 5 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence).
 
 ### Mejorar tu bastión
 
@@ -57,7 +57,7 @@ Siempre que una banda toma el control de una posesión, se añade a su Lista de 
 
 ### Ingresos
 
-En el paso 5 de la secuencia posterior a la batalla, las bandas podrán recaudar ingresos de sus posesiones (pág. xx).
+En el paso 5 de la secuencia posterior a la batalla, las bandas podrán recaudar ingresos de sus posesiones.
 
 #### Posesiones de saqueo
 
@@ -65,7 +65,7 @@ Algunas posesiones están marcadas como **Saqueo**.
 
 Son posesiones con valiosos contenidos en su interior que las bandas preferirán saquear rápidamente antes que intentar defender.
 
-La primera vez que recaudes ingresos de estas posesiones, tu banda la saquea (ver pág. xx).
+La primera vez que recaudes ingresos de estas posesiones, tu banda la saquea.
 
 ### Tabla de Posesiones (d66)
 
@@ -120,7 +120,7 @@ Con sus ventanas y puertas aún atrancadas, quizá haya algo de valor en su inte
 #### 25-26 - Tienda del Gremio decrépita *(Saqueo)*
 Aunque la tienda lleva tiempo desvalijada, encuentras una despensa oculta bajo una trampilla escondida por una alfombra.
 
-**Saqueo:** 2d6x5 de plata. Además, tira una vez en la tabla de Curiosidades (pág. xx).
+**Saqueo:** 2d6x5 de plata. Además, tira una vez en la [tabla de Curiosidades](/docs/campaigns/curiosities#tabla-de-curiosidades-1d66).
 
 #### 31-32 - Herrería calcinada *(Saqueo)*
 Bajo los escombros negros y carbonizados encuentras unos cuantos restos de metal y armadura.
@@ -169,7 +169,7 @@ Aunque no hay nada de valor dentro de esta vieja torre, subir hasta lo alto ofre
 
 **Ingresos:** ninguno.
 
-**Vigilar la Ciudad:** Esta posesión otorga 1 repetición de tirada de exploración cuando la banda que la controla explora la Ciudad (pág. xx).
+**Vigilar la Ciudad:** Esta posesión otorga 1 repetición de [tirada de exploración](/docs/campaigns/aftermath-sequence#la-tirada-de-exploración) cuando la banda que la controla explora la Ciudad.
 
 #### 44 - Mina derrumbada
 Aunque la mayor parte del valioso mineral de plata lleva tiempo agotado, todavía quedan vetas de estaño, cobre y plomo por extraer.
@@ -183,7 +183,7 @@ Con frascos de sanguijuelas recién pescadas de los canales, este buhonero recor
 
 **Ingresos:** 10 de plata.
 
-**Recién salidas del canal:** Cada vez que recaudas ingresos de esta posesión, recibes 1 Frasco de sanguijuelas del canal (pág. xx).
+**Recién salidas del canal:** Cada vez que recaudas ingresos de esta posesión, recibes 1 [Frasco de sanguijuelas del canal](/docs/campaigns/curiosities#21-26---frasco-de-sanguijuelas-de-canal).
 
 #### 46 - Puente levadizo
 Este pequeño puente levadizo cruza uno de los muchos canales de la Ciudad, y quienes desean cruzarlo deben pagar su peaje.
@@ -195,14 +195,14 @@ Lleno de restos enterrados mucho antes de que la Putrefacción Negra cayera sobr
 
 **Ingresos:** 3d6 de plata.
 
-**Profanar tumbas:** Cada vez que recaudas ingresos de esta posesión, si sacas uno o más 6 puedes tirar en la tabla de Curiosidades (pág. xx).
+**Profanar tumbas:** Cada vez que recaudas ingresos de esta posesión, si sacas uno o más 6 puedes tirar en la tabla de Curiosidades.
 
 #### 52 - Herbolario
 Este boticario atiende una tienda abarrotada llena de hierbas secas, botellas de cristal y preparados curiosos. A cambio de protección, suministrará a la banda pociones para sanar sus heridas.
 
 **Ingresos:** 12 de plata.
 
-**Mercancías del boticario:** Cada vez que recaudas ingresos de esta posesión, recibes 1 Tónico curativo (pág. xx).
+**Mercancías del boticario:** Cada vez que recaudas ingresos de esta posesión, recibes 1 Tónico curativo.
 
 #### 53 - Bodega de sal
 Un antiguo almacén subterráneo repleto de barriles y sacos de preciada sal. Con las reservas de comida de la Ciudad menguando, siempre hay quien está dispuesto a pagar un buen precio por ella.
@@ -226,11 +226,11 @@ Este individuo sin escrúpulos suministra a tu banda extraños tónicos y brebaj
 | d6 | Alquimista insidioso |
 | --- | --- |
 | 1 | No recibes nada extra. |
-| 2 | Recibes 1 Tónico de velocidad (pág. xx) |
-| 3 | Recibes 1 Tónico de fuerza (pág. xx) |
-| 4 | Recibes 1 Tónico de entereza (pág. xx) |
-| 5 | Recibes 1 Polvo cegador (pág. xx) |
-| 6 | Recibes 1 Fuego de alquimista (pág. xx) |
+| 2 | Recibes 1 Tónico de velocidad |
+| 3 | Recibes 1 Tónico de fuerza |
+| 4 | Recibes 1 Tónico de entereza |
+| 5 | Recibes 1 Polvo cegador |
+| 6 | Recibes 1 Fuego de alquimista |
 
 #### 56 - Túnel de las catacumbas
 Has cartografiado una pequeña sección de las catacumbas bajo la Ciudad, lo que te permite rodear a tus rivales.
@@ -253,7 +253,7 @@ Una gota negra está pintada en el letrero que cuelga sobre la puerta de este es
 
 **Ingresos:** 15 de plata.
 
-**Mercancías venenosas:** Cada vez que recaudas ingresos de esta posesión, recibes d3 Viales de veneno (pág. xx).
+**Mercancías venenosas:** Cada vez que recaudas ingresos de esta posesión, recibes d3 Viales de veneno.
 
 #### 63 - Almacén de mercader
 Junto al canal encuentras un almacén lleno de paños y especias. Tendrás que dar salida a sus mercancías rápidamente antes de que sea descubierto y desvalijado por ladrones y rivales.
@@ -267,7 +267,7 @@ El propietario ciego de este establecimiento ofrece veinte monedas de plata por 
 
 **Ingresos:** 20 de plata.
 
-**Mercancías curiosas:** Cada vez que recaudas ingresos de esta posesión, puedes tirar una vez en la tabla de Curiosidades (pág. xx).
+**Mercancías curiosas:** Cada vez que recaudas ingresos de esta posesión, puedes tirar una vez en la tabla de Curiosidades.
 
 #### 65 - Mina de plata
 En las afueras orientales de la Ciudad, oculta entre los riscos, yace una vieja mina que se adentra en las montañas ricas en plata. Con una pequeña inversión para contratar trabajadores podrás sacar un buen beneficio.
@@ -287,6 +287,6 @@ Durante mucho tiempo se ha alzado esta torre en este distrito de la Ciudad. Aunq
 
 **Las pruebas de la torre:** Cuando una banda toma por primera vez el control de esta posesión, le quedan 3 salvaguardas. Durante la campaña, lleva la cuenta de cuántas salvaguardas quedan en esta posesión, incluso si otra banda toma el control de ella.
 
-Una vez en el paso 6 de la secuencia posterior a la batalla, la banda que controla esta posesión puede enviar a su Líder o a un Campeón para intentar sortear una salvaguarda. Si lo hace, haz una prueba de Voluntad para ese guerrero. Si la supera, se elimina 1 salvaguarda de la posesión. Si la falla, haz una tirada de heridas para el guerrero.
+Una vez en el paso 6 de la secuencia posterior a la batalla, la banda que controla esta posesión puede enviar a su Líder o a un Campeón para intentar sortear una salvaguarda. Si lo hace, haz una prueba de Voluntad para ese guerrero. Si la supera, se elimina 1 salvaguarda de la posesión. Si la falla, haz una [tirada de heridas](/docs/campaigns/aftermath-sequence#paso-dos---determinar-heridas) para el guerrero.
 
-Cuando todas las salvaguardas hayan sido eliminadas, la banda que controla esta posesión reclama su tesoro. Tira una vez en la tabla de Reliquias (pág. xx). Después, esta Posesión pasa a ser una Torre en ruinas.
+Cuando todas las salvaguardas hayan sido eliminadas, la banda que controla esta posesión reclama su tesoro. Tira una vez en la [tabla de Reliquias](/docs/campaigns/relics). Después, esta Posesión pasa a ser una Torre en ruinas.

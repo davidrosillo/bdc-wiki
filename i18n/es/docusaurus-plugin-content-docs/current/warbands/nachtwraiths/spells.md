@@ -13,7 +13,7 @@ title: Saberes mágicos de los Nachtwraiths
 
 Puedes elegir hasta d3 guerreros secuaces aliados en Reserva. Despliega cada guerrero en el campo de batalla, a 3" o menos del lanzador y a más de 3" de todos los guerreros enemigos.
 
-**Lanzamiento crítico [9+]:** Puedes elegir hasta 3 guerreros secuaces aliados en lugar de d3.
+**[Lanzamiento crítico](/docs/battles/magic-and-spells#lanzamiento-crítico) [9+]:** Puedes elegir hasta 3 guerreros secuaces aliados en lugar de d3.
 
 ---
 
@@ -25,7 +25,7 @@ Elige a un guerrero aliado visible a 6" o menos del lanzador como objetivo, y lu
 
 Mientras un arma sea una hoja fantasma:
 
-- Gana el rasgo de arma Arcana.
+- Gana el rasgo de arma [Arcana](/docs/battles/weapon-traits-and-templates#arcana).
 - Resta 1 a las tiradas de parada realizadas contra sus ataques.
 
 **Lanzamiento crítico [10+]:** Aumenta el alcance del hechizo de 6" a 12".
@@ -60,7 +60,7 @@ Hasta el final de la ronda, el lanzador tiene un aura de viento funesto de 9". L
 
 *Hechizo de ataque — Valor de lanzamiento [9+]*
 
-Coloca la plantilla de explosión centrada en un punto a 12" o menos del lanzador.
+Coloca la [plantilla de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) centrada en un punto a 12" o menos del lanzador.
 
 Cada guerrero enemigo dentro de la plantilla es tomado como objetivo y sufre 1 de daño. Anota la cantidad total de daño sufrido; esta es la cantidad de transferencia.
 
@@ -74,7 +74,7 @@ Después, puedes colocar una segunda plantilla de explosión centrada en un punt
 
 *Hechizo de ataque — Valor de lanzamiento [9+]*
 
-Coloca la plantilla de llamas desde el lanzador. Cada guerrero dentro de la plantilla es tomado como objetivo e impactado con el siguiente ataque:
+Coloca la [plantilla de llamas](/docs/battles/weapon-traits-and-templates#plantilla-de-llamas) desde el lanzador. Cada guerrero dentro de la plantilla es tomado como objetivo e impactado con el siguiente ataque:
 
 | Penetración | Daño |
 | :---: | :---: |
@@ -150,7 +150,7 @@ Un guerrero no puede realizar movimientos durante su activación mientras esté 
 
 Elige un punto visible en el suelo del campo de batalla a 12" o menos del lanzador. Mientras un guerrero aliado esté a 3" o menos de ese punto, suma 1 al valor de Daño crítico de sus armas cuerpo a cuerpo.
 
-El hechizo permanece en juego. Mientras este hechizo esté en juego, el lanzador debe superar un chequeo de Voluntad al comienzo de su activación; de lo contrario, el hechizo termina. Si intenta lanzar este hechizo de nuevo mientras sigue en juego, la primera instancia del mismo termina (incluso si falla al lanzarlo de nuevo).
+El hechizo permanece en juego. Mientras este hechizo esté en juego, el lanzador debe superar un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) al comienzo de su activación; de lo contrario, el hechizo termina. Si intenta lanzar este hechizo de nuevo mientras sigue en juego, la primera instancia del mismo termina (incluso si falla al lanzarlo de nuevo).
 
 Si el lanzador es abatido, el hechizo termina.
 

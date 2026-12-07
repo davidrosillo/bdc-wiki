@@ -11,7 +11,7 @@ Después de cada batalla librada en la campaña, hay una secuencia de pasos que 
 4. Explorar la Ciudad
 5. Recaudar ingresos
 6. Tiempo entre batallas
-7. Actualizar tu lista de banda
+7. Actualizar tu [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles)
 
 ---
 
@@ -19,7 +19,7 @@ Después de cada batalla librada en la campaña, hay una secuencia de pasos que 
 
 Cada batalla de la campaña revela una nueva posesión en la Ciudad y da a la banda ganadora la oportunidad de tomar el control de ella o arrebatar una de las posesiones de su oponente en su lugar.
 
-El ganador de la batalla tira primero en la tabla de Posesiones (pág. xx). La posesión resultante se denomina posesión de recompensa. Luego, elige 1 de las siguientes opciones:
+El ganador de la batalla tira primero en la [tabla de Posesiones](/docs/campaigns/strongholds-and-holdings#tabla-de-posesiones-d66). La posesión resultante se denomina posesión de recompensa. Luego, elige 1 de las siguientes opciones:
 
 - Reclamar el botín
 - Arrebatar posesión enemiga
@@ -43,7 +43,7 @@ Si el ganador elige esta opción, su oponente puede decidir si su banda toma o n
 
 ### Mejorar el bastión
 
-Una vez determinado el destino de la posesión de recompensa, si esta batalla ha sido la 3.ª o la 8.ª batalla de cualquiera de las bandas en la campaña, su bastión sube un nivel y el jugador que lo dirige puede elegir una mejora de bastión (ver pág. xx).
+Una vez determinado el destino de la posesión de recompensa, si esta batalla ha sido la 3.ª o la 8.ª batalla de cualquiera de las bandas en la campaña, su bastión sube un nivel y el jugador que lo dirige puede elegir una [mejora de bastión](/docs/campaigns/strongholds-and-holdings#mejorar-tu-bastión).
 
 :::tip[Ejemplo del paso uno]
 Los Faroles Grises son una banda del Gremio de Mercenarios que ha derrotado en batalla a la banda de Aquelarres de la Muerte, el Himno Solemne.
@@ -81,7 +81,7 @@ Muchos resultados de la Tabla de Heridas están marcados como `[Herida]`. Son ef
 
 Cuando un guerrero saque un resultado de `[Herida]`, determina si la herida es temporal o permanente tirando un dado. Con un 1 es permanente; con un 2+ es temporal.
 
-Los guerreros acabarán recuperándose de las heridas temporales (pág. xx).
+Los guerreros acabarán recuperándose de las heridas temporales.
 
 ### Heridas duplicadas
 
@@ -95,7 +95,7 @@ Durante la campaña, los guerreros pueden acumular niveles de Putrefacción Negr
 
 La Putrefacción Negra no tiene un efecto inmediato sobre un guerrero, pero una vez que un guerrero alcanza su 4.º nivel de Putrefacción Negra, sucumbe a la plaga y muere.
 
-Los niveles de Putrefacción Negra se pueden eliminar de un guerrero por varios medios, siendo el más común la aplicación de sanguijuelas (pág. xx).
+Los niveles de Putrefacción Negra se pueden eliminar de un guerrero por varios medios, siendo el más común la aplicación de sanguijuelas.
 
 #### Inmune a la Putrefacción Negra
 
@@ -161,7 +161,7 @@ Elige un Campeón de la banda para que asuma el mando. Mientras un Campeón est�
 
 #### Sin Líder ni Campeones
 
-Si la banda no tiene ningún Campeón que asuma el mando, la banda debe reclutar un Líder o un Campeón antes de poder reclutar a cualquier otro guerrero (ver pág. xx).
+Si la banda no tiene ningún Campeón que asuma el mando, la banda debe reclutar un Líder o un Campeón antes de poder reclutar a cualquier otro guerrero.
 
 ---
 
@@ -295,9 +295,9 @@ Los Faroles Grises son una banda del Gremio de Mercenarios. Deciden explorar la 
 
 La partida de exploración está dirigida por el líder de la banda, el Cazador de Brujas Albrecht von Krähen. También incluye 2 Mercenarios del Gremio y un Perro de caza.
 
-La última batalla fue «Encuentro mortal» (pág. xx) y el giro fue «Batalla por la torre». Como los Faroles Grises fueron los vencedores, tienen 1 repetición de tirada de exploración.
+La última batalla fue «Encuentro mortal» y el giro fue «Batalla por la torre». Como los Faroles Grises fueron los vencedores, tienen 1 repetición de tirada de exploración.
 
-Como controlan una posesión Torre en ruinas (pág. xx), tienen una 2.ª repetición de tirada de exploración.
+Como controlan una posesión Torre en ruinas, tienen una 2.ª repetición de tirada de exploración.
 
 Por último, como la partida de exploración incluye un Perro de caza, tienen 1 repetición de tirada de exploración solo del dado de unidades.
 
@@ -305,7 +305,7 @@ La tirada de exploración es un 34, Noche tranquila. Albrecht decide repetirla. 
 
 Albrecht podría usar la 2.ª repetición completa, pero hay muchos buenos hallazgos entre 51 y 56. Así que repite solo el dado de unidades usando la repetición del Perro de caza. El dado saca un 5, dando una nueva tirada de 55, Un alijo oculto.
 
-A Albrecht todavía le queda 1 repetición, pero decide no arriesgarse. El alijo oculto les reporta 35 monedas de plata y un Tónico de fuerza de la tabla de Curiosidades.
+A Albrecht todavía le queda 1 repetición, pero decide no arriesgarse. El alijo oculto les reporta 35 monedas de plata y un Tónico de fuerza de la [tabla de Curiosidades](/docs/campaigns/curiosities#tabla-de-curiosidades-1d66).
 :::
 
 ---
@@ -328,7 +328,7 @@ Elige 1 de las siguientes opciones:
 
 **Intentar pasar a hurtadillas:** Tira un dado. Si el resultado es igual o superior al número de guerreros de la partida de exploración, pasas a hurtadillas (ver más abajo); de lo contrario, te detectan (ver más abajo).
 
-- *Pasar a hurtadillas:* Tira en la tabla de Curiosidades (pág. xx).
+- *Pasar a hurtadillas:* Tira en la tabla de Curiosidades.
 - *Detectado:* Tira un dado por cada guerrero de la partida de exploración. Con un 1, haz una tirada de heridas por él.
 
 **Dar media vuelta:** La partida de exploración regresa con las manos vacías.
@@ -346,7 +346,7 @@ Has oído rumores de algo valioso oculto en las cercanías de la Ciudad. Llegas 
 #### 21-36 - Un hallazgo curioso
 Al atravesar el cascarón de una ruina calcinada, un destello en la oscuridad llama tu atención.
 
-Tira en la tabla de Curiosidades (pág. xx).
+Tira en la tabla de Curiosidades.
 
 #### 41 - Enjambre de ratas
 Un lejano zumbido de chillidos crece por segundos. Apenas tienes tiempo de reaccionar antes de que un enjambre de ratas se precipite calle abajo hacia vosotros.
@@ -375,7 +375,7 @@ Elige 1 de las siguientes opciones:
 | --- | --- |
 | **1-2** | **Restos podridos:** Cada guerrero de la partida de exploración gana 1 nivel de Putrefacción Negra. |
 | **3-5** | **Plata enterrada:** Encuentras d6x5 de plata. |
-| **6+** | **Ofrendas funerarias:** Encuentras 2d6x5 de plata. Además, tira una vez en la tabla de Curiosidades (pág. xx). |
+| **6+** | **Ofrendas funerarias:** Encuentras 2d6x5 de plata. Además, tira una vez en la tabla de Curiosidades. |
 
 **Dar media vuelta:** La partida de exploración regresa con las manos vacías.
 
@@ -394,7 +394,7 @@ Elige 1 de las siguientes opciones:
 
 **Bañarse:** Puedes eliminar 1 nivel de Putrefacción Negra de cada guerrero de la partida de exploración.
 
-**Recolectar:** Tira un dado por cada guerrero que no sea Bestia en la partida de exploración. Por cada 4+, recibes 1 Frasco de sanguijuelas del canal (pág. xx).
+**Recolectar:** Tira un dado por cada guerrero que no sea Bestia en la partida de exploración. Por cada 4+, recibes 1 [Frasco de sanguijuelas del canal](/docs/campaigns/curiosities#21-26---frasco-de-sanguijuelas-de-canal).
 
 #### 51-52 - El campanario
 Entre los escombros y las ruinas, un viejo campanario se alza desafiante. Escalar esta torre proporcionará una vista impresionante de la Ciudad más allá.
@@ -407,17 +407,17 @@ Con un 2+, suma su valor de Iniciativa al resultado del dado para obtener una pu
 | --- | --- |
 | **6+** | **Ojos de gárgola:** Las numerosas gárgolas de piedra tienen monedas de plata encajadas en las cuencas de los ojos. Una antigua superstición. Recibes d6x2 de plata. |
 | **8+** | **Punto de observación:** El guerrero asciende lo suficiente como para echar un buen vistazo a la Ciudad y divisa un lugar de interés a lo lejos. Puedes hacer una tirada de exploración adicional para la partida de exploración. Cualquier tirada adicional de «El campanario» se ignora; en su lugar, la partida de exploración regresa con las manos vacías. |
-| **10+** | **La cima:** Un pequeño cofre reposa bajo la campana. Está cerrado con llave, pero puede abrirse fácilmente por la fuerza bruta. Tira en la tabla de Curiosidades (pág. xx). |
+| **10+** | **La cima:** Un pequeño cofre reposa bajo la campana. Está cerrado con llave, pero puede abrirse fácilmente por la fuerza bruta. Tira en la tabla de Curiosidades. |
 
 #### 53-54 - Un alijo oculto
 Escondido entre las tablas del suelo de una casa urbana de dos plantas, descubres un alijo de objetos de valor dejado atrás por sus antiguos ocupantes.
 
-Encuentras 2d6x5 de plata. Además, tira en la tabla de Curiosidades (pág. xx).
+Encuentras 2d6x5 de plata. Además, tira en la tabla de Curiosidades.
 
 #### 55-56 - Posesión apartada
 Por una callejuela sinuosa flanqueada por torres en ruinas que proyectan largas sombras, das con un edificio que hasta ahora ha escapado a los estragos de la guerra y la plaga.
 
-Tira una vez en la Tabla de Posesiones (pág. xx). Puedes tomar el control de esa posesión.
+Tira una vez en la Tabla de Posesiones. Puedes tomar el control de esa posesión.
 
 Repite los resultados de Casucha en ruinas (11-16) hasta obtener un resultado diferente.
 
@@ -445,8 +445,8 @@ Tira un dado en la siguiente tabla para ver qué encuentras:
 | d6 | Tierra consagrada |
 | --- | --- |
 | **1-2** | **Cepillo de limosnas:** Encuentras 6d6 de plata. |
-| **3-5** | **Relicario:** Encuentras 2d6 de plata. Además, tira en la tabla de Curiosidades (pág. xx). |
-| **6** | **Tumba del Santo:** Encuentras d6x5 de plata. Además, tira en la tabla de Reliquias (pág. xx). |
+| **3-5** | **Relicario:** Encuentras 2d6 de plata. Además, tira en la tabla de Curiosidades. |
+| **6** | **Tumba del Santo:** Encuentras d6x5 de plata. Además, tira en la [tabla de Reliquias](/docs/campaigns/relics). |
 
 Después, elige 1 de las siguientes opciones:
 
@@ -472,8 +472,8 @@ Empieza a tirar dados, de uno en uno, y lleva la suma total de la puntuación. D
 | **1** | **Acosados por necrófagos:** Tira un dado por cada guerrero. Con 1-3, haz una tirada de heridas por ese guerrero. Con 4+, ese guerrero gana 10 de experiencia. |
 | **3** | **Agua estancada:** Tira un dado por cada guerrero. Con 1-3, gana 1 nivel de Putrefacción Negra. |
 | **4-5** | **Callejón sin salida:** La partida de exploración regresa con las manos vacías. |
-| **6-9** | **Tumba menor:** Encuentras d6x5 de plata. Además, tira en la tabla de Curiosidades (pág. xx). |
-| **10+** | **Gran tumba:** Encuentras 2d6x5 de plata. Además, tira en la tabla de Reliquias (pág. xx). |
+| **6-9** | **Tumba menor:** Encuentras d6x5 de plata. Además, tira en la tabla de Curiosidades. |
+| **10+** | **Gran tumba:** Encuentras 2d6x5 de plata. Además, tira en la tabla de Reliquias. |
 
 ---
 
@@ -491,7 +491,7 @@ No necesitas enviar guerreros para recaudar los ingresos. Se presupone que tiene
 
 ### Saquear posesiones
 
-Si controlas alguna posesión marcada como Saqueo, en este paso la saqueas. Recauda los ingresos de Saqueo y luego sustituye la posesión por una Casucha en ruinas (pág. xx). No recaudes ingresos de esa Casucha en ruinas hasta la siguiente secuencia posterior a la batalla.
+Si controlas alguna posesión marcada como Saqueo, en este paso la saqueas. Recauda los ingresos de Saqueo y luego sustituye la posesión por una Casucha en ruinas. No recaudes ingresos de esa Casucha en ruinas hasta la siguiente secuencia posterior a la batalla.
 
 ### Tesoro reclamado
 
@@ -520,7 +520,7 @@ Puedes gastar plata para reclutar nuevos guerreros para tu banda, siguiendo las 
 
 #### Sin Líder ni Campeones
 
-Si tu banda no tiene Líder ni Campeones, el siguiente guerrero que reclute tu banda debe ser un Líder o un Campeón. Si es un Líder, debe ser un Líder que corresponda al origen de tu banda. Si es un Campeón, asume el mando (pág. xx).
+Si tu banda no tiene Líder ni Campeones, el siguiente guerrero que reclute tu banda debe ser un Líder o un Campeón. Si es un Líder, debe ser un Líder que corresponda al origen de tu banda. Si es un Campeón, asume el mando.
 
 #### Menos de 5 Secuaces
 
@@ -565,7 +565,7 @@ Cada guerrero solo puede ser elegido una vez en este paso para que le apliquen s
 
 ### Otras actividades
 
-Encontrarás muchas otras actividades que se pueden realizar en este paso. Por ejemplo, las bandas de Aquelarres de la Muerte con el bastión xx pueden intentar alzar un zombi en este paso (pág. xx).
+Encontrarás muchas otras actividades que se pueden realizar en este paso. Por ejemplo, las bandas de Aquelarres de la Muerte con el bastión xx pueden intentar alzar un zombi en este paso.
 
 ---
 

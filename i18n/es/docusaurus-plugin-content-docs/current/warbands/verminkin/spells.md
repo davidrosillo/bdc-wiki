@@ -12,13 +12,13 @@ sidebar_position: 3
 
 Elige un guerrero amigo visible a 3" o menos del lanzador, retíralo del campo de batalla y vuelve a desplegarlo en cualquier lugar del campo de batalla a 9" o menos del lanzador y sin estar trabado en combate cuerpo a cuerpo (si eliges al propio lanzador, marca su ubicación antes de retirarlo del campo de batalla).
 
-**Lanzamiento crítico [10+]:** Aumenta el alcance al que puede desplegarse el guerrero de 9" a 12".
+**[Lanzamiento crítico](/docs/battles/magic-and-spells#lanzamiento-crítico) [10+]:** Aumenta el alcance al que puede desplegarse el guerrero de 9" a 12".
 
 ### 2 - Perdición
 
 *Hechizo de maldición — Valor de lanzamiento [6+]*
 
-Elige un guerrero enemigo visible a 12" o menos del lanzador para que sea el objetivo. Ese guerrero enemigo queda condenado. Mientras un guerrero enemigo esté condenado, puedes obligarle a repetir una de las siguientes tiradas: una tirada de ataque, una tirada de parada o una tirada de armadura.
+Elige un guerrero enemigo visible a 12" o menos del lanzador para que sea el objetivo. Ese guerrero enemigo queda condenado. Mientras un guerrero enemigo esté condenado, puedes obligarle a repetir una de las siguientes tiradas: una tirada de ataque, una tirada de parada o una [tirada de armadura](/docs/battles/combat-and-actions#1-realizar-una-tirada-de-armadura).
 
 Una vez lo hagas, el guerrero deja de estar condenado.
 
@@ -42,7 +42,7 @@ Después, elige otro guerrero enemigo que esté a 3" o menos del objetivo anteri
 
 *Hechizo de truco — Valor de lanzamiento [8+]*
 
-Coloca la plantilla de explosión centrada en el suelo del campo de batalla a 12" o menos del lanzador. Después, desvía la plantilla de explosión d6". Puedes elegir d3 guerreros amigos en Reserva para desplegarlos en el suelo del campo de batalla, dentro de la plantilla y sin estar trabados en combate cuerpo a cuerpo.
+Coloca la [plantilla de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) centrada en el suelo del campo de batalla a 12" o menos del lanzador. Después, desvía la plantilla de explosión d6". Puedes elegir d3 guerreros amigos en Reserva para desplegarlos en el suelo del campo de batalla, dentro de la plantilla y sin estar trabados en combate cuerpo a cuerpo.
 
 **Lanzamiento crítico [12+]:** Aumenta el alcance de 12" a 15".
 
@@ -78,7 +78,7 @@ Después, la explosión se desvía d6" de nuevo, y cada guerrero en su área es 
 
 *Hechizo de ataque — Valor de lanzamiento [7+]*
 
-Coloca la plantilla de llamas desde el lanzador. Cada guerrero en su área es tomado como objetivo y recibe el siguiente ataque:
+Coloca la [plantilla de llamas](/docs/battles/weapon-traits-and-templates#plantilla-de-llamas) desde el lanzador. Cada guerrero en su área es tomado como objetivo y recibe el siguiente ataque:
 
 | Pen. | Daño |
 | :---: | :---: |
@@ -90,7 +90,7 @@ Coloca la plantilla de llamas desde el lanzador. Cada guerrero en su área es to
 
 *Hechizo de encantamiento — Valor de lanzamiento [7+]*
 
-Elige un guerrero amigo a 6" o menos del lanzador para que sea el objetivo, y después elige 1 de las armas cuerpo a cuerpo del objetivo para que sea fétida hasta el final de la ronda. Mientras un arma sea fétida, gana los rasgos de arma Arcana y Veneno.
+Elige un guerrero amigo a 6" o menos del lanzador para que sea el objetivo, y después elige 1 de las armas cuerpo a cuerpo del objetivo para que sea fétida hasta el final de la ronda. Mientras un arma sea fétida, gana los rasgos de arma [Arcana](/docs/battles/weapon-traits-and-templates#arcana) y [Veneno](/docs/battles/weapon-traits-and-templates#veneno).
 
 **Lanzamiento crítico [10+]:** Aumenta el alcance del hechizo de 6" a 12".
 
@@ -142,5 +142,5 @@ Consulta las reglas completas en las Reglas básicas.
 
 | Rasgo | Efecto |
 | :--- | :--- |
-| **Arcana** | Impactos críticos con 5+ |
-| **Veneno** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o si queda 1 de vida |
+| **[Arcana](/docs/battles/weapon-traits-and-templates#arcana)** | Impactos críticos con 5+ |
+| **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o si queda 1 de vida |

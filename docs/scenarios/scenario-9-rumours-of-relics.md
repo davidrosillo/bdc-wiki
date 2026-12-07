@@ -14,9 +14,9 @@ No two battles are ever the same. One player rolls on the twist table below to d
 
 ### The Rumours
 
-The underdog rolls 3 times on the Relic table (pg xx) and announces the results. These are the rumours of the Relic to be found here. The underdog has learned 1 of the rumours to be false, they pick 1 of rumours and it is removed. They label the remaining 2 rumours as the 1st rumour and the 2nd rumour.
+The underdog rolls 3 times on the Relic table and announces the results. These are the rumours of the Relic to be found here. The underdog has learned 1 of the rumours to be false, they pick 1 of rumours and it is removed. They label the remaining 2 rumours as the 1st rumour and the 2nd rumour.
 
-If either rumour is the Legendary Blade (pg xx), do not determine its properties until after the battle.
+If either rumour is the Legendary Blade, do not determine its properties until after the battle.
 
 ### The Battlefield
 
@@ -97,5 +97,5 @@ If the battle ends and a vault is yet to be opened, the warband that claims it i
 | 2 | **2 - ARCANE WARDS**<br /><br />Each time an attempt to open the vault fails, each fighter within 3" of the vault suffers 1 damage. |
 | 3 | **3 - VAULT KEYS**<br /><br />Keys are required to open each vault. Starting with the underdog, each player places 1 treasure token within 6" horizontally of the centre of the battlefield. These treasure tokens are worth no silver, however, a warband cannot attempt to open a vault unless a friendly fighter carrying a treasure token is within 3" of the vault. |
 | 4 | **4 - FIRST TO ARRIVE**<br /><br />During deployment, the underdog can set up fighters from their battle group wholly within 12" horizontally of their entry point instead of 6". |
-| 5 | **5 - ELDRITCH STORM**<br /><br />An intense magical storm rages in the skies above. Add 1 to casting rolls this battle. In addition, each time a spell miscasts, the result is Arcane Explosion (do not roll on the miscast table). |
+| 5 | **5 - ELDRITCH STORM**<br /><br />An intense magical storm rages in the skies above. Add 1 to casting rolls this battle. In addition, each time a spell miscasts, the result is [[Arcane](/docs/battles/weapon-traits-and-templates#arcane)](/docs/battles/weapon-traits-and-templates#arcane) Explosion (do not roll on the miscast table). |
 | 6 | **6 - RICHES GALORE**<br /><br />Each vault has 3 treasure tokens placed within 3" of it. The players alternate placing these treasure tokens, starting with the underdog. |

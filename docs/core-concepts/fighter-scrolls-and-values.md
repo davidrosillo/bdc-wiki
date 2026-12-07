@@ -48,7 +48,7 @@ Similar to the Blade value, a fighter’s Bow value determines how skilled they 
 
 A fighter’s Armour value determines how likely enemy attacks will be deflected by their armour, keeping the fighter safe from harm. The lower the number the better. A value of `6+` represents minimal armour (such as robes or padded cloth). A value of `3+` represents heavy armour with a shield.
 
-Most fighters will have an Armour value of `6+` when recruited to your warband. You will have the option to improve their Armour value by equipping them with armour and shields (see pg xx).
+Most fighters will have an Armour value of `6+` when recruited to your warband. You will have the option to improve their Armour value by equipping them with armour and shields.
 
 #### Improving and Worsening Armour
 
@@ -84,7 +84,7 @@ During the battle you will need to keep track of how much life each of your figh
 
 Some rules, such as healing potions or spells, may heal a fighter. Healing a fighter restores life reduced by damage, but a fighter’s life can never exceed their Life value.
 
-When a fighter’s life is reduced to zero they are **taken down** and removed from the battlefield. The fighter hasn’t necessarily been killed, after the battle an injury roll is made for them to determine their fate (see pg xx).
+When a fighter’s life is reduced to zero they are **taken down** and removed from the battlefield. The fighter hasn’t necessarily been killed, after the battle an injury roll is made for them to determine their fate.
 
 ### Bloodied
 

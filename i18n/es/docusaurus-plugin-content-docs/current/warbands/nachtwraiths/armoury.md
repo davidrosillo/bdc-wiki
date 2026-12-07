@@ -18,7 +18,7 @@ title: Armería Espectral
 | Daga | 10p |
 | Mayal | 14p |
 | Gran Garrote/Martillo de guerra | 38p |
-| Hacha Pesada | 42p |
+| Hacha [[Pesada](/docs/battles/weapon-traits-and-templates#pesada)](/docs/battles/weapon-traits-and-templates#pesada) | 42p |
 | Mayal Pesado | 38p |
 | Guadaña | 22p |
 | Lanza | 16p |
@@ -104,24 +104,24 @@ Puedes usar cualquier arma para representar el Arma encantada.
 
 | Nombre | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| Báculo arcano | 2 | - | 1 | d3 | Arcana, Mano torpe | 10p |
-| Hacha | 3 | -1 | 1 | d3 | Mano torpe | 16p |
-| Garrote/Maza/Martillo | 3 | - | 1 | d3 | Contundente, Mano torpe | 14p |
-| Daga | 3 | - | 1 | d3 | Mano torpe | 10p |
-| Arma encantada | 3 | -1 | 1 | d3 | Arcana | 26p |
-| Hacha del Verdugo | 3 | -2 | 2 | d3+2 | A dos manos, Aparatosa | - |
-| Mayal | 3 | - | 1 | d3 | Mano torpe, Envolvente | 14p |
-| Gran Garrote/Martillo de guerra | 3 | -1 | 2 | d3+1 | Contundente, A dos manos, Aparatosa | 38p |
-| Alabarda | 3 | -1 | 1 | d3+1 | Preparada, Arma de asta, A dos manos | 34p |
-| Hacha Pesada | 3 | -2 | 2 | d3+1 | A dos manos, Aparatosa | 42p |
-| Mayal Pesado | 3 | -1 | 2 | d3+1 | A dos manos, Aparatosa, Envolvente | 38p |
-| Guadaña | 3 | - | 1 | d3+1 | Barrido, A dos manos | 22p |
-| Lanza | 3 | - | 1 | d3 | Preparada, Arma de asta, A dos manos | 16p |
-| Garras espectrales | 5 | - | 1 | d3 | Arcana, Arma natural, Veneno | - |
-| Toque espectral | 3 | - | 1 | d3 | Arcana, Arma natural, Veneno | - |
-| Espada | 3 | - | 1 | d3 | Guardia, Mano torpe | 18p |
-| Pezuñas aplastantes | 2 | - | 1 | d3 | Arma natural | - |
-| Mandoble | 3 | -1 | 2 | d3+1 | Guardia, A dos manos, Aparatosa | 42p |
+| Báculo arcano | 2 | - | 1 | d3 | [[Arcana](/docs/battles/weapon-traits-and-templates#arcana)](/docs/battles/weapon-traits-and-templates#arcana), [[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
+| Hacha | 3 | -1 | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 16p |
+| Garrote/Maza/Martillo | 3 | - | 1 | d3 | [[Contundente](/docs/battles/weapon-traits-and-templates#contundente)](/docs/battles/weapon-traits-and-templates#contundente), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 14p |
+| Daga | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
+| Arma encantada | 3 | -1 | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana) | 26p |
+| Hacha del Verdugo | 3 | -2 | 2 | d3+2 | [[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)](/docs/battles/weapon-traits-and-templates#aparatosa) | - |
+| Mayal | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe), [[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)](/docs/battles/weapon-traits-and-templates#envolvente) | 14p |
+| Gran Garrote/Martillo de guerra | 3 | -1 | 2 | d3+1 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 38p |
+| Alabarda | 3 | -1 | 1 | d3+1 | [[Preparada](/docs/battles/weapon-traits-and-templates#preparada)](/docs/battles/weapon-traits-and-templates#preparada), [[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 34p |
+| Hacha [Pesada](/docs/battles/weapon-traits-and-templates#pesada) | 3 | -2 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 42p |
+| Mayal Pesado | 3 | -1 | 2 | d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa), [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | 38p |
+| Guadaña | 3 | - | 1 | d3+1 | Barrido, [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 22p |
+| Lanza | 3 | - | 1 | d3 | [Preparada](/docs/battles/weapon-traits-and-templates#preparada), [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 16p |
+| Garras espectrales | 5 | - | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)](/docs/battles/weapon-traits-and-templates#arma-natural), [[Veneno](/docs/battles/weapon-traits-and-templates#veneno)](/docs/battles/weapon-traits-and-templates#veneno) | - |
+| Toque espectral | 3 | - | 1 | d3 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural), [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | - |
+| Espada | 3 | - | 1 | d3 | [[Guardia](/docs/battles/weapon-traits-and-templates#guardia)](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 18p |
+| Pezuñas aplastantes | 2 | - | 1 | d3 | [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural) | - |
+| Mandoble | 3 | -1 | 2 | d3+1 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 42p |
 
 ---
 
@@ -129,7 +129,7 @@ Puedes usar cualquier arma para representar el Arma encantada.
 
 | Nombre | Alcance | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| Ballesta maldita | 20" | 1 | -1 | 1 | d6 | Arcana, Rara: 0-5, Recarga, A dos manos | 30p |
+| Ballesta maldita | 20" | 1 | -1 | 1 | d6 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana), Rara: 0-5, [[Recarga](/docs/battles/weapon-traits-and-templates#recarga)](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 30p |
 
 ---
 
@@ -139,20 +139,20 @@ Consulta las reglas completas en el Capítulo 2.
 
 | Rasgo | Efecto |
 | :--- | :--- |
-| **Arcana** | Impactos críticos con 5+ |
-| **Contundente** | Los impactos críticos infligen 1 de daño aunque se salven |
-| **Preparada** | Iniciativa contra guerreros que cargan |
-| **Guardia** | 1 fallo puede parar un impacto |
-| **Arma natural** | No puede parar |
-| **Mano torpe** | Puede usarse en mano torpe: 1 ataque |
-| **Veneno** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o quedar con 1 de vida |
-| **Arma de asta** | Puede equiparse con un Objeto sostenido, gana Aparatosa |
+| **[Arcana](/docs/battles/weapon-traits-and-templates#arcana)** | Impactos críticos con 5+ |
+| **[Contundente](/docs/battles/weapon-traits-and-templates#contundente)** | Los impactos críticos infligen 1 de daño aunque se salven |
+| **[Preparada](/docs/battles/weapon-traits-and-templates#preparada)** | Iniciativa contra guerreros que cargan |
+| **[Guardia](/docs/battles/weapon-traits-and-templates#guardia)** | 1 fallo puede parar un impacto |
+| **[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
+| **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
+| **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o quedar con 1 de vida |
+| **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) |
 | **Rara** | Limitada por el número indicado |
-| **Recarga** | Renuncia a un Movimiento o Acción para recargar |
+| **[Recarga](/docs/battles/weapon-traits-and-templates#recarga)** | Renuncia a un Movimiento o Acción para recargar |
 | **Barrido** | Los impactos críticos también infligen 1 de daño a otro guerrero enemigo a 2" o menos del atacante |
-| **A dos manos** | 1 por guerrero. Sin ataque en mano torpe |
-| **Aparatosa** | -1 a las tiradas de ataque |
-| **Envolvente** | No puede parar ni ser parada |
+| **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque en mano torpe |
+| **[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)** | -1 a las tiradas de ataque |
+| **[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)** | No puede parar ni ser parada |
 
 ---
 
@@ -183,7 +183,7 @@ Una vez por batalla, después de que este guerrero haya realizado una tirada de 
 
 Mientras este guerrero esté en el campo de batalla, puedes repetir las tiradas de huida.
 
-Puedes repetir los chequeos de Voluntad realizados por guerreros aliados mientras estén a 12" o menos de este guerrero y este guerrero sea visible para ellos.
+Puedes repetir los [chequeos de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) realizados por guerreros aliados mientras estén a 12" o menos de este guerrero y este guerrero sea visible para ellos.
 
 ### Farol del Crepúsculo
 *Objeto sostenido, 4 monedas de plata*
@@ -193,7 +193,7 @@ Empeora en 1 el valor de Armadura de los guerreros enemigos Humanos y Semihumano
 ### Fuegos Fatuos Protectores
 *Objeto, 10 monedas de plata*
 
-Una vez por batalla, puedes repetir una tirada de armadura realizada para este guerrero.
+Una vez por batalla, puedes repetir una [tirada de armadura](/docs/battles/combat-and-actions#1-realizar-una-tirada-de-armadura) realizada para este guerrero.
 
 :::info Objetos sostenidos
 Algunos objetos tienen la palabra clave **Objeto sostenido** (p. ej., Escudos). Estos objetos cuentan para el número de armas cuerpo a cuerpo con las que puede equiparse un guerrero en lugar del número de objetos. Además, tienen la siguiente regla:

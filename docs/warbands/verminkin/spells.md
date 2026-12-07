@@ -12,7 +12,7 @@ sidebar_position: 3
 
 Pick a visible friendly fighter within 3" of the caster, remove them from the battlefield and set them up again, anywhere on the battlefield within 9" of the caster and not engaged in melee, (if you pick the caster themselves, mark their location before removing them from the battlefield).
 
-**Critical Cast [10+]:** Increase the range the fighter can be set up from 9" to 12".
+**[Critical Cast](/docs/battles/magic-and-spells#critical-cast) [10+]:** Increase the range the fighter can be set up from 9" to 12".
 
 ### 2 - Doom
 
@@ -90,7 +90,7 @@ Place the flame template from the caster. Each fighter in its area is targeted a
 
 *Enchant Spell — Casting Value [7+]*
 
-Pick a friendly fighter within 6" of the caster to be the target, then pick 1 of the target's melee weapons to be fetid until the end of the round. While a weapon is fetid it gains the Arcane and Poison weapon traits.
+Pick a friendly fighter within 6" of the caster to be the target, then pick 1 of the target's melee weapons to be fetid until the end of the round. While a weapon is fetid it gains the [Arcane](/docs/battles/weapon-traits-and-templates#arcane) and [Poison](/docs/battles/weapon-traits-and-templates#poison) weapon traits.
 
 **Critical Cast [10+]:** Increase the range of the spell from 6" to 12".
 
@@ -142,5 +142,5 @@ See the full rules in the Core Rules.
 
 | Trait | Effect |
 | :--- | :--- |
-| **Arcane** | Critical hits on 5+ |
-| **Poison** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |
+| **[Arcane](/docs/battles/weapon-traits-and-templates#arcane)** | Critical hits on 5+ |
+| **[Poison](/docs/battles/weapon-traits-and-templates#poison)** | Critical hits poison. Suffer 1 damage when activated. Ends when healed or 1 life remains |

@@ -33,7 +33,7 @@ Empezando por el guerrero atacante, ambos jugadores eligen un arma cuerpo a cuer
 
 #### Arma de mano torpe
 
-Si un guerrero no está armado con un arma a dos manos, puede elegirse una segunda arma cuerpo a cuerpo con el rasgo de arma Mano torpe para que la utilice (por ejemplo, una Espada y un Mangual). A esta segunda arma se la denomina arma de mano torpe.
+Si un guerrero no está armado con un arma a dos manos, puede elegirse una segunda arma cuerpo a cuerpo con el rasgo de arma [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) para que la utilice (por ejemplo, una Espada y un Mangual). A esta segunda arma se la denomina arma de mano torpe.
 
 ### 3. Determinar la Iniciativa
 
@@ -81,9 +81,9 @@ Si un guerrero no tiene ningún arma cuerpo a cuerpo, utiliza el arma cuerpo a c
 
 | Arma | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Golpe desarmado** | 2 | - | 1 | 1 | Arma natural |
+| **Golpe desarmado** | 2 | - | 1 | 1 | [[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)](/docs/battles/weapon-traits-and-templates#arma-natural) |
 
-**Recordatorios de rasgos de arma** *(Consulta las reglas completas en las págs. xx-xx.)*
+**Recordatorios de rasgos de arma** *(Consulta las reglas completas.)*
 
 - **Arma natural:** No puede parar
 
@@ -115,7 +115,7 @@ Por cada ataque que no haya sido salvado por la armadura del objetivo, el objeti
 
 ## Ejemplo de acción de ataque cuerpo a cuerpo
 
-Es la activación del Mercenario del Gremio. Ha realizado un movimiento de carga y ha terminado trabado en cuerpo a cuerpo con un Guerrero Alimaña enemigo.
+Es la activación del Mercenario del Gremio. Ha realizado un [movimiento de carga](/docs/battles/moving#movimiento-de-carga) y ha terminado trabado en cuerpo a cuerpo con un Guerrero Alimaña enemigo.
 
 El Mercenario del Gremio está equipado con una Espada, Escudo y Coraza (lo que le otorga un valor de Armadura de 4+). El Guerrero Alimaña está equipado con un Hacha y una Daga. Tiene un valor de Armadura de 6+.
 
@@ -158,7 +158,7 @@ Las tiradas de ataque para el Hacha del Guerrero Alimaña son 5, 5, 6; lo que re
 
 Ahora los guerreros se alternan para realizar ataques o paradas.
 
-- **(I):** El Mercenario del Gremio tiene la iniciativa y toma el primer turno. Elige parar. Normalmente, para parar, el guerrero debe descartar una de sus tiradas de ataque exitosas. Sin embargo, la Espada tiene el rasgo de arma Guardia, que permite al guerrero descartar un fallo para parar un impacto.
+- **(I):** El Mercenario del Gremio tiene la iniciativa y toma el primer turno. Elige parar. Normalmente, para parar, el guerrero debe descartar una de sus tiradas de ataque exitosas. Sin embargo, la Espada tiene el rasgo de arma [Guardia](/docs/battles/weapon-traits-and-templates#guardia), que permite al guerrero descartar un fallo para parar un impacto.
   Descarta su fallo y realiza una tirada de parada. Es un éxito. Elige parar uno de los impactos realizados por el Hacha del Guerrero Alimaña, ya que tiene mejor valor de Penetración que la Daga. Ese impacto se descarta.
 - **(II):** Ahora es el turno del Guerrero Alimaña. Realiza un ataque con el impacto restante del Hacha. El Mercenario del Gremio falla su tirada de armadura y sufre daño igual al valor de Daño del Hacha (1). Al Mercenario del Gremio le quedan ahora 3 puntos de Vida.
 - **(III):** Es el turno del Mercenario del Gremio. Ataca con su impacto crítico. El Guerrero Alimaña falla la tirada de armadura. El valor de Daño crítico de una Espada es 1d3. El jugador que controla al Mercenario del Gremio tira un dado para determinar el daño y saca un 3. El Guerrero Alimaña sufre 3 de daño y le queda 1 punto de Vida.
@@ -185,7 +185,7 @@ Un guerrero puede realizar una acción de ocultarse si:
 Si lo hace, queda oculto (coloca un marcador junto al guerrero para indicarlo). Mientras un guerrero esté oculto, no es visible para los guerreros enemigos que tengan la visión obstruida hacia él. El guerrero permanece oculto hasta el inicio de su siguiente activación. Si un guerrero oculto se mueve y deja de tocar escenografía, o queda a 3" o menos de un guerrero enemigo, deja de estar oculto.
 
 :::info Ejemplo
-El guerrero se mueve tras el muro y usa la acción de ocultarse. Como está obstruido para el Arquero y a más de 3" de distancia, no es visible para él y no puede ser objetivo de un ataque a distancia (pág. xx).
+El guerrero se mueve tras el muro y usa la acción de ocultarse. Como está obstruido para el Arquero y a más de 3" de distancia, no es visible para él y no puede ser objetivo de un ataque a distancia.
 :::
 
 
@@ -206,7 +206,7 @@ El jugador que controla al guerrero elige un arma a distancia con la que esté e
 
 El objetivo debe estar dentro del valor de Alcance del arma utilizada y debe ser el guerrero enemigo visible más cercano que no esté trabado en cuerpo a cuerpo.
 
-Si el guerrero enemigo válido más cercano está obstruido (pág. xx), puede elegirse en su lugar al guerrero enemigo válido más cercano que no esté obstruido.
+Si el guerrero enemigo válido más cercano está obstruido, puede elegirse en su lugar al guerrero enemigo válido más cercano que no esté obstruido.
 
 ### 2. Realizar tiradas de ataque
 
@@ -220,7 +220,7 @@ Si el guerrero atacante está 3" o más en vertical por encima del objetivo, el 
 
 Las tiradas de ataque con un 6 natural tienen éxito y logran un impacto crítico. Además, cada tirada de ataque que iguale o supere el valor de Arco del guerrero tiene éxito y logra un impacto. Todas las demás tiradas de ataque son fallos.
 
-Cada ataque se resuelve (pág. xx) y luego la acción termina.
+Cada ataque se resuelve y luego la acción termina.
 
 ---
 

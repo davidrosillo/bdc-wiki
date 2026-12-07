@@ -31,17 +31,17 @@ Cada arma tiene un perfil que detalla sus valores y rasgos de arma. A continuaci
 
 | Nombre | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| Garrote | 3 | - | 1 | d3 | Contundente, Mano torpe | 14p |
-| Daga | 3 | - | 1 | d3 | Mano torpe | 10p |
-| Espada | 3 | - | 1 | d3 | Guardia, Mano torpe | 18p |
+| Garrote | 3 | - | 1 | d3 | [[Contundente](/docs/battles/weapon-traits-and-templates#contundente)](/docs/battles/weapon-traits-and-templates#contundente), [[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)](/docs/battles/weapon-traits-and-templates#mano-torpe) | 14p |
+| Daga | 3 | - | 1 | d3 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 10p |
+| Espada | 3 | - | 1 | d3 | [[Guardia](/docs/battles/weapon-traits-and-templates#guardia)](/docs/battles/weapon-traits-and-templates#guardia), [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | 18p |
 
 ### Armas a distancia
 
 | Nombre | Alcance | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma | Plata |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| Ballesta de mano | 12" | 1 | - | 1 | d6 | Recarga | 16p |
-| Arco largo | 28" | 1 | -1 | d3 | d6 | Pesada, A dos manos | 26p |
-| Rifle largo | 30" | 1 | -2 | 2 | d6+2 | Pesada, Encasquillamiento, A dos manos, Aparatosa | 90p |
+| Ballesta de mano | 12" | 1 | - | 1 | d6 | [[Recarga](/docs/battles/weapon-traits-and-templates#recarga)](/docs/battles/weapon-traits-and-templates#recarga) | 16p |
+| Arco largo | 28" | 1 | -1 | d3 | d6 | [[Pesada](/docs/battles/weapon-traits-and-templates#pesada)](/docs/battles/weapon-traits-and-templates#pesada), [[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 26p |
+| Rifle largo | 30" | 1 | -2 | 2 | d6+2 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [[Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento)](/docs/battles/weapon-traits-and-templates#encasquillamiento), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)](/docs/battles/weapon-traits-and-templates#aparatosa) | 90p |
 
 ---
 
@@ -57,7 +57,7 @@ El valor de Ataques de un arma determina cuántos dados se tiran cada vez que se
 
 ### Penetración
 
-El valor de Penetración de un arma representa la eficacia con la que el arma puede atravesar la armadura. El valor es negativo y modifica las tiradas de armadura realizadas por el objetivo de un ataque.
+El valor de Penetración de un arma representa la eficacia con la que el arma puede atravesar la armadura. El valor es negativo y modifica las [tiradas de armadura](/docs/battles/combat-and-actions#1-realizar-una-tirada-de-armadura) realizadas por el objetivo de un ataque.
 
 #### Mejorar y empeorar la Penetración
 
@@ -73,20 +73,20 @@ El valor de Daño de un arma determina cuántos puntos de vida pierde un guerrer
 
 ### Rasgos de arma
 
-Las armas pueden tener 1 o más rasgos de arma. Por ejemplo, el Garrote tiene los rasgos de arma Contundente y Mano torpe. Puedes encontrar las reglas completas de todos los distintos rasgos de arma en las páginas xx-xx.
+Las armas pueden tener 1 o más rasgos de arma. Por ejemplo, el Garrote tiene los rasgos de arma Contundente y Mano torpe. Puedes encontrar las reglas completas de todos los distintos rasgos de arma.
 
 ### Recordatorios de rasgos de arma
 
 En las páginas con armas suele haber un recuadro de Recordatorios de rasgos de arma. No son las reglas completas, sino un recordatorio abreviado de cómo funciona la regla. Por ejemplo:
 
 :::info[Recordatorios de rasgos de arma]
-Consulta las reglas completas en las páginas xx-xx.
+Consulta las reglas completas.
 
 | Rasgo | Recordatorio |
 | :--- | :--- |
-| **Contundente** | Los impactos críticos infligen 1 de daño si se salvan |
-| **Guardia** | 1 fallo puede desviar un impacto |
-| **Mano torpe** | 1 ataque |
+| **[Contundente](/docs/battles/weapon-traits-and-templates#contundente)** | Los impactos críticos infligen 1 de daño si se salvan |
+| **[Guardia](/docs/battles/weapon-traits-and-templates#guardia)** | 1 fallo puede desviar un impacto |
+| **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | 1 ataque |
 :::
 
 ### Plata
@@ -129,9 +129,9 @@ Una vez por batalla, después de que este guerrero haya realizado una tirada de 
 
 *Objeto en mano, Raro: 0-1, 25 monedas de plata*
 
-Mientras este guerrero esté en el campo de batalla, puedes repetir los chequeos de huida.
+Mientras este guerrero esté en el campo de batalla, puedes repetir los [chequeos de huida](/docs/battles#5-chequeo-de-huida).
 
-Puedes repetir los chequeos de Voluntad realizados por guerreros amigos mientras estén a 12" o menos de este guerrero y este guerrero sea visible para ellos.
+Puedes repetir los [chequeos de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) realizados por guerreros amigos mientras estén a 12" o menos de este guerrero y este guerrero sea visible para ellos.
 
 ### Escudo
 
@@ -161,13 +161,13 @@ Los tipos de terreno son: terreno bajo, terreno alto, plataformas, escaleras, ve
 
 *P. ej., escombros, muros bajos, vallas*
 
-Cualquier parte de un elemento de escenografía de menos de 1,5" de altura es **terreno bajo**. Cómo se mueven los guerreros a través del terreno bajo se detalla en la pág. xx.
+Cualquier parte de un elemento de escenografía de menos de 1,5" de altura es **terreno bajo**. Cómo se mueven los guerreros a través del terreno bajo se detalla.
 
 ### Terreno alto
 
 *P. ej., muros altos, paredes de un edificio*
 
-Cualquier muro de 1,5" o más de altura es **terreno alto**. El terreno alto puede escalarse (ver pág. xx).
+Cualquier muro de 1,5" o más de altura es **terreno alto**. El terreno alto puede escalarse.
 
 ### Plataformas
 
@@ -179,13 +179,13 @@ Cualquier superficie horizontalmente plana en un elemento de escenografía con u
 
 Cuando un guerrero a ½" o menos del borde de una plataforma abierta (es decir, un borde que no esté cerrado por un muro o valla) sufre daño, existe la posibilidad de que caiga.
 
-Después de resolver la acción, el guerrero debe superar un chequeo de Iniciativa; de lo contrario, es movido fuera de la plataforma por la ruta más corta y cae (ver pág. xx).
+Después de resolver la acción, el guerrero debe superar un chequeo de Iniciativa; de lo contrario, es movido fuera de la plataforma por la ruta más corta y cae.
 
 Esta regla no afecta a los guerreros con la palabra clave Volar.
 
 ### Escaleras, ventanas y puertas
 
-La escenografía puede tener escaleras, ventanas o puertas. Cada una tiene reglas especiales para el movimiento, tal como se trata en la pág. xx.
+La escenografía puede tener escaleras, ventanas o puertas. Cada una tiene reglas especiales para el movimiento, tal como se trata.
 
 ### Terreno mortal
 

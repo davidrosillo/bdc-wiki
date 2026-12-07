@@ -17,8 +17,8 @@ title: Gremio de Mercenarios
 
 Esta sección incluye todas las reglas para reclutar una banda del Gremio de Mercenarios:
 
-- **Orígenes**
-- **Bastiones**
+- [**Orígenes**](#orígenes)
+- [**Bastiones**](#bastiones)
 - **Mejoras de bastión**
 - **Lista de guerreros del Gremio de Mercenarios**
 - **[La Armería del Gremio](./armoury)**
@@ -30,7 +30,7 @@ Esta sección incluye todas las reglas para reclutar una banda del Gremio de Mer
 
 ## Orígenes
 
-Antes de contratar a ningún guerrero, elige un origen para tu banda y anótalo en tu lista de banda. Cada origen incluye diferentes reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
+Antes de contratar a ningún guerrero, elige un origen para tu banda y anótalo en tu [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles). Cada origen incluye diferentes reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
 
 ### Espadas a sueldo
 
@@ -64,7 +64,7 @@ Liderada por un Alto Hechicero del Gremio, esta expedición a la Ciudad ha sido 
 
 ## Bastiones
 
-Toda banda del Gremio de Mercenarios controla uno de los siguientes bastiones durante la campaña. El bastión viene determinado por el origen elegido para la banda. Puedes encontrar más información sobre los bastiones en el Capítulo 5, en la página xx.
+Toda banda del Gremio de Mercenarios controla uno de los siguientes bastiones durante la campaña. El bastión viene determinado por el origen elegido para la banda. Puedes encontrar más información sobre los bastiones en el Capítulo 5,.
 
 ### Cuartel del Gremio
 
@@ -72,7 +72,7 @@ Toda banda del Gremio de Mercenarios controla uno de los siguientes bastiones du
 
 **Reglas especiales:**
 
-- **Instrucción de combate:** En el paso 3 de la secuencia posterior a la batalla puedes elegir hasta 3 Secuaces amigos para entrenar. Cada uno de esos guerreros gana d6 de experiencia adicional.
+- **Instrucción de combate:** En el paso 3 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence) puedes elegir hasta 3 Secuaces amigos para entrenar. Cada uno de esos guerreros gana d6 de experiencia adicional.
 - **Deseosos de demostrar su valía:** En el paso 6 de la secuencia posterior a la batalla, tira un dado. Con un 6, un Recluta del Gremio llega al Cuartel del Gremio. Puedes reclutar a un Recluta del Gremio para tu banda por 0 monedas de plata.
 
 ### Mansión en ruinas
@@ -90,8 +90,8 @@ Toda banda del Gremio de Mercenarios controla uno de los siguientes bastiones du
 
 **Reglas especiales:**
 
-- **Expiación por el pecado:** Si tu banda perdió la batalla, en el paso 3 de la secuencia posterior a la batalla realiza un chequeo de Voluntad por cada Cazador de Brujas y Sacerdote de tu banda. Si lo superan, ganan 5 de experiencia adicional.
-- **Reliquias sagradas:** Lleva la cuenta de cuántos Campeones y Líderes enemigos No Muertos y Demonios son abatidos en batalla contra tu banda. Cada vez que la cuenta alcance un múltiplo de 10, el Gremio de Cazadores de Brujas te recompensa con una reliquia sagrada; puedes tirar una vez en la tabla de Reliquias (pág. xx).
+- **Expiación por el pecado:** Si tu banda perdió la batalla, en el paso 3 de la secuencia posterior a la batalla realiza un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) por cada Cazador de Brujas y Sacerdote de tu banda. Si lo superan, ganan 5 de experiencia adicional.
+- **Reliquias sagradas:** Lleva la cuenta de cuántos Campeones y Líderes enemigos No Muertos y Demonios son abatidos en batalla contra tu banda. Cada vez que la cuenta alcance un múltiplo de 10, el Gremio de Cazadores de Brujas te recompensa con una reliquia sagrada; puedes tirar una vez en la [tabla de Reliquias](/docs/campaigns/relics).
 
 ### Biblioteca Oculta
 
@@ -106,7 +106,7 @@ Toda banda del Gremio de Mercenarios controla uno de los siguientes bastiones du
 
 ## Mejoras de bastión
 
-Durante la campaña, las bandas del Gremio de Mercenarios podrán mejorar su bastión con las siguientes mejoras de bastión. Puedes encontrar más información sobre las mejoras de bastión en la página xx:
+Durante la campaña, las bandas del Gremio de Mercenarios podrán mejorar su bastión con las siguientes [mejoras de bastión](/docs/campaigns/strongholds-and-holdings#mejorar-tu-bastión). Puedes encontrar más información sobre las mejoras de bastión:
 
 ### Oratorio
 
@@ -118,7 +118,7 @@ Durante la campaña, las bandas del Gremio de Mercenarios podrán mejorar su bas
 
 *Equipada con estanterías de hierbas secas, frascos de cristal y curiosos preparados, esta sala da servicio a un boticario al que empleas para elaborar pociones y remedios.*
 
-- **La poción del boticario:** En el paso 6 de la secuencia posterior a la batalla recibes 1 Tónico curativo (pág. xx).
+- **La poción del boticario:** En el paso 6 de la secuencia posterior a la batalla recibes 1 Tónico curativo.
 
 ### Perreras
 

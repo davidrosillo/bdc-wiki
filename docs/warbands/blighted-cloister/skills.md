@@ -20,7 +20,7 @@ Once per battle, when a friendly Demon fighter would be set up from reserve, the
 
 Once per battle, if this fighter is not engaged, this fighter can use the following bonus action:
 
-- **Rite of Contagion [Bonus Action]:** Each enemy fighter within 12" of this fighter must pass a Willpower test else suffer 1 point of damage and be poisoned (See the Poison weapon trait).
+- **Rite of Contagion [Bonus Action]:** Each enemy fighter within 12" of this fighter must pass a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) else suffer 1 point of damage and be poisoned (See the [Poison](/docs/battles/weapon-traits-and-templates#poison) weapon trait).
 
 ### Last Rites
 

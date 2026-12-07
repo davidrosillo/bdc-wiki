@@ -28,7 +28,7 @@ Esta sección incluye todas las reglas para reclutar una banda de Nachtwraiths. 
 
 ## Orígenes
 
-Antes de reclutar cualquier guerrero, elige un origen para tu banda y anótalo en tu lista de banda. Cada origen incluye diferentes reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
+Antes de reclutar cualquier guerrero, elige un origen para tu banda y anótalo en tu [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles). Cada origen incluye diferentes reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
 
 ### Aldea Masacrada
 
@@ -72,8 +72,8 @@ En las noches en que la luna pálida mengua, el resplandor de la lumbre brota de
 
 **Reglas especiales**
 
-- **Lugar de Reunión:** En el paso 6 de la secuencia posterior a la batalla, tira 2 dados. Si alguno de los resultados es un 6, puedes reclutar una Sombra para tu banda por 0 monedas de plata. Si ambos resultados son un 6, puedes reclutar un Espectro para tu banda por 0 monedas de plata.
-- **Horda de Espectros:** Al determinar si tu banda debe realizar un chequeo de huida, puedes ignorar hasta 3 Miserables de Tumba que estén malheridos o hayan sido abatidos.
+- **Lugar de Reunión:** En el paso 6 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), tira 2 dados. Si alguno de los resultados es un 6, puedes reclutar una Sombra para tu banda por 0 monedas de plata. Si ambos resultados son un 6, puedes reclutar un Espectro para tu banda por 0 monedas de plata.
+- **Horda de Espectros:** Al determinar si tu banda debe realizar un [chequeo de huida](/docs/battles#5-chequeo-de-huida), puedes ignorar hasta 3 Miserables de Tumba que estén [malheridos](/docs/core-concepts/fighter-scrolls-and-values#malherido) o hayan sido abatidos.
 
 ### Torre del Astrónomo
 
@@ -108,7 +108,7 @@ Enclavados bajo las colinas orientales a las afueras de la Ciudad, estos antiguo
 
 ## Mejoras de bastión
 
-Durante la campaña, las bandas de Nachtwraiths podrán mejorar su bastión con las siguientes mejoras de bastión:
+Durante la campaña, las bandas de Nachtwraiths podrán mejorar su bastión con las siguientes [mejoras de bastión](/docs/campaigns/strongholds-and-holdings#mejorar-tu-bastión):
 
 ### Mazmorra del Olvido
 
@@ -139,7 +139,7 @@ Buscas los restos esqueléticos de tus Miserables de Tumba para alojarlos dentro
 
 En las noches de luna, un barquero fantasmal surca los canales de la Ciudad, transportando a cualquier alma dispuesta a pagar su peaje.
 
-- **Pasaje Fluvial:** En cada secuencia posterior a la batalla, ganas 1 repetición de exploración.
+- **Pasaje Fluvial:** En cada secuencia posterior a la batalla, ganas 1 [repetición de exploración](/docs/campaigns/aftermath-sequence#la-tirada-de-exploración).
 
 ### Piedra Imán Amatista
 
@@ -151,8 +151,8 @@ Colocada en lo alto del chapitel de tu bastión, esta roca de cristal oscuro act
 
 Tus miserables son puestos a trabajar, desmontando las baratijas de los vivos para fabricar algo útil.
 
-- **Extracción Arcana:** Lleva la cuenta en tu lista de banda de cuántas Curiosidades vendes. En el paso 6 de la secuencia posterior a la batalla, si la cuenta es de 5 o más, puedes elegir 1 de los siguientes objetos y luego reiniciar la cuenta a 0:
-  - 3 Viales de Veneno
+- **Extracción [Arcana](/docs/battles/weapon-traits-and-templates#arcana):** Lleva la cuenta en tu lista de banda de cuántas Curiosidades vendes. En el paso 6 de la secuencia posterior a la batalla, si la cuenta es de 5 o más, puedes elegir 1 de los siguientes objetos y luego reiniciar la cuenta a 0:
+  - 3 Viales de [Veneno](/docs/battles/weapon-traits-and-templates#veneno)
   - Libro de Ritos Funerarios
   - Edicto de Hechicería
   - Memento Mori de Marfil

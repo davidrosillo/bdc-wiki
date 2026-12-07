@@ -18,7 +18,7 @@ Este capítulo incluye páginas de referencia imprimibles y listas:
 
 ### Antes de la batalla
 
-1. Determinar la banda en desventaja
+1. Determinar la [banda en desventaja](/docs/battles#1-determinar-la-banda-en-desventaja)
 2. Determinar el escenario
 3. Pasos de «Antes de la batalla»
 4. Hechizos preparados
@@ -33,7 +33,7 @@ Este capítulo incluye páginas de referencia imprimibles y listas:
 2. **Paso de inicio de ronda**
 3. **Activación de guerreros**
 4. **Paso de fin de ronda**
-5. **Chequeo de huida** (5+ guerreros malheridos o abatidos, con un resultado de 1)
+5. **Chequeo de huida** (5+ guerreros [malheridos](/docs/core-concepts/fighter-scrolls-and-values#malherido) o abatidos, con un resultado de 1)
 
 ---
 
@@ -52,8 +52,8 @@ Este capítulo incluye páginas de referencia imprimibles y listas:
 | Tipo de movimiento | Reglas |
 | :--- | :--- |
 | **Movimiento normal** | Valor de Movimiento en pulgadas. |
-| **Movimiento de carrera** | +1d6" ◆ No puede terminar a &lt;1" de un enemigo. |
-| **Movimiento de carga** | +1d6" ◆ Debe terminar a &lt;1" de un enemigo. |
+| **[Movimiento de carrera](/docs/battles/moving#movimiento-de-carrera)** | +1d6" ◆ No puede terminar a &lt;1" de un enemigo. |
+| **[Movimiento de carga](/docs/battles/moving#movimiento-de-carga)** | +1d6" ◆ Debe terminar a &lt;1" de un enemigo. |
 | **Movimiento de destrabarse** | Chequeo de Iniciativa ◆ Movimiento de 3" ◆ Debe terminar a &gt;1" de todos los enemigos. |
 
 ---
@@ -94,27 +94,27 @@ Consulta las reglas completas en el Capítulo 2 - Batallas (Rasgos de arma).
 
 | Rasgo | Recordatorio |
 | :--- | :--- |
-| **Arcana** | Impactos críticos con 5+ |
-| **Explosiva** | Plantilla de explosión. El fallo se dispersa 1d6×2" |
-| **Contundente** | Los impactos críticos causan 1 de daño aunque se salven |
-| **Preparada** | Iniciativa contra guerreros que cargan |
-| **Llamas** | Plantilla de llamas. Impacta automáticamente |
-| **Guardia** | 1 fallo puede parar un impacto |
-| **Pesada** | Mover o atacar |
-| **Encasquillamiento** | Con un 1 natural |
-| **Arma natural** | No puede parar |
-| **Mano torpe** | Puede usarse en mano torpe: 1 ataque |
-| **De un solo uso** | 1 ataque por batalla |
-| **Veneno** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al ser curado o quedar con 1 de vida |
-| **Arma de asta** | Puede equiparse con un objeto empuñado, gana Aparatosa |
+| **[[Arcana](/docs/battles/weapon-traits-and-templates#arcana)](/docs/battles/weapon-traits-and-templates#arcana)** | Impactos críticos con 5+ |
+| **[[Explosiva](/docs/battles/weapon-traits-and-templates#explosiva)](/docs/battles/weapon-traits-and-templates#explosiva)** | Plantilla de explosión. El fallo se dispersa 1d6×2" |
+| **[[Contundente](/docs/battles/weapon-traits-and-templates#contundente)](/docs/battles/weapon-traits-and-templates#contundente)** | Los impactos críticos causan 1 de daño aunque se salven |
+| **[[Preparada](/docs/battles/weapon-traits-and-templates#preparada)](/docs/battles/weapon-traits-and-templates#preparada)** | Iniciativa contra guerreros que cargan |
+| **[[Llamas](/docs/battles/weapon-traits-and-templates#llamas)](/docs/battles/weapon-traits-and-templates#llamas)** | Plantilla de llamas. Impacta automáticamente |
+| **[[Guardia](/docs/battles/weapon-traits-and-templates#guardia)](/docs/battles/weapon-traits-and-templates#guardia)** | 1 fallo puede parar un impacto |
+| **[[Pesada](/docs/battles/weapon-traits-and-templates#pesada)](/docs/battles/weapon-traits-and-templates#pesada)** | Mover o atacar |
+| **[[Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento)](/docs/battles/weapon-traits-and-templates#encasquillamiento)** | Con un 1 natural |
+| **[[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
+| **[[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
+| **[[De un solo uso](/docs/battles/weapon-traits-and-templates#de-un-solo-uso)](/docs/battles/weapon-traits-and-templates#de-un-solo-uso)** | 1 ataque por batalla |
+| **[[Veneno](/docs/battles/weapon-traits-and-templates#veneno)](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al ser curado o quedar con 1 de vida |
+| **[[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un objeto empuñado, gana [[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)](/docs/battles/weapon-traits-and-templates#aparatosa) |
 | **Rara** | Limitada por el número indicado |
-| **Recarga** | Renuncia a un movimiento o acción para recargar |
-| **Miedo** | Guerreros no trabados superan chequeo de Voluntad o se dispersan 1d6" |
+| **[[Recarga](/docs/battles/weapon-traits-and-templates#recarga)](/docs/battles/weapon-traits-and-templates#recarga)** | Renuncia a un movimiento o acción para recargar |
+| **[[Miedo](/docs/battles/weapon-traits-and-templates#miedo)](/docs/battles/weapon-traits-and-templates#miedo)** | Guerreros no trabados superan [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o se dispersan 1d6" |
 | **Barrido** | Los impactos críticos también causan 1 de daño a otro guerrero enemigo a 2" o menos del atacante |
-| **A dos manos** | 1 por guerrero. Sin ataque con mano torpe |
-| **Aparatosa** | -1 a las tiradas de ataque |
-| **Descarga** | Múltiples objetivos a 3" o menos |
-| **Envolvente** | No puede parar ni ser parada |
+| **[[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque con mano torpe |
+| **[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)** | -1 a las tiradas de ataque |
+| **[[Descarga](/docs/battles/weapon-traits-and-templates#descarga)](/docs/battles/weapon-traits-and-templates#descarga)** | Múltiples objetivos a 3" o menos |
+| **[[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)](/docs/battles/weapon-traits-and-templates#envolvente)** | No puede parar ni ser parada |
 
 ---
 
@@ -130,7 +130,7 @@ Consulta las reglas completas en el Capítulo 2 - Batallas (Rasgos de arma).
 
 ### Magia y disfunción mágica
 
-- **Canalizar poder:** +1d6 a la tirada de lanzamiento en la siguiente activación.
+- **[Canalizar poder](/docs/battles/magic-and-spells#canalizar-poder):** +1d6 a la tirada de lanzamiento en la siguiente activación.
 - **Lanzar un hechizo:** Tirada de lanzamiento = 1d6 + Voluntad.
 - **Disfunción mágica:**
   - **1 dado:** 1 natural
@@ -138,9 +138,9 @@ Consulta las reglas completas en el Capítulo 2 - Batallas (Rasgos de arma).
 
 | 2d6 | Tirada de disfunción mágica | Efecto |
 | :---: | :--- | :--- |
-| **2** | **Infierno de hechicería** | El hechizo falla ◆ El lanzador es abatido ◆ Centra la plantilla de explosión sobre él ◆ Todos los demás guerreros bajo ella sufren 1d6 de daño. |
+| **2** | **Infierno de hechicería** | El hechizo falla ◆ El lanzador es abatido ◆ Centra la [plantilla de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) sobre él ◆ Todos los demás guerreros bajo ella sufren 1d6 de daño. |
 | **3-5** | **Explosión arcana** | El hechizo falla ◆ Centra la plantilla de explosión sobre él. Todos los guerreros bajo ella sufren 1d3 de daño. |
-| **6-7** | **Magia agotada** | El hechizo falla ◆ El lanzador no puede usar acciones arcanas durante el resto de la batalla. |
+| **6-7** | **Magia agotada** | El hechizo falla ◆ El lanzador no puede usar [acciones arcanas](/docs/battles/magic-and-spells#acción-arcana) durante el resto de la batalla. |
 | **8+** | **Estallido de poder descontrolado** | El lanzador sufre 1d3 de daño ◆ Si no es abatido, el hechizo se lanza de forma crítica. |
 
 ---

@@ -19,7 +19,7 @@ Coloca d3 marcadores de fuego brujo junto al lanzador, hasta un máximo de 3. Un
 | :---: | :---: |
 | - | d3 |
 
-**Lanzamiento crítico [12+]:** Coloca 3 marcadores de fuego brujo junto al lanzador (hasta un máximo de 3) en lugar de d3.
+**[Lanzamiento crítico](/docs/battles/magic-and-spells#lanzamiento-crítico) [12+]:** Coloca 3 marcadores de fuego brujo junto al lanzador (hasta un máximo de 3) en lugar de d3.
 
 ---
 
@@ -59,7 +59,7 @@ Elige a otro guerrero aliado visible a 6" o menos del lanzador como objetivo, re
 
 *Hechizo de ataque — Valor de lanzamiento [9+]*
 
-Coloca la plantilla de explosión centrada en un punto a 12" o menos del lanzador y luego desvía d6".
+Coloca la [plantilla de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) centrada en un punto a 12" o menos del lanzador y luego desvía d6".
 
 Cada guerrero dentro de la plantilla es tomado como objetivo e impactado con el siguiente ataque:
 
@@ -75,7 +75,7 @@ Cada guerrero dentro de la plantilla es tomado como objetivo e impactado con el 
 
 *Hechizo de ataque — Valor de lanzamiento [9+]*
 
-Coloca la plantilla de llamas desde el lanzador. Cada guerrero dentro de la plantilla es tomado como objetivo e impactado con el siguiente ataque:
+Coloca la [plantilla de llamas](/docs/battles/weapon-traits-and-templates#plantilla-de-llamas) desde el lanzador. Cada guerrero dentro de la plantilla es tomado como objetivo e impactado con el siguiente ataque:
 
 | Penetración | Daño |
 | :---: | :---: |
@@ -101,7 +101,7 @@ Elige al guerrero enemigo visible más cercano a 9" o menos del lanzador como ob
 
 *Hechizo de encantamiento — Valor de lanzamiento [7+]*
 
-Elige a un guerrero aliado a 6" o menos del lanzador como objetivo, y luego elige 1 de las armas cuerpo a cuerpo del objetivo para que quede maldita hasta el final de la ronda. Mientras un arma esté maldita, gana los rasgos de arma Arcana y Veneno.
+Elige a un guerrero aliado a 6" o menos del lanzador como objetivo, y luego elige 1 de las armas cuerpo a cuerpo del objetivo para que quede maldita hasta el final de la ronda. Mientras un arma esté maldita, gana los rasgos de arma [Arcana](/docs/battles/weapon-traits-and-templates#arcana) y [Veneno](/docs/battles/weapon-traits-and-templates#veneno).
 
 **Lanzamiento crítico [10+]:** Aumenta el alcance del hechizo de 6" a 12".
 
@@ -135,7 +135,7 @@ Elige a un Siervo aliado en el campo de batalla como objetivo. Retíralo del cam
 
 *Hechizo de maldición — Valor de lanzamiento [8+]*
 
-Coloca la plantilla de llamas desde el lanzador. Cada guerrero en su área es tomado como objetivo. Cada guerrero objetivo sufre 1 de daño. Además, debe superar un chequeo de Voluntad o quedará desorientado hasta el final de la ronda. Mientras un guerrero esté desorientado, resta 1 a sus tiradas de Ataque y Parada.
+Coloca la plantilla de llamas desde el lanzador. Cada guerrero en su área es tomado como objetivo. Cada guerrero objetivo sufre 1 de daño. Además, debe superar un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o quedará desorientado hasta el final de la ronda. Mientras un guerrero esté desorientado, resta 1 a sus tiradas de Ataque y Parada.
 
 **Lanzamiento crítico [10+]:** Resta 1 a los chequeos de Voluntad que realicen los guerreros objetivo.
 
@@ -163,5 +163,5 @@ Consulta las reglas completas en las Reglas básicas.
 
 | Rasgo | Recordatorio |
 | :--- | :--- |
-| **Arcana** | Impactos críticos con 5+ |
-| **Veneno** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o quedar con 1 de vida |
+| **[Arcana](/docs/battles/weapon-traits-and-templates#arcana)** | Impactos críticos con 5+ |
+| **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o quedar con 1 de vida |

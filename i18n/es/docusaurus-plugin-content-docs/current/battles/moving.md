@@ -113,7 +113,7 @@ Si un guerrero sufre daño por impacto, tira un número de dados igual al númer
 
 ### Trepar
 
-Durante un movimiento, si un guerrero está tocando una escalera de mano o terreno elevado (pág. xx), puede empezar a trepar.
+Durante un movimiento, si un guerrero está tocando una escalera de mano o terreno elevado, puede empezar a trepar.
 
 Las Bestias no pueden trepar.
 

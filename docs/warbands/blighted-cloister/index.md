@@ -14,7 +14,7 @@ This section includes all the rules for recruiting a Blighted Cloister warband:
 
 - Origins
 - Strongholds
-- Stronghold Upgrades
+- [Stronghold Upgrades](/docs/campaigns/strongholds-and-holdings#upgrading-your-stronghold)
 - Blighted Cloister Fighter List
 - The Cloister Armoury
 - Blighted Cloister Spell Lores
@@ -80,8 +80,8 @@ By candlelight, the High Sorcerer oversees a host of hooded scribes as they tran
 **Special Rules**
 
 - **Blasphemous Study:** In step 6 of the aftermath sequence, you can pick 1 of the following:
-  - **Scry Ancient Scrolls:** Roll a dice for each Wizard in your warband. Record an ongoing tally on your Warband Roster. Each time the tally exceeds a multiple of 20, you can pick a Wizard in your warband to earn enough experience to receive their next advancement.
-  - **Brew Concoctions:** Roll a dice for each Wizard in your warband. For each roll of 5+, you can add 1 Vial of Poison to your stash.
+  - **Scry Ancient Scrolls:** Roll a dice for each Wizard in your warband. Record an ongoing tally on your [Warband Roster](/docs/reference#printable-warband-roster-fighter-cards). Each time the tally exceeds a multiple of 20, you can pick a Wizard in your warband to earn enough experience to receive their next advancement.
+  - **Brew Concoctions:** Roll a dice for each Wizard in your warband. For each roll of 5+, you can add 1 [Vial of [Poison](/docs/battles/weapon-traits-and-templates#poison)](/docs/campaigns/curiosities#55---vial-of-poison) to your stash.
 
 ### Unholy Altar
 
@@ -137,7 +137,7 @@ Deep within the Cloister you consecrate a chamber to the unholy powers. Blasphem
 You construct a colossal bell tower above your stronghold. When its bell chimes, the sound can be heard all over the City.
 
 - **The Bell Tolls:** Once per battle, when you activate your Leader, you can say the Bell Tower tolls. If you do so, friendly fighters gain the **Unshakeable** rule until the end of the round:
-  - **Unshakeable:** This fighter ignores the Fear special rule and all rules that would make them scatter (eg. the Scare weapon trait).
+  - **Unshakeable:** This fighter ignores the Fear special rule and all rules that would make them scatter (eg. the [Scare](/docs/battles/weapon-traits-and-templates#scare) weapon trait).
 
 ### Flykeeper
 

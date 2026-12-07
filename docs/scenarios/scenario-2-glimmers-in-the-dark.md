@@ -61,7 +61,7 @@ Otherwise, the battle ends when a warband flees, the opposing warband wins.
 
 | d6 | Twist |
 | :--- | :--- |
-| 1 | **1 - CURSED COIN**<br /><br />At the end of a fighter’s activation, if they are holding treasure they must pass a Willpower test else suffer 1 damage (they do not test to see if they drop the treasure after suffering this damage).<br /><br />Demon and Undead fighters are not affected. |
+| 1 | **1 - CURSED COIN**<br /><br />At the end of a fighter’s activation, if they are holding treasure they must pass a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) else suffer 1 damage (they do not test to see if they drop the treasure after suffering this damage).<br /><br />Demon and Undead fighters are not affected. |
 | 2 | **2 - FALSE RICHES**<br /><br />Players alternate setting up treasure tokens until there are 5 placed on the battlefield instead of 3.<br /><br />For each treasure token, the first time a fighter moves within 3" of it, a dice is rolled. On a 1-2, the treasure token is found to be worthless and is removed from play. |
 | 3 | **3 - THIEVES IN THE DARK**<br /><br />The battle takes place in the dead of night. Fighters can only see for 9". Other fighters and points on the battlefield, are not visible to a fighter while they are more than 9" away. |
 | 4 | **4 - BEGGAR’S DESPERATION**<br /><br />Add 1 to attack rolls for melee attacks made by fighters while they do not hold treasure and are engaged in melee with an enemy fighter that does. |

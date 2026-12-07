@@ -10,7 +10,7 @@ sidebar_position: 4
 
 ### Proveedor de venenos
 
-Las armas cuerpo a cuerpo de este guerrero ganan el rasgo de arma Veneno. Si un arma ya tiene el rasgo de arma Veneno, mejora el valor de Penetración de esa arma en 1 en su lugar.
+Las armas cuerpo a cuerpo de este guerrero ganan el rasgo de arma [Veneno](/docs/battles/weapon-traits-and-templates#veneno). Si un arma ya tiene el rasgo de arma Veneno, mejora el valor de Penetración de esa arma en 1 en su lugar.
 
 ### Luchador sucio
 
@@ -50,7 +50,7 @@ Este guerrero puede escalar terreno elevado de la misma forma que las escaleras.
 
 ### Emboscada
 
-Suma 1 al valor de Ataques de las armas cuerpo a cuerpo de este guerrero mientras haya realizado un Movimiento de carga en la misma activación.
+Suma 1 al valor de Ataques de las armas cuerpo a cuerpo de este guerrero mientras haya realizado un [Movimiento de carga](/docs/battles/moving#movimiento-de-carga) en la misma activación.
 
 ### Artista del escape
 

@@ -27,7 +27,7 @@ Esta sección incluye todas las reglas para reclutar una banda de las Alimañas:
 
 ## Orígenes
 
-Antes de contratar a ningún guerrero, elige un origen para tu banda y anótalo en tu lista de banda. Cada origen conlleva diferentes reglas especiales y restricciones. Puedes encontrar los bastiones más abajo.
+Antes de contratar a ningún guerrero, elige un origen para tu banda y anótalo en tu [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles). Cada origen conlleva diferentes reglas especiales y restricciones. Puedes encontrar los bastiones más abajo.
 
 ### Acólitos de la Plaga
 
@@ -97,21 +97,21 @@ Cada noche, los guerreros de la madriguera fortificada se reúnen para ver a sus
 
 **Reglas especiales**
 
-- **Pozos de combate:** En el paso 6 de la secuencia posterior a la batalla, puedes elegir 2 guerreros amigos Campeones o Secuaces que no hayan sido abatidos en la batalla para luchar en los pozos. Resuelve el combate del siguiente modo:
+- **Pozos de combate:** En el paso 6 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), puedes elegir 2 guerreros amigos Campeones o Secuaces que no hayan sido abatidos en la batalla para luchar en los pozos. Resuelve el combate del siguiente modo:
 
-  Elige 1 de los guerreros para controlarlo tú y deja que tu oponente controle al otro. Los 2 guerreros se colocan trabados en combate cuerpo a cuerpo. Haced una tirada enfrentada y empezad a alternar acciones de ataque cuerpo a cuerpo comenzando por el ganador. Los guerreros no pueden realizar ninguna otra acción (incluidas acciones adicionales) ni movimiento. Alternad acciones de ataque cuerpo a cuerpo hasta que 1 guerrero sea abatido. Ese guerrero sufre una herida de la forma habitual. El otro guerrero es el vencedor y gana 10 de experiencia adicional.
+  Elige 1 de los guerreros para controlarlo tú y deja que tu oponente controle al otro. Los 2 guerreros se colocan trabados en combate cuerpo a cuerpo. Haced una tirada enfrentada y empezad a alternar [acciones de ataque cuerpo a cuerpo](/docs/battles/combat-and-actions#acción-de-ataque-cuerpo-a-cuerpo) comenzando por el ganador. Los guerreros no pueden realizar ninguna otra acción (incluidas acciones adicionales) ni movimiento. Alternad acciones de ataque cuerpo a cuerpo hasta que 1 guerrero sea abatido. Ese guerrero sufre una herida de la forma habitual. El otro guerrero es el vencedor y gana 10 de experiencia adicional.
 
 ---
 
 ## Mejoras de bastión
 
-Durante la campaña, las bandas de las Alimañas podrán mejorar su bastión con las siguientes mejoras de bastión:
+Durante la campaña, las bandas de las Alimañas podrán mejorar su bastión con las siguientes [mejoras de bastión](/docs/campaigns/strongholds-and-holdings#mejorar-tu-bastión):
 
 ### Envenenador Cautivo
 
 Capturas a un asesino rival, que es encadenado en la mazmorra bajo tu bastión y puesto a trabajar destilando venenos para la banda. Aunque resiente su cautiverio, es lo bastante sensato como para saber que la desobediencia tendrá un final espantoso.
 
-- **Brebajes letales:** En el paso seis de la secuencia posterior a la batalla, recibes 1 Vial de veneno.
+- **Brebajes letales:** En el paso seis de la secuencia posterior a la batalla, recibes 1 [Vial de veneno](/docs/campaigns/curiosities#55---vial-de-veneno).
 
 ### Corrales de Cría
 
@@ -138,7 +138,7 @@ Un Vidente de la Chispa trastornado, conocido por realizar extraños experimento
 
 Tus Alimañas construyen una red de vigas de madera, puentes de cuerda y barras de hierro entre los tejados circundantes. Estas precarias pasarelas les permiten explorar la Ciudad con facilidad, muy por encima de las calles inferiores.
 
-- **Rastrear la Ciudad:** En cada secuencia posterior a la batalla, ganas 1 repetición de exploración.
+- **Rastrear la Ciudad:** En cada secuencia posterior a la batalla, ganas 1 [repetición de exploración](/docs/campaigns/aftermath-sequence#la-tirada-de-exploración).
 
 ### Armero de chatarrería
 

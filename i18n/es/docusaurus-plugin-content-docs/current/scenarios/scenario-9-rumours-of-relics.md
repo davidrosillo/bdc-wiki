@@ -14,9 +14,9 @@ No hay dos batallas iguales. Uno de los jugadores tira en la tabla de giros sigu
 
 ### Los rumores
 
-La banda en desventaja tira 3 veces en la tabla de Reliquias (pág. xx) y anuncia los resultados. Estos son los rumores sobre la Reliquia que se encuentra aquí. La banda en desventaja ha averiguado que 1 de los rumores es falso: elige 1 de los rumores y lo descarta. Etiqueta los 2 rumores restantes como el 1.er rumor y el 2.º rumor.
+La [banda en desventaja](/docs/battles#1-determinar-la-banda-en-desventaja) tira 3 veces en la [tabla de Reliquias](/docs/campaigns/relics) y anuncia los resultados. Estos son los rumores sobre la Reliquia que se encuentra aquí. La banda en desventaja ha averiguado que 1 de los rumores es falso: elige 1 de los rumores y lo descarta. Etiqueta los 2 rumores restantes como el 1.er rumor y el 2.º rumor.
 
-Si cualquiera de los rumores es la Hoja legendaria (pág. xx), no determines sus propiedades hasta después de la batalla.
+Si cualquiera de los rumores es la Hoja legendaria, no determines sus propiedades hasta después de la batalla.
 
 ### El campo de batalla
 
@@ -28,7 +28,7 @@ El resto del campo de batalla se compone de conjuntos de edificios en ruinas y c
 
 ### Grupos de batalla
 
-Cada banda se divide en 2 grupos de batalla.
+Cada banda se divide en 2 [grupos de batalla](/docs/scenarios#grupos-de-batalla).
 
 ### Despliegue
 
@@ -50,7 +50,7 @@ Los refuerzos comienzan a llegar desde el inicio de la 2.ª ronda. Los refuerzos
 
 A partir de la 2.ª ronda, al final de la ronda, si una banda tiene más guerreros amigos que no sean Bestias a 3" o menos de una bóveda que guerreros enemigos que no sean Bestias a 3" o menos de ella, reclama esa bóveda.
 
-Mientras una banda reclame una bóveda, no necesita realizar chequeos de huida.
+Mientras una banda reclame una bóveda, no necesita realizar [chequeos de huida](/docs/battles#5-chequeo-de-huida).
 
 ### Abrir las bóvedas
 
@@ -97,5 +97,5 @@ Si la batalla termina y una bóveda aún está por abrir, la banda que la reclam
 | 2 | **2 - RESGUARDOS ARCANOS**<br /><br />Cada vez que fracase un intento de abrir la bóveda, cada guerrero a 3" o menos de la bóveda sufre 1 punto de daño. |
 | 3 | **3 - LLAVES DE LAS BÓVEDAS**<br /><br />Se necesitan llaves para abrir cada bóveda. Empezando por la banda en desventaja, cada jugador coloca 1 marcador de tesoro a 6" o menos en horizontal del centro del campo de batalla. Estos marcadores de tesoro no valen plata; sin embargo, una banda no puede intentar abrir una bóveda a menos que un guerrero amigo que lleve un marcador de tesoro esté a 3" o menos de la bóveda. |
 | 4 | **4 - PRIMEROS EN LLEGAR**<br /><br />Durante el despliegue, la banda en desventaja puede desplegar a los guerreros de su grupo de batalla completamente dentro de 12" en horizontal de su punto de entrada en lugar de 6". |
-| 5 | **5 - TORMENTA SOBRENATURAL**<br /><br />Una intensa tormenta mágica ruge en los cielos sobre vosotros. Suma 1 a las tiradas de lanzamiento en esta batalla. Además, cada vez que un hechizo sufra una disfunción mágica, el resultado es Explosión arcana (no tires en la tabla de disfunción mágica). |
+| 5 | **5 - TORMENTA SOBRENATURAL**<br /><br />Una intensa tormenta mágica ruge en los cielos sobre vosotros. Suma 1 a las tiradas de lanzamiento en esta batalla. Además, cada vez que un hechizo sufra una disfunción mágica, el resultado es Explosión arcana (no tires en la [tabla de disfunción mágica](/docs/battles/magic-and-spells#disfunciones-mágicas)). |
 | 6 | **6 - RIQUEZAS A RAUDALES**<br /><br />Cada bóveda tiene 3 marcadores de tesoro colocados a 3" o menos de ella. Los jugadores se alternan colocando estos marcadores de tesoro, empezando por la banda en desventaja. |

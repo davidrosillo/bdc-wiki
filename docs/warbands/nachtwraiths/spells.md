@@ -12,7 +12,7 @@ sidebar_position: 3
 
 You can pick up to d3 friendly henchman fighters in Reserve. Set up each fighter on the battlefield, within 3" of the caster and more than 3" from all enemy fighters.
 
-**Critical Cast [9+]:** You can pick up to 3 friendly henchman fighters instead of d3.
+**[Critical Cast](/docs/battles/magic-and-spells#critical-cast) [9+]:** You can pick up to 3 friendly henchman fighters instead of d3.
 
 ---
 
@@ -24,7 +24,7 @@ Pick a visible friendly fighter within 6" of the caster to be the target, then p
 
 While a weapon is a phantom blade:
 
-- It gains the Arcane Weapon Trait.
+- It gains the [Arcane](/docs/battles/weapon-traits-and-templates#arcane) Weapon Trait.
 - Subtract 1 from parry rolls made against its attacks.
 
 **Critical Cast [10+]:** Increase the range of the spell from 6" to 12".
@@ -149,7 +149,7 @@ A fighter cannot make moves during their activation while they are petrified.
 
 Pick a visible point on the battlefield floor within 12" of the caster. While a friendly fighter is within 3" of that point, add 1 to the Critical Damage value of their melee weapons.
 
-The spell remains in play. While this spell is in play, the caster must pass a Willpower test at the start of their activation, else the spell ends. If they attempt to cast this spell again while it is still in play, the first instance of it ends (even if they fail to cast it again).
+The spell remains in play. While this spell is in play, the caster must pass a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) at the start of their activation, else the spell ends. If they attempt to cast this spell again while it is still in play, the first instance of it ends (even if they fail to cast it again).
 
 If the caster is taken down, the spell ends.
 

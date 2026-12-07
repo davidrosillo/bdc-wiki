@@ -18,14 +18,14 @@ Strongholds have a level ranging from 1st to 3rd. The level is determined by the
 After a warband has fought 3 battles in a campaign, the stronghold becomes 2nd level. After a warband has fought 8 battles in a campaign, the stronghold becomes 3rd level.
 
 :::note[Designer's Note]
-On the Warband Roster there is a tracker to keep track of how many battles the warband has fought in the campaign.
+On the [Warband Roster](/docs/reference#printable-warband-roster-fighter-cards) there is a tracker to keep track of how many battles the warband has fought in the campaign.
 :::
 
 Each time the stronghold becomes a new level, the amount of income it provides increases and the commanding player can pick 1 upgrade for it.
 
 ### Income
 
-A warband's stronghold provides it with an income of silver. The amount of income is determined by the stronghold's level (see below). Income is collected in step 5 of the aftermath sequence (pg xx).
+A warband's stronghold provides it with an income of silver. The amount of income is determined by the stronghold's level (see below). Income is collected in step 5 of the aftermath sequence.
 
 ### Upgrading Your Stronghold
 
@@ -57,7 +57,7 @@ Whenever a warband takes control of a holding, it is added to their Warband Rost
 
 ### Income
 
-In step 5 of the aftermath sequence, warbands will be able to collect income from their holdings (pg xx).
+In step 5 of the aftermath sequence, warbands will be able to collect income from their holdings.
 
 #### Ransack Holdings
 
@@ -65,7 +65,7 @@ Some holdings are marked as **Ransack**.
 
 These are holdings with valuable contents inside that warbands will quickly loot rather than trying to defend.
 
-The first time you collect income from these holdings, your warband ransacks it, (see pg xx).
+The first time you collect income from these holdings, your warband ransacks it,.
 
 ### Holdings Table (d66)
 
@@ -120,7 +120,7 @@ With its windows and doors still barred, there might be something of worth insid
 #### 25-26 - Dilapidated Guild Shoppe *(Ransack)*
 While the storefront has long been picked clean, you find a hidden storeroom beneath a trap door hidden by a rug.
 
-**Ransack:** 2d6x5 silver. In addition, roll once on the Curiosities table (pg xx).
+**Ransack:** 2d6x5 silver. In addition, roll once on the Curiosities table.
 
 #### 31-32 - Burnt Down Smithy *(Ransack)*
 Beneath the charred black rubble, you find a few scraps of metal and armour.
@@ -169,7 +169,7 @@ While there is nothing of worth to be found within this old tower, ascending to 
 
 **Income:** none.
 
-**Spy the City:** This holding grants 1 exploration re-roll when the controlling warband explores the City (pg xx).
+**Spy the City:** This holding grants 1 exploration re-roll when the controlling warband explores the City.
 
 #### 44 - Collapsed Mine
 While most of the valuable silver ore has long been worked out, there are still veins of tin, copper and lead to be extracted.
@@ -183,7 +183,7 @@ With jars of leeches freshly caught from the canals, this peddler wanders the Ci
 
 **Income:** 10 silver.
 
-**Fresh from the Canals:** Each time you collect income from this holding, you receive 1 Jar of Canal Leeches (pg xx).
+**Fresh from the Canals:** Each time you collect income from this holding, you receive 1 [Jar of Canal Leeches](/docs/campaigns/curiosities#21-26---jar-of-canal-leeches).
 
 #### 46 - Drawbridge Crossing
 This small drawbridge spans one of the City's many canals, and those who wish to cross must pay its toll.
@@ -195,14 +195,14 @@ Filled with buried remains from long before the Black Rot befell the city, these
 
 **Income:** 3d6 silver.
 
-**Grave Digging:** Each time you collect income from this holding, if you roll one or more 6's you can roll on the Curiosity Table (pg xx).
+**Grave Digging:** Each time you collect income from this holding, if you roll one or more 6's you can roll on the Curiosity Table.
 
 #### 52 - Herbalist's Shoppe
 This apothecary tends to a cluttered shop filled with dried herbs, glass bottles and curious preparations. For protection, he will supply the warband with potions to mend their wounds.
 
 **Income:** 12 silver.
 
-**Apothecary's Wares:** Each time you collect income from this holding, you receive 1 Healing Tonic (pg xx).
+**Apothecary's Wares:** Each time you collect income from this holding, you receive 1 Healing Tonic.
 
 #### 53 - Salt Cellar
 An old basement storehouse lined with barrels and sacks of precious salt. With the City's food stores dwindling, there are always those willing to pay a good price for it.
@@ -226,11 +226,11 @@ This unscrupulous individual supplies your warband with strange tonics and conco
 | d6 | Insidious Alchemist |
 | --- | --- |
 | 1 | You receive nothing extra. |
-| 2 | You receive 1 Tonic of Speed (pg xx) |
-| 3 | You receive 1 Tonic of Strength (pg xx) |
-| 4 | You receive 1 Tonic of Fortitude (pg xx) |
-| 5 | You receive 1 Blinding Powder (pg xx) |
-| 6 | You receive 1 Alchemist's Fire (pg xx) |
+| 2 | You receive 1 Tonic of Speed |
+| 3 | You receive 1 Tonic of Strength |
+| 4 | You receive 1 Tonic of Fortitude |
+| 5 | You receive 1 Blinding Powder |
+| 6 | You receive 1 Alchemist's Fire |
 
 #### 56 - Catacombs Tunnel
 You have mapped out a small section of the catacombs beneath the City, enabling you to encircle your rivals.
@@ -253,7 +253,7 @@ A black droplet is painted on the sign that hangs above the door of this ill-fav
 
 **Income:** 15 silver.
 
-**Poisonous Wares:** Each time you collect income from this holding, you receive d3 Vials of Poison (pg xx).
+**Poisonous Wares:** Each time you collect income from this holding, you receive d3 Vials of [Poison](/docs/battles/weapon-traits-and-templates#poison).
 
 #### 63 - Merchant's Warehouse
 Down by canal-side, you find a storehouse filled with cloth and spices. You'll need to move its wares quickly before it is discovered and stripped bare by thieves and rivals.
@@ -267,7 +267,7 @@ The blind proprietor of this establishment offers twenty silver for protection, 
 
 **Income:** 20 silver.
 
-**Curious Wares:** Each time you collect income from this holding, you can roll once on the Curiosity Table (pg xx).
+**Curious Wares:** Each time you collect income from this holding, you can roll once on the Curiosity Table.
 
 #### 65 - Silver Mine
 On the Eastern outskirts of the City, hidden between the crags, lies an old mine that tunnels deep into the silver-rich mountains. With a small investment to hire workers you will be able to turn a tidy profit.
@@ -287,6 +287,6 @@ Long has this tower stood tall in this district of the City. While the lower lev
 
 **The Trials of the Tower:** When a warband first takes control of this holding, it has 3 wards remaining. During the campaign, keep track of how many wards remain on this holding, including if another warband takes control of this holding.
 
-Once in step 6 of the aftermath sequence, the warband that controls this holding can send its Leader or a Champion to attempt to bypass a ward. If they do so, make a Willpower test for that fighter. If passed, 1 ward is removed from the holding. If failed, make an injury roll for the fighter.
+Once in step 6 of the aftermath sequence, the warband that controls this holding can send its Leader or a Champion to attempt to bypass a ward. If they do so, make a [Willpower test](/docs/core-concepts/fighter-scrolls-and-values#willpower) for that fighter. If passed, 1 ward is removed from the holding. If failed, make an injury roll for the fighter.
 
-When all wards have been removed, the warband that controls this holding claims its treasure. They roll once on the Relic table (pg xx). Then, this Holding becomes a Ruined Tower.
+When all wards have been removed, the warband that controls this holding claims its treasure. They roll once on the Relic table. Then, this Holding becomes a Ruined Tower.

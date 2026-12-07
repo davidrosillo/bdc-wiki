@@ -22,7 +22,7 @@ To set up a battle, follow this sequence:
 
 ### 1. Determine the Underdog
 
-Every warband has a warband rating (pg xx), in every battle, the warband with the lesser Warband Rating is the underdog. During the battle the underdog may be granted certain bonuses giving them the edge against their rivals to help even the odds.
+Every warband has a warband rating, in every battle, the warband with the lesser [Warband Rating](/docs/warbands#step-6---calculate-your-warband-rating) is the underdog. During the battle the underdog may be granted certain bonuses giving them the edge against their rivals to help even the odds.
 
 In the unlikely event that two warbands have identical warband ratings, the players roll off and the winner is the underdog for the battle.
 
@@ -30,9 +30,9 @@ In the unlikely event that two warbands have identical warband ratings, the play
 
 Every battle is fought to a scenario. The scenario sets up the narrative of the battle, dictates any twists or special rules in play, and most importantly, what each warband needs to do to win the battle.
 
-The players roll on the Scenario Table (pg xx) to determine the scenario used for the battle.
+The players roll on the Scenario Table to determine the scenario used for the battle.
 
-Scenarios are detailed in Chapter 3 (pg xx).
+Scenarios are detailed in Chapter 3.
 
 ### 3. Follow the Scenario 'Before the Battle' Steps
 
@@ -40,7 +40,7 @@ The Scenario will detail how the battlefield is set up and anything that needs t
 
 ### 4. Determine Prepared Spells
 
-If either Warband includes any casters (Wizards or Priests), the spells they have prepared are now determined (see pg xx).
+If either Warband includes any casters (Wizards or Priests), the spells they have prepared are now determined.
 
 ### 5. Resolve Any Other 'Before the Battle' Rules
 
@@ -118,10 +118,10 @@ There are different types of Moves and Actions, detailed below.
 
 | Moves | Actions |
 | :--- | :--- |
-| Normal Move | Melee Attack Action |
-| Run Move | Ranged Attack Action |
-| Charge Move | Hide Action |
-| Disengage Move | Arcane Action |
+| [Normal Move](/docs/battles/moving#normal-move) | Melee Attack Action |
+| [Run Move](/docs/battles/moving#run-move) | Ranged Attack Action |
+| [Charge Move](/docs/battles/moving#charge-move) | Hide Action |
+| [Disengage Move](/docs/battles/moving#disengage-move) | [[Arcane](/docs/battles/weapon-traits-and-templates#arcane)](/docs/battles/weapon-traits-and-templates#arcane) Action |
 
 ### Surge Activations
 
@@ -129,7 +129,7 @@ If a player has no more fighters left to activate in a round, but their opponent
 
 To make a surge activation, the player picks a fighter from their warband that has already activated. That fighter activates for a second time. During that activation they can make 1 move or 1 action (they cannot do both).
 
-Bloodied fighters make surge activations as normal.
+[Bloodied](/docs/core-concepts/fighter-scrolls-and-values#bloodied) fighters make surge activations as normal.
 
 Each fighter can only be picked to make a surge activation once each round. If every fighter in a player's warband has activated and has also made a surge activation, but their opponent still has fighters who have not activated, their opponent activates their remaining fighters as normal.
 

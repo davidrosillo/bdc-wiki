@@ -17,7 +17,7 @@ Esta página registra la versión del reglamento de prueba de juego documentada 
 - Actualizada la wiki a **Black Death City Prueba de juego v1.20**.
 - **Capítulo 3 - Escenarios (`scenarios/`):** Añadidos el **Escenario VIII: Quemar a la bruja** y el **Escenario IX: Rumores de reliquias**, además de reglas de escenario actualizadas.
 - **Capítulo 4 - Bandas (`warbands/`):** Añadida la facción **Nachtwraiths** (`warbands/nachtwraiths/`), incluyendo reglas de facción, equipo, Saber de los Inmortales y Pergaminos de guerrero, junto con ajustes de equilibrio en facciones y reglas.
-- **Capítulo 6 - Referencia (`reference/`):** Añadida la **Hoja de recordatorios** y la guía de referencia de **Lista de banda y Tarjetas de guerrero**.
+- **Capítulo 6 - Referencia (`reference/`):** Añadida la **[Hoja de recordatorios](/docs/reference#black-death-city---hoja-de-recordatorios)** y la guía de referencia de **[Lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles) y Tarjetas de guerrero**.
 - **Actualizaciones de reglas y equilibrio:** Actualizados los conceptos básicos, batallas, rasgos de arma, magia y reglas de campaña para reflejar las revisiones de la v1.20.
 
 ### Prueba de juego v1.11
@@ -27,7 +27,7 @@ Esta página registra la versión del reglamento de prueba de juego documentada 
 - **Capítulo 2 - Batallas (`battles/`):** Secuencia previa a la batalla, estructura de turno, combate cuerpo a cuerpo y a distancia, rasgos de arma, magia y plegarias, y moral.
 - **Capítulo 3 - Escenarios (`scenarios/`):** Preparación de escenarios, objetivos, giros y todos los escenarios jugables.
 - **Capítulo 4 - Bandas (`warbands/`):** Reglas de creación de bandas, listas de facción, Pergaminos de guerrero, listas de equipo y saberes de hechizos de facción.
-- **Capítulo 5 - Campañas (`campaigns/`):** Progresión de campaña, secuencia posterior a la batalla, exploración, heridas, Putrefacción Negra, curiosidades y reliquias.
+- **Capítulo 5 - Campañas (`campaigns/`):** Progresión de campaña, [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), exploración, heridas, Putrefacción Negra, curiosidades y reliquias.
 
 ---
 
