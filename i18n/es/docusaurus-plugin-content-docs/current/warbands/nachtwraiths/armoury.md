@@ -18,6 +18,7 @@ title: Armería Espectral
 | Daga | 10p |
 | Mayal | 14p |
 | Gran Garrote/Martillo de guerra | 38p |
+| Alabarda | 34p |
 | Hacha Pesada | 42p |
 | Mayal Pesado | 38p |
 | Guadaña | 22p |
@@ -79,13 +80,13 @@ Puedes usar cualquier arma para representar el Arma encantada.
 | Garrote/Maza/Martillo | 14p |
 | Espada | 18p |
 | Daga | 10p |
-| Mayal | 18p |
+| Mayal | 14p |
 
 **Objetos**
 
 | Objeto | Coste |
 | :--- | :---: |
-| Candelabro Maldito | 25p |
+| Candelabro Maldito | 15p |
 
 ---
 

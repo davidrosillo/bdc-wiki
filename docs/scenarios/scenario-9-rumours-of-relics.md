@@ -18,6 +18,10 @@ The underdog rolls 3 times on the Relic table and announces the results. These a
 
 If either rumour is the Legendary Blade, do not determine its properties until after the battle.
 
+### Underdog
+
+In the first round, the underdog can add 1 to run rolls made for friendly fighters.
+
 ### The Battlefield
 
 The battlefield features 2 vaults. Each vault should be represented by an impassable terrain feature, such as a sarcophagus, mechanism or a trapdoor. If the players have nothing suitable, 40mm circular bases can be used.
@@ -58,7 +62,7 @@ After determining which warbands claim each vault, the warbands can attempt to o
 
 If both players each claim a different vault yet to be opened, the underdog can attempt to open a vault first.
 
-To attempt to open a vault, the commanding player rolls a dice. They add the number of friendly non-Beast fighters within 3" of the vault to the roll and subract the number of enemy non-Beast fighter within 3" of the vault from the roll.
+To attempt to open a vault, the commanding player rolls a dice. They add the number of friendly non-Beast fighters within 3" of the vault to the roll and subtract the number of enemy non-Beast fighters within 3" of the vault from the roll.
 
 If the result is 6 or more, the vault is opened. When the vault is opened, roll on the table below. Otherwise the attempt fails.
 

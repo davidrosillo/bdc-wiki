@@ -13,6 +13,12 @@ This page tracks the playtest ruleset version documented in this wiki and explai
 
 ## Version History
 
+### Playtest v1.21
+- Updated the wiki to **Black Death City Playtest v1.21**.
+- **Core Concepts & Magic (`core-concepts/`, `battles/`):** Removed `Unwieldy` from the Long Rifle and reduced its cost to `70s` in Core Concepts; clarified the Casting Roll wording (`d6 + caster's Willpower value`, or `2d6` when power has been drawn).
+- **Scenarios (`scenarios/`):** Standardized `domination marks` to `victory marks` in Scenario III (No Quarter); updated Scenario IX (Rumours of Relics) with the v1.21 underdog rule (`+1` to run rolls in round 1) and minor text fixes.
+- **Warbands (`warbands/`):** Updated `Verminkin Armoury` headings; refined `Master's Bidding` wording on Death Covens' Dreg; updated **Nachtwraiths** (House of Mercy lore, `Shade` → `Grave Wretch`, `0-1 Banshee Witch` cost `135s` and Blade `4+`, added `Halberd` to Wraith List, updated `Flail` `14s` and `Cursed Candelabra` `15s` in Wretch List, and corrected Executioner, Banshee Matriarch, Banshee Witch, and Wraith Champion keywords).
+
 ### Playtest v1.20
 - Updated the wiki to **Black Death City Playtest v1.20**.
 - **Chapter 3 - Scenarios (`scenarios/`):** Added **Scenario 8: The Grand Canal** and **Scenario 9: The Dead of Night**, plus updated scenario rules.

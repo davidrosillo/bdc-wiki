@@ -41,7 +41,7 @@ Cada arma tiene un perfil que detalla sus valores y rasgos de arma. A continuaci
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | Ballesta de mano | 12" | 1 | - | 1 | d6 | [Recarga](/docs/battles/weapon-traits-and-templates#recarga) | 16p |
 | Arco largo | 28" | 1 | -1 | d3 | d6 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 26p |
-| Rifle largo | 30" | 1 | -2 | 2 | d6+2 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | 90p |
+| Rifle largo | 30" | 1 | -2 | 2 | d6+2 | [Pesada](/docs/battles/weapon-traits-and-templates#pesada), [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 70p |
 
 ---
 

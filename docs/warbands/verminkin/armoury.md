@@ -187,7 +187,7 @@ You can use any weapon to represent the Ensorcelled Weapon.
 
 ---
 
-## Vermin Armoury - Melee Weapons
+## Verminkin Armoury - Melee Weapons
 
 | Name | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -231,7 +231,7 @@ See the full rules in the Core Rules.
 
 ---
 
-## Vermin Armoury - Ranged Weapons
+## Verminkin Armoury - Ranged Weapons
 
 | Name | Range | Attacks | Rend | Damage | Critical Damage | Weapon Traits | Silver |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |

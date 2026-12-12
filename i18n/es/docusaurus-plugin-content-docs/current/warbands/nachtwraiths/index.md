@@ -72,7 +72,7 @@ En las noches en que la luna pálida mengua, el resplandor de la lumbre brota de
 
 **Reglas especiales**
 
-- **Lugar de Reunión:** En el paso 6 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), tira 2 dados. Si alguno de los resultados es un 6, puedes reclutar una Sombra para tu banda por 0 monedas de plata. Si ambos resultados son un 6, puedes reclutar un Espectro para tu banda por 0 monedas de plata.
+- **Lugar de Reunión:** En el paso 6 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), tira 2 dados. Si alguno de los resultados es un 6, puedes reclutar un Miserable de Tumba para tu banda por 0 monedas de plata. Si ambos resultados son un 6, puedes reclutar un Espectro para tu banda por 0 monedas de plata.
 - **Horda de Espectros:** Al determinar si tu banda debe realizar un [chequeo de huida](/docs/battles#5-chequeo-de-huida), puedes ignorar hasta 3 Miserables de Tumba que estén [malheridos](/docs/core-concepts/fighter-scrolls-and-values#malherido) o hayan sido abatidos.
 
 ### Torre del Astrónomo
@@ -98,7 +98,7 @@ Grabados sobre los muros de piedra de esta antigua prisión figuran los nombres 
 
 ### Casa de la Misericordia
 
-Enclavados bajo las colinas orientales a las afueras de la Ciudad, estos antiguos túmulos han permanecido en silencio durante largo tiempo. Ahora se extienden rumores sobre muertos inquietos y un señor no muerto reuniendo a su hueste olvidada, preparándose para marchar sobre la Ciudad una vez más.
+En las noches en que parten las almas, puede oírse un coro de lamentos desde la Casa de la Misericordia. Un sonido espantoso que se extiende por las calles y hiela el corazón de todo aquel que lo escucha.
 
 **Reglas especiales**
 
@@ -175,7 +175,7 @@ Tus miserables son puestos a trabajar, desmontando las baratijas de los vivos pa
 | Guerrero | Coste |
 | :--- | :---: |
 | 0-1 Mago Amatista | 120p |
-| 0-1 Bruja Banshee | 145p |
+| 0-1 Bruja Banshee | 135p |
 | Campeón Espectro | 110p |
 
 ### Secuaces (5+)

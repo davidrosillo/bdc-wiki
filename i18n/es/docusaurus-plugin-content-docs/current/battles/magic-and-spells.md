@@ -18,7 +18,11 @@ Cuando un guerrero canaliza poder, coloca un marcador junto al guerrero para ind
 
 Cuando un guerrero intenta lanzar un hechizo, el jugador que lo controla elige un hechizo que tenga preparado y realiza una tirada de lanzamiento. Al guerrero se le denomina lanzador.
 
-Cada hechizo tiene un valor de Lanzamiento (por ejemplo, 6+). Para realizar una tirada de lanzamiento, tira un dado. Si el guerrero lanzador ha canalizado poder, tira 2 dados en su lugar.
+Cada hechizo tiene un valor de Lanzamiento (por ejemplo, 6+). Para realizar una tirada de lanzamiento, tira un dado y suma el valor de Voluntad del lanzador al resultado. Si el lanzador ha canalizado poder, tira 2d6 en su lugar y suma el valor de Voluntad del lanzador al resultado.
+
+:::info Tirada de lanzamiento
+**Tirada de lanzamiento** = 1d6 + valor de Voluntad del lanzador *(si el lanzador ha canalizado poder, tira 2d6 en su lugar)*
+:::
 
 ### Disfunciones mágicas
 

@@ -13,6 +13,12 @@ Esta página registra la versión del reglamento de prueba de juego documentada 
 
 ## Historial de versiones
 
+### Prueba de juego v1.21
+- Actualizada la wiki a **Black Death City Prueba de juego v1.21**.
+- **Conceptos básicos y Magia (`core-concepts/`, `battles/`):** Eliminado `Aparatosa` del Rifle largo y reducido su coste a `70p` en Conceptos básicos; aclarada la redacción de la tirada de lanzamiento (`1d6 + valor de Voluntad del lanzador`, o `2d6` tras canalizar poder).
+- **Escenarios (`scenarios/`):** Unificadas las `marcas de dominación` como `marcas de victoria` en el Escenario III (Sin cuartel); actualizado el Escenario IX (Rumores de reliquias) con la regla de banda en desventaja de la v1.21 (`+1` a las tiradas de carrera en la ronda 1).
+- **Bandas (`warbands/`):** Refinada la redacción de `Órdenes del Amo` en Aquelarres de la Muerte; actualizados los **Nachtwraiths** (trasfondo de Casa de la Misericordia, `Sombra` → `Miserable de Tumba`, `0-1 Bruja Banshee` a `135p` y Filo `4+`, añadida `Alabarda` a la Lista de Espectro, actualizados `Mayal` a `14p` y `Candelabro Maldito` a `15p` en la Lista de Miserable, y corregidas las palabras clave de Verdugo, Matriarca Banshee, Bruja Banshee y Campeón Espectro).
+
 ### Prueba de juego v1.20
 - Actualizada la wiki a **Black Death City Prueba de juego v1.20**.
 - **Capítulo 3 - Escenarios (`scenarios/`):** Añadidos el **Escenario VIII: Quemar a la bruja** y el **Escenario IX: Rumores de reliquias**, además de reglas de escenario actualizadas.

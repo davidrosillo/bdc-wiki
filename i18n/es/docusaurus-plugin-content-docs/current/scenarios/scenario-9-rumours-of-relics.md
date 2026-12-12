@@ -18,6 +18,10 @@ La [banda en desventaja](/docs/battles#1-determinar-la-banda-en-desventaja) tira
 
 Si cualquiera de los rumores es la Hoja legendaria, no determines sus propiedades hasta después de la batalla.
 
+### Banda en desventaja
+
+En la primera ronda, la banda en desventaja puede sumar 1 a las tiradas de carrera realizadas por guerreros amigos.
+
 ### El campo de batalla
 
 El campo de batalla cuenta con 2 bóvedas. Cada bóveda debe representarse mediante un elemento de escenografía infranqueable, como un sarcófago, un mecanismo o una trampilla. Si los jugadores no disponen de nada adecuado, se pueden usar peanas circulares de 40 mm.

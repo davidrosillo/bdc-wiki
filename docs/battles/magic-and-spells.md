@@ -18,7 +18,11 @@ When a fighter draws power, place a token by the fighter to indicate they have d
 
 When a fighter attempts to cast a spell, the commanding player picks a spell they have prepared and makes a casting roll. The fighter is referred to as the caster.
 
-Every spell has a Casting value (for example 6+). To make a casting roll, roll a dice. If the casting fighter has drawn power, roll 2 dice instead.
+Every spell has a Casting value (for example 6+). To make a casting roll, roll a dice and add the caster's Willpower value to the result. If the caster has drawn power, roll 2d6 instead and add the caster's Willpower value to the result.
+
+:::info Casting Roll
+**Casting Roll** = d6 + caster's Willpower value *(if the caster has drawn power, roll 2d6 instead)*
+:::
 
 ### Miscasts
 

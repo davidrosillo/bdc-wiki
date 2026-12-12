@@ -41,7 +41,7 @@ Every weapon has a profile which details its values and weapon traits. Examples 
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | Hand Crossbow | 12" | 1 | - | 1 | d6 | [Reload](/docs/battles/weapon-traits-and-templates#reload) | 16s |
 | Longbow | 28" | 1 | -1 | d3 | d6 | [Heavy](/docs/battles/weapon-traits-and-templates#heavy), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 26s |
-| Long Rifle | 30" | 1 | -2 | 2 | d6+2 | [Heavy](/docs/battles/weapon-traits-and-templates#heavy), [Misfire](/docs/battles/weapon-traits-and-templates#misfire), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed), [Unwieldy](/docs/battles/weapon-traits-and-templates#unwieldy) | 90s |
+| Long Rifle | 30" | 1 | -2 | 2 | d6+2 | [Heavy](/docs/battles/weapon-traits-and-templates#heavy), [Misfire](/docs/battles/weapon-traits-and-templates#misfire), [Two-handed](/docs/battles/weapon-traits-and-templates#two-handed) | 70s |
 
 ---
 

@@ -17,6 +17,7 @@ sidebar_position: 2
 | Dagger | 10s |
 | Flail | 14s |
 | Great Club/Warhammer | 38s |
+| Halberd | 34s |
 | Heavy Axe | 42s |
 | Heavy Flail | 38s |
 | Scythe | 22s |
@@ -78,13 +79,13 @@ You can use any weapon to represent the Ensorcelled Weapon.
 | Club/Mace/Hammer | 14s |
 | Sword | 18s |
 | Dagger | 10s |
-| Flail | 18s |
+| Flail | 14s |
 
 **Items**
 
 | Item | Cost |
 | :--- | :---: |
-| Cursed Candelabra | 25s |
+| Cursed Candelabra | 15s |
 
 ---
 

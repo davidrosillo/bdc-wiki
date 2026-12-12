@@ -71,8 +71,8 @@ On nights when the pale moon wanes, the glow of firelight pours from the windows
 
 **Special Rules**
 
-- **Place of Gathering:** In step 6 of the aftermath sequence, roll 2 dice. If either result is a 6 you can recruit a Shade to your warband for 0 silver. If both results are a 6, you can recruit a Wraith to your warband for 0 silver.
-- **Horde of Wraiths:** When determining if your warband must make a flee test, you can ignore up to 3 Grave-wretches that are bloodied or taken down.
+- **Place of Gathering:** In step 6 of the aftermath sequence, roll 2 dice. If either result is a 6 you can recruit a Grave Wretch to your warband for 0 silver. If both results are a 6, you can recruit a Wraith to your warband for 0 silver.
+- **Horde of Wraiths:** When determining if your warband must make a flee test, you can ignore up to 3 Grave Wretches that are bloodied or taken down.
 
 ### Astronomer's Tower
 
@@ -97,7 +97,7 @@ Scratched upon the stone walls of this old gaol are the names of every soul who 
 
 ### House of Mercy
 
-Set beneath the eastern hills on the City's outskirts, these ancient barrows have long stood silent. Now, rumours spread of the restless dead and an undead lord gathering his forgotten host, preparing to march upon the City once more.
+On nights when souls depart, a chorus of lamentations can be heard from the House of Mercy. A frightful sound that carries down the streets and chills the hearts of all who hear it.
 
 **Special Rules**
 
@@ -126,9 +126,9 @@ Once per battle, you can re-roll an attack roll made for this fighter. This item
 
 ### Warden Chambers
 
-You seek out the skeletal remains of your Grave-wretches to house them within your stronghold and strengthen their necromantic bindings.
+You seek out the skeletal remains of your Grave Wretches to house them within your stronghold and strengthen their necromantic bindings.
 
-- **Wardens:** In step 6 of the aftermath sequence, you can pick 1 friendly Grave-wretch to become a warden. Your warband can have up to 3 wardens at any time. Wardens have the following profile:
+- **Wardens:** In step 6 of the aftermath sequence, you can pick 1 friendly Grave Wretch to become a warden. Your warband can have up to 3 wardens at any time. Wardens have the following profile:
 
 | Move | Blade | Bow | Armour | Initiative | Willpower | Life |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -174,7 +174,7 @@ Your wretches are put to work, dismantling the trinkets of the living to fashion
 | Fighter | Cost |
 | :--- | :---: |
 | 0-1 Amethyst Mage | 120s |
-| 0-1 Banshee Witch | 145s |
+| 0-1 Banshee Witch | 135s |
 | Wraith Champion | 110s |
 
 ### Henchmen (5+)
