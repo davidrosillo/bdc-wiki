@@ -60,7 +60,7 @@
     "description": "The label of footer link with label=Version & Changelog (v1.11) linking to /docs/changelog"
   },
   "copyright": {
-    "message": "Black Death City por Sam Pearson (Prueba de juego v1.20). Wiki comunitaria alojada en bdc-wiki.palanka.org.",
+    "message": "Black Death City por Sam Pearson (Prueba de juego v1.21). Wiki comunitaria alojada en bdc-wiki.palanka.org.",
     "description": "The footer copyright"
   },
   "link.item.label.Reference": {
@@ -71,8 +71,8 @@
     "message": "Nachtwraiths",
     "description": "The label of footer link with label=Nachtwraiths linking to /docs/warbands/nachtwraiths"
   },
-  "link.item.label.Version & Changelog (v1.20)": {
-    "message": "Versión y cambios (v1.20)",
-    "description": "The label of footer link with label=Version & Changelog (v1.20) linking to /docs/changelog"
+  "link.item.label.Version & Changelog (v1.21)": {
+    "message": "Versión y cambios (v1.21)",
+    "description": "The label of footer link with label=Version & Changelog (v1.21) linking to /docs/changelog"
   }
 }

@@ -4,7 +4,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'Black Death City',
-  tagline: 'A miniatures-agnostic narrative skirmish game set in a city ruined by plague (Playtest v1.20)',
+  tagline: 'A miniatures-agnostic narrative skirmish game set in a city ruined by plague (Playtest v1.21)',
   favicon: 'img/favicon.png',
 
   future: {
@@ -124,7 +124,7 @@ const config: Config = {
         },
         {
           to: '/docs/changelog',
-          label: 'v1.20',
+          label: 'v1.21',
           position: 'right',
         },
         {
@@ -162,11 +162,11 @@ const config: Config = {
           title: 'Community',
           items: [
             { label: 'Official Website', href: 'https://www.BlackDeathCity.com' },
-            { label: 'Version & Changelog (v1.20)', to: '/docs/changelog' },
+            { label: 'Version & Changelog (v1.21)', to: '/docs/changelog' },
           ],
         },
       ],
-      copyright: `Black Death City by Sam Pearson (Playtest v1.20). Community Rules Wiki hosted on bdc-wiki.palanka.org.`,
+      copyright: `Black Death City by Sam Pearson (Playtest v1.21). Community Rules Wiki hosted on bdc-wiki.palanka.org.`,
     },
     prism: {
       theme: prismThemes.github,
