@@ -20,7 +20,7 @@ Si cualquiera de los rumores es la Hoja legendaria, no determines sus propiedade
 
 ### Banda en desventaja
 
-En la primera ronda, la banda en desventaja puede sumar 1 a las tiradas de carrera realizadas por guerreros amigos.
+En la primera ronda, la banda en desventaja puede sumar 1 a las tiradas de carrera realizadas por combatientes amigos.
 
 ### El campo de batalla
 
@@ -36,7 +36,7 @@ Cada banda se divide en 2 [grupos de batalla](/docs/scenarios#grupos-de-batalla)
 
 ### Despliegue
 
-Los jugadores realizan una tirada enfrentada. El vencedor elige 1 de los puntos de entrada como suyo (ten en cuenta que solo hay 2 puntos de entrada en este escenario). Ese jugador elige entonces al azar uno de sus grupos de batalla y despliega a sus guerreros completamente dentro de 12" en horizontal de su punto de entrada. El punto de entrada diagonalmente opuesto es el de su oponente. Este hace lo mismo.
+Los jugadores realizan una tirada enfrentada. El vencedor elige 1 de los puntos de entrada como suyo (ten en cuenta que solo hay 2 puntos de entrada en este escenario). Ese jugador elige entonces al azar uno de sus grupos de batalla y despliega a sus combatientes completamente dentro de 12" en horizontal de su punto de entrada. El punto de entrada diagonalmente opuesto es el de su oponente. Este hace lo mismo.
 
 Los demás grupos de batalla comienzan en reserva.
 
@@ -52,7 +52,7 @@ Los refuerzos comienzan a llegar desde el inicio de la 2.ª ronda. Los refuerzos
 
 ### Reclamar las bóvedas
 
-A partir de la 2.ª ronda, al final de la ronda, si una banda tiene más guerreros amigos que no sean Bestias a 3" o menos de una bóveda que guerreros enemigos que no sean Bestias a 3" o menos de ella, reclama esa bóveda.
+A partir de la 2.ª ronda, al final de la ronda, si una banda tiene más combatientes amigos que no sean Bestias a 3" o menos de una bóveda que combatientes enemigos que no sean Bestias a 3" o menos de ella, reclama esa bóveda.
 
 Mientras una banda reclame una bóveda, no necesita realizar [chequeos de huida](/docs/battles#5-chequeo-de-huida).
 
@@ -62,7 +62,7 @@ Después de determinar qué banda reclama cada bóveda, las bandas pueden intent
 
 Si ambos jugadores reclaman cada uno una bóveda diferente que aún está por abrir, la banda en desventaja puede intentar abrir una bóveda primero.
 
-Para intentar abrir una bóveda, el jugador que controla la banda tira un dado. Suma a la tirada el número de guerreros amigos que no sean Bestias a 3" o menos de la bóveda y resta de la tirada el número de guerreros enemigos que no sean Bestias a 3" o menos de la bóveda.
+Para intentar abrir una bóveda, el jugador que controla la banda tira un dado. Suma a la tirada el número de combatientes amigos que no sean Bestias a 3" o menos de la bóveda y resta de la tirada el número de combatientes enemigos que no sean Bestias a 3" o menos de la bóveda.
 
 Si el resultado es 6 o más, la bóveda se abre. Cuando se abre la bóveda, tira en la tabla siguiente. De lo contrario, el intento fracasa.
 
@@ -91,15 +91,15 @@ Si la batalla termina y una bóveda aún está por abrir, la banda que la reclam
 
 ### Experiencia adicional
 
-- **+5 Abrir una bóveda.** Un guerrero gana 5 de experiencia adicional si estaba a 3" o menos de una bóveda que su banda reclamaba cuando fue abierta.
+- **+5 Abrir una bóveda.** Un combatiente gana 5 de experiencia adicional si estaba a 3" o menos de una bóveda que su banda reclamaba cuando fue abierta.
 
 ## Giros (d6)
 
 | d6 | Giro |
 | :--- | :--- |
-| 1 | **1 - EN PLENA NOCHE**<br /><br />La batalla tiene lugar en plena noche. Los guerreros solo pueden ver hasta 9". Otros guerreros y puntos del campo de batalla no son visibles para un guerrero mientras estén a más de 9" de distancia. |
-| 2 | **2 - RESGUARDOS ARCANOS**<br /><br />Cada vez que fracase un intento de abrir la bóveda, cada guerrero a 3" o menos de la bóveda sufre 1 punto de daño. |
-| 3 | **3 - LLAVES DE LAS BÓVEDAS**<br /><br />Se necesitan llaves para abrir cada bóveda. Empezando por la banda en desventaja, cada jugador coloca 1 marcador de tesoro a 6" o menos en horizontal del centro del campo de batalla. Estos marcadores de tesoro no valen plata; sin embargo, una banda no puede intentar abrir una bóveda a menos que un guerrero amigo que lleve un marcador de tesoro esté a 3" o menos de la bóveda. |
-| 4 | **4 - PRIMEROS EN LLEGAR**<br /><br />Durante el despliegue, la banda en desventaja puede desplegar a los guerreros de su grupo de batalla completamente dentro de 12" en horizontal de su punto de entrada en lugar de 6". |
+| 1 | **1 - EN PLENA NOCHE**<br /><br />La batalla tiene lugar en plena noche. Los combatientes solo pueden ver hasta 9". Otros combatientes y puntos del campo de batalla no son visibles para un combatiente mientras estén a más de 9" de distancia. |
+| 2 | **2 - RESGUARDOS ARCANOS**<br /><br />Cada vez que fracase un intento de abrir la bóveda, cada combatiente a 3" o menos de la bóveda sufre 1 punto de daño. |
+| 3 | **3 - LLAVES DE LAS BÓVEDAS**<br /><br />Se necesitan llaves para abrir cada bóveda. Empezando por la banda en desventaja, cada jugador coloca 1 marcador de tesoro a 6" o menos en horizontal del centro del campo de batalla. Estos marcadores de tesoro no valen plata; sin embargo, una banda no puede intentar abrir una bóveda a menos que un combatiente amigo que lleve un marcador de tesoro esté a 3" o menos de la bóveda. |
+| 4 | **4 - PRIMEROS EN LLEGAR**<br /><br />Durante el despliegue, la banda en desventaja puede desplegar a los combatientes de su grupo de batalla completamente dentro de 12" en horizontal de su punto de entrada en lugar de 6". |
 | 5 | **5 - TORMENTA SOBRENATURAL**<br /><br />Una intensa tormenta mágica ruge en los cielos sobre vosotros. Suma 1 a las tiradas de lanzamiento en esta batalla. Además, cada vez que un hechizo sufra una disfunción mágica, el resultado es Explosión arcana (no tires en la [tabla de disfunción mágica](/docs/battles/magic-and-spells#disfunciones-mágicas)). |
 | 6 | **6 - RIQUEZAS A RAUDALES**<br /><br />Cada bóveda tiene 3 marcadores de tesoro colocados a 3" o menos de ella. Los jugadores se alternan colocando estos marcadores de tesoro, empezando por la banda en desventaja. |

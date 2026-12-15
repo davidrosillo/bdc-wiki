@@ -18,17 +18,17 @@ Esta sección incluye todas las reglas para reclutar una banda de Nachtwraiths. 
 - Orígenes
 - Bastiones
 - Mejoras de bastión
-- Lista de guerreros de los Nachtwraiths
+- Lista de combatientes de los Nachtwraiths
 - La Armería Espectral
 - Saberes mágicos de los Nachtwraiths
 - Habilidades de los Nachtwraiths
-- Pergaminos de guerrero de los Nachtwraiths
+- Pergaminos de combatiente de los Nachtwraiths
 
 ---
 
 ## Orígenes
 
-Antes de reclutar cualquier guerrero, elige un origen para tu banda y anótalo en tu [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles). Cada origen incluye diferentes reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
+Antes de reclutar cualquier combatiente, elige un origen para tu banda y anótalo en tu [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-combatiente-imprimibles). Cada origen incluye diferentes reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
 
 ### Aldea Masacrada
 
@@ -93,8 +93,8 @@ Grabados sobre los muros de piedra de esta antigua prisión figuran los nombres 
 
 **Reglas especiales**
 
-- **Sentencia de Muerte:** En el paso 6 de la secuencia posterior a la batalla, si perdiste la batalla, puedes sentenciar a 1 guerrero de la banda enemiga. Anota su nombre en tu lista de banda; puedes tener cualquier número de guerreros enemigos sentenciados anotados en tu lista de banda.
-  Suma 1 a las tiradas para impactar de los ataques cuerpo a cuerpo realizados por guerreros aliados cuyo objetivo sea un guerrero enemigo sentenciado. Cuando un guerrero enemigo sentenciado sea abatido, deja de estar sentenciado. Borra su registro de tu lista de banda.
+- **Sentencia de Muerte:** En el paso 6 de la secuencia posterior a la batalla, si perdiste la batalla, puedes sentenciar a 1 combatiente de la banda enemiga. Anota su nombre en tu lista de banda; puedes tener cualquier número de combatientes enemigos sentenciados anotados en tu lista de banda.
+  Suma 1 a las tiradas para impactar de los ataques cuerpo a cuerpo realizados por combatientes aliados cuyo objetivo sea un combatiente enemigo sentenciado. Cuando un combatiente enemigo sentenciado sea abatido, deja de estar sentenciado. Borra su registro de tu lista de banda.
 
 ### Casa de la Misericordia
 
@@ -102,7 +102,7 @@ En las noches en que parten las almas, puede oírse un coro de lamentos desde la
 
 **Reglas especiales**
 
-- **Lamentos Fúnebres:** Cada vez que un guerrero de esta banda muera, cada Banshee de esta banda obtiene 10 de experiencia adicional en el paso 3 de la secuencia posterior a la batalla.
+- **Lamentos Fúnebres:** Cada vez que un combatiente de esta banda muera, cada Banshee de esta banda obtiene 10 de experiencia adicional en el paso 3 de la secuencia posterior a la batalla.
 
 ---
 
@@ -123,7 +123,7 @@ El espíritu de un viejo cerero trabaja sin descanso, moldeando velas impregnada
 - **La Obra del Cerero:** En el paso 6 de la secuencia posterior a la batalla, recibes 1 **Vela Mortuoria** (ver más abajo). Los Líderes y Campeones pueden equiparse con ella. Es un objeto consumible.
 
 **Vela Mortuoria** *(Objeto, Consumible)*
-Una vez por batalla, puedes repetir una tirada de ataque realizada por este guerrero. Este objeto no puede venderse.
+Una vez por batalla, puedes repetir una tirada de ataque realizada por este combatiente. Este objeto no puede venderse.
 
 ### Cámara de los Guardianes
 
@@ -145,7 +145,7 @@ En las noches de luna, un barquero fantasmal surca los canales de la Ciudad, tra
 
 Colocada en lo alto del chapitel de tu bastión, esta roca de cristal oscuro actúa como un poderoso vínculo para las almas desterradas.
 
-- **Espíritu Anclado:** En el paso 2 de la secuencia posterior a la batalla puedes repetir 1 tirada de herida realizada para un guerrero aliado.
+- **Espíritu Anclado:** En el paso 2 de la secuencia posterior a la batalla puedes repetir 1 tirada de lesión realizada para un combatiente aliado.
 
 ### Salón del Desencantamiento
 
@@ -159,11 +159,11 @@ Tus miserables son puestos a trabajar, desmontando las baratijas de los vivos pa
 
 ---
 
-## Lista de guerreros de los Nachtwraiths
+## Lista de combatientes de los Nachtwraiths
 
 ### Líderes (1)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
 | Señor Espectro | 145p |
 | Verdugo | 165p |
@@ -172,7 +172,7 @@ Tus miserables son puestos a trabajar, desmontando las baratijas de los vivos pa
 
 ### Campeones (0-3)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
 | 0-1 Mago Amatista | 120p |
 | 0-1 Bruja Banshee | 135p |
@@ -180,7 +180,7 @@ Tus miserables son puestos a trabajar, desmontando las baratijas de los vivos pa
 
 ### Secuaces (5+)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
 | Espectro | 70p |
 | Banshee | 90p |
@@ -188,7 +188,7 @@ Tus miserables son puestos a trabajar, desmontando las baratijas de los vivos pa
 
 ### Brutos (0-2)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
 | Hueste Retornada | 145p |
 | Jinete Espectral | 130p |

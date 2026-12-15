@@ -18,7 +18,7 @@ Los bastiones tienen un nivel que va del 1.º al 3.º. El nivel viene determinad
 Después de que una banda haya librado 3 batallas en una campaña, el bastión pasa a ser de nivel 2.º. Después de que una banda haya librado 8 batallas en una campaña, el bastión pasa a ser de nivel 3.º.
 
 :::note[Nota del diseñador]
-En la [Lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles) hay un marcador para llevar la cuenta de cuántas batallas ha librado la banda en la campaña.
+En la [Lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-combatiente-imprimibles) hay un marcador para llevar la cuenta de cuántas batallas ha librado la banda en la campaña.
 :::
 
 Cada vez que el bastión alcanza un nuevo nivel, la cantidad de ingresos que proporciona aumenta y el jugador que lo dirige puede elegir 1 mejora para él.
@@ -134,11 +134,11 @@ Bajo los escombros negros y carbonizados encuentras unos cuantos restos de metal
 | 5-6 | **Pared de espadas:** Añade d3 Espadas a tu alijo. |
 
 #### 33-34 - Vieja taberna *(Saqueo)*
-Las cervezas llevan tiempo picadas, pero queda una reserva de licores y vinos listos para vender. Después de que tus guerreros beban su parte, por supuesto...
+Las cervezas llevan tiempo picadas, pero queda una reserva de licores y vinos listos para vender. Después de que tus combatientes beban su parte, por supuesto...
 
 **Saqueo:** 3d6+20 de plata.
 
-**Beber a fondo:** Cuando saqueas esta posesión, cada guerrero de tu banda gana 5 puntos de experiencia adicionales.
+**Beber a fondo:** Cuando saqueas esta posesión, cada combatiente de tu banda gana 5 puntos de experiencia adicionales.
 
 #### 35 - Casa del prestamista *(Saqueo)*
 Los restos esqueléticos del prestamista cuelgan en la entrada del edificio. En el interior encuentras un cofre de monedas sin abrir.
@@ -162,7 +162,7 @@ El agua aquí es salobre y pestilente; solo los desesperados beberían de ella. 
 
 **Ingresos:** 3d6 de plata.
 
-**Beber aguas inmundas:** Una vez en el paso 6 de la secuencia posterior a la batalla, un guerrero puede beber del pozo. Si lo hace, puedes eliminar 1 de sus heridas temporales, pero gana 1 nivel de Putrefacción Negra.
+**Beber aguas inmundas:** Una vez en el paso 6 de la secuencia posterior a la batalla, un combatiente puede beber del pozo. Si lo hace, puedes eliminar 1 de sus lesiones temporales, pero gana 1 nivel de Putrefacción Negra.
 
 #### 43 - Torre en ruinas
 Aunque no hay nada de valor dentro de esta vieja torre, subir hasta lo alto ofrece una vista privilegiada sobre la Ciudad circundante.
@@ -198,7 +198,7 @@ Lleno de restos enterrados mucho antes de que la Putrefacción Negra cayera sobr
 **Profanar tumbas:** Cada vez que recaudas ingresos de esta posesión, si sacas uno o más 6 puedes tirar en la tabla de Curiosidades.
 
 #### 52 - Herbolario
-Este boticario atiende una tienda abarrotada llena de hierbas secas, botellas de cristal y preparados curiosos. A cambio de protección, suministrará a la banda pociones para sanar sus heridas.
+Este boticario atiende una tienda abarrotada llena de hierbas secas, botellas de cristal y preparados curiosos. A cambio de protección, suministrará a la banda pociones para sanar sus lesiones.
 
 **Ingresos:** 12 de plata.
 
@@ -237,14 +237,14 @@ Has cartografiado una pequeña sección de las catacumbas bajo la Ciudad, lo que
 
 **Ingresos:** d6 de plata.
 
-**Llegada por el túnel:** Una vez por batalla, cuando un guerrero de la banda que controla esta posesión obtenga el resultado Flanquear en la tabla de refuerzos, puede emerger de los túneles. Si lo hace, despliega al guerrero en cualquier punto del suelo del campo de batalla, a más de 6" de todos los guerreros enemigos.
+**Llegada por el túnel:** Una vez por batalla, cuando un combatiente de la banda que controla esta posesión obtenga el resultado Flanquear en la tabla de refuerzos, puede emerger de los túneles. Si lo hace, despliega al combatiente en cualquier punto del suelo del campo de batalla, a más de 6" de todos los combatientes enemigos.
 
 #### 61 - Pozo del Santo
 La estatua de un Santo de la Ciudad monta guardia, bendiciendo el agua que brota desde las profundidades.
 
 **Ingresos:** 3d6+10 de plata.
 
-**Beber aguas puras:** Una vez en el paso 6 de la secuencia posterior a la batalla, un guerrero puede beber del pozo. Si lo hace, puedes eliminar 1 de sus heridas temporales.
+**Beber aguas puras:** Una vez en el paso 6 de la secuencia posterior a la batalla, un combatiente puede beber del pozo. Si lo hace, puedes eliminar 1 de sus lesiones temporales.
 
 **El agua se ennegrece:** Si la tirada de ingresos de este territorio es un trío (p. ej., una tirada de 3d6 con 4, 4, 4), después de recaudar los ingresos, esta posesión pasa a ser un Pozo corrupto.
 
@@ -287,6 +287,6 @@ Durante mucho tiempo se ha alzado esta torre en este distrito de la Ciudad. Aunq
 
 **Las pruebas de la torre:** Cuando una banda toma por primera vez el control de esta posesión, le quedan 3 salvaguardas. Durante la campaña, lleva la cuenta de cuántas salvaguardas quedan en esta posesión, incluso si otra banda toma el control de ella.
 
-Una vez en el paso 6 de la secuencia posterior a la batalla, la banda que controla esta posesión puede enviar a su Líder o a un Campeón para intentar sortear una salvaguarda. Si lo hace, haz una prueba de Voluntad para ese guerrero. Si la supera, se elimina 1 salvaguarda de la posesión. Si la falla, haz una [tirada de heridas](/docs/campaigns/aftermath-sequence#paso-dos---determinar-heridas) para el guerrero.
+Una vez en el paso 6 de la secuencia posterior a la batalla, la banda que controla esta posesión puede enviar a su Líder o a un Campeón para intentar sortear una salvaguarda. Si lo hace, haz una prueba de Voluntad para ese combatiente. Si la supera, se elimina 1 salvaguarda de la posesión. Si la falla, haz una [tirada de lesiones](/docs/campaigns/aftermath-sequence#paso-dos---determinar-lesiones) para el combatiente.
 
 Cuando todas las salvaguardas hayan sido eliminadas, la banda que controla esta posesión reclama su tesoro. Tira una vez en la [tabla de Reliquias](/docs/campaigns/relics). Después, esta Posesión pasa a ser una Torre en ruinas.

@@ -14,17 +14,17 @@ Las reglas pueden pedirte que tires en esta tabla cuando explores la Ciudad o de
 
 ### Objetos consumibles
 
-Muchos de los objetos de esta sección tienen la palabra clave **Consumible**. Los objetos consumibles se retiran del guerrero después de ser usados.
+Muchos de los objetos de esta sección tienen la palabra clave **Consumible**. Los objetos consumibles se retiran del combatiente después de ser usados.
 
 ### Objetos de alijo
 
-Ciertos objetos tienen la palabra clave **Objeto de alijo**. Los objetos de alijo no son equipo de combate y los guerreros no pueden equiparse con ellos. En su lugar, los objetos de alijo se guardan en el alijo de tu banda hasta que se vendan o se usen.
+Ciertos objetos tienen la palabra clave **Objeto de alijo**. Los objetos de alijo no son equipo de combate y los combatientes no pueden equiparse con ellos. En su lugar, los objetos de alijo se guardan en el alijo de tu banda hasta que se vendan o se usen.
 
 **Usar objetos de alijo:** Cada objeto de alijo indicará si puede usarse y cómo hacerlo. Retira el objeto de tu alijo después de usarlo.
 
 ### Curiosidades y Valoración de banda
 
-No incluyas el coste de las curiosidades con las que esté equipado un guerrero al calcular la [Valoración de banda](/docs/warbands#paso-6---calcular-la-valoración-de-tu-banda) de tu banda.
+No incluyas el coste de las curiosidades con las que esté equipado un combatiente al calcular la [Valoración de banda](/docs/warbands#paso-6---calcular-la-valoración-de-tu-banda) de tu banda.
 
 :::note[Nota del diseñador]
 Esto difiere de las reliquias, cuyo coste sí se incluye.
@@ -131,9 +131,9 @@ Este objeto puede usarse para aplicar sanguijuelas.
 ### 31-36 - Tónico curativo
 *Curiosidad, Objeto, Consumible, 1d6 de plata*
 
-Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
+Mientras este combatiente no esté trabado en combate cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
 
-**Beber tónico [Acción adicional]:** Cura 1d6 de Vida a este guerrero.
+**Beber tónico [Acción adicional]:** Cura 1d6 de Vida a este combatiente.
 
 ---
 
@@ -142,46 +142,46 @@ Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este obje
 ### 41 - Tónico de velocidad
 *Curiosidad, Objeto, Consumible, 2d6 de plata*
 
-Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
+Mientras este combatiente no esté trabado en combate cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
 
-**Beber tónico [Acción adicional]:** Durante el resto de la batalla, suma 1 al valor de Movimiento de este guerrero.
+**Beber tónico [Acción adicional]:** Durante el resto de la batalla, suma 1 al valor de Movimiento de este combatiente.
 
 ### 42 - Tónico de fuerza
 *Curiosidad, Objeto, Consumible, 2d6 de plata*
 
-Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
+Mientras este combatiente no esté trabado en combate cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
 
-**Beber tónico [Acción adicional]:** Durante el resto de la batalla, mejora en 1 el valor de Filo de este guerrero.
+**Beber tónico [Acción adicional]:** Durante el resto de la batalla, mejora en 1 el valor de Filo de este combatiente.
 
 ### 43 - Tónico de puntería firme
 *Curiosidad, Objeto, Consumible, 2d6 de plata*
 
-Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
+Mientras este combatiente no esté trabado en combate cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
 
-**Beber tónico [Acción adicional]:** Durante el resto de la batalla, mejora en 1 el valor de Arco de este guerrero.
+**Beber tónico [Acción adicional]:** Durante el resto de la batalla, mejora en 1 el valor de Arco de este combatiente.
 
 ### 44 - Tónico de entereza
 *Curiosidad, Objeto, Consumible, 2d6 de plata*
 
-Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
+Mientras este combatiente no esté trabado en combate cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
 
-**Beber tónico [Acción adicional]:** Durante el resto de la batalla, mejora en 1 el valor de Armadura de este guerrero.
+**Beber tónico [Acción adicional]:** Durante el resto de la batalla, mejora en 1 el valor de Armadura de este combatiente.
 
 ### 45 - Tónico de mente
 *Curiosidad, Objeto, Consumible, 2d6 de plata*
 
-Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
+Mientras este combatiente no esté trabado en combate cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
 
-**Beber tónico [Acción adicional]:** Durante el resto de la batalla, suma 1 a los valores de Iniciativa y Voluntad de este guerrero.
+**Beber tónico [Acción adicional]:** Durante el resto de la batalla, suma 1 a los valores de Iniciativa y Voluntad de este combatiente.
 
 ### 46 - Tónico de levitación
 *Curiosidad, Objeto, Consumible, 2d6 de plata*
 
-Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
+Mientras este combatiente no esté trabado en combate cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
 
-**Beber tónico [Acción adicional]:** Este guerrero puede volar.
+**Beber tónico [Acción adicional]:** Este combatiente puede volar.
 
-Al inicio de cada una de las activaciones posteriores de este guerrero, tira un dado. Con un 1-3, el efecto termina. Con un 4+, el efecto continúa.
+Al inicio de cada una de las activaciones posteriores de este combatiente, tira un dado. Con un 1-3, el efecto termina. Con un 4+, el efecto continúa.
 
 ---
 
@@ -192,44 +192,44 @@ Al inicio de cada una de las activaciones posteriores de este guerrero, tira un 
 
 *Este libro encuadernado en cuero detalla salmos que deben leerse en voz alta para dar paz a un alma caída.*
 
-Cada vez que muere otro guerrero aliado, este guerrero gana 5 de experiencia adicional.
+Cada vez que muere otro combatiente aliado, este combatiente gana 5 de experiencia adicional.
 
 ### 52 - Estuche de armero
 *Curiosidad, Objeto, 2d6 de plata*
 
 *Una bolsa de cuero que contiene un trapo aceitado y una pequeña púa de madera para limpiar un arma atascada.*
 
-Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
+Mientras este combatiente no esté trabado en combate cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
 
-**Desatascar [Acción adicional]:** Elige un arma con la que esté equipado el guerrero y que haya sufrido el resultado «Obstruida» en la tabla de encasquillamiento. Esa arma deja de estar obstruida y puede volver a usarse para realizar ataques.
+**Desatascar [Acción adicional]:** Elige un arma con la que esté equipado el combatiente y que haya sufrido el resultado «Obstruida» en la tabla de encasquillamiento. Esa arma deja de estar obstruida y puede volver a usarse para realizar ataques.
 
 ### 53 - Maletín de médico
 *Curiosidad, Objeto de alijo, 2d6 de plata*
 
 *Una cartera de cuero que contiene vendas de lino limpias, remedios y hierbas secas.*
 
-Puedes usar este objeto después de realizar una [tirada de heridas](/docs/campaigns/aftermath-sequence#paso-dos---determinar-heridas) para un guerrero aliado. Repite la tirada de heridas.
+Puedes usar este objeto después de realizar una [tirada de lesiones](/docs/campaigns/aftermath-sequence#paso-dos---determinar-lesiones) para un combatiente aliado. Repite la tirada de lesiones.
 
 ### 54 - Polvo cegador
 *Curiosidad, Objeto, Consumible, 2d6 de plata*
 
 *Una pequeña bolsa que contiene guindilla fantasma molida y otros irritantes poco comunes.*
 
-Mientras este guerrero esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
+Mientras este combatiente esté trabado en combate cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
 
-**Lanzar polvo [Acción adicional]:** Elige un guerrero enemigo trabado en cuerpo a cuerpo con este guerrero y tira un dado. Con un 2+, ese guerrero queda cegado hasta el final de la activación. Mientras un guerrero esté cegado, resta 1 a sus tiradas de ataque.
+**Lanzar polvo [Acción adicional]:** Elige un combatiente enemigo trabado en combate cuerpo a cuerpo con este combatiente y tira un dado. Con un 2+, ese combatiente queda cegado hasta el final de la activación. Mientras un combatiente esté cegado, resta 1 a sus tiradas de ataque.
 
 ### 55 - Vial de veneno
 *Curiosidad, Objeto, Consumible, 1d6 de plata*
 
-Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
+Mientras este combatiente no esté trabado en combate cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
 
-**Aplicar veneno [Acción adicional]:** Elige 1 de las armas cuerpo a cuerpo de este guerrero; durante el resto de la batalla tendrá el rasgo de arma Veneno.
+**Aplicar veneno [Acción adicional]:** Elige 1 de las armas cuerpo a cuerpo de este combatiente; durante el resto de la batalla tendrá el rasgo de arma Veneno.
 
 ### 56 - Bálsamo de rosa negra
 *Curiosidad, Objeto de alijo, 3d6 de plata*
 
-Puedes usar este objeto en el paso 6 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence). Elige un guerrero aliado que tenga una herida temporal y tira un dado. Con un 2+, deja de tener esa herida temporal.
+Puedes usar este objeto en el paso 6 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence). Elige un combatiente aliado que tenga una lesión temporal y tira un dado. Con un 2+, deja de tener esa lesión temporal.
 
 ---
 
@@ -240,32 +240,32 @@ Puedes usar este objeto en el paso 6 de la [secuencia posterior a la batalla](/d
 
 *Una hoja de pergamino inscrita con símbolos arcanos y un conjuro. Al leerla en voz alta, se invoca un hechizo y el pergamino se convierte en cenizas.*
 
-Cuando se entrega este objeto a un guerrero, elige uno de los saberes mágicos de tu facción y determina aleatoriamente un hechizo de él. El guerrero puede usar una Acción arcana para lanzar este hechizo aunque no sea Mago ni Sacerdote. Además, no realices tirada de lanzamiento. En su lugar, tira un dado: con un 1, el hechizo sufre un fallo mágico; con un 2-5, se lanza; y con un 6, se lanza de forma crítica.
+Cuando se entrega este objeto a un combatiente, elige uno de los saberes mágicos de tu facción y determina aleatoriamente un hechizo de él. El combatiente puede usar una Acción arcana para lanzar este hechizo aunque no sea Mago ni Sacerdote. Además, no realices tirada de lanzamiento. En su lugar, tira un dado: con un 1, el hechizo sufre un fallo mágico; con un 2-5, se lanza; y con un 6, se lanza de forma crítica.
 
 ### 62 - Memento Mori de marfil
 *Curiosidad, Objeto, 3d6 de plata*
 
 *Un pequeño colgante de marfil tallado con la forma de una calavera.*
 
-La próxima vez que una tirada de heridas para este guerrero sea «Muerto», puedes tratar la tirada de heridas como «Recuperación total». Después, este objeto se retira.
+La próxima vez que una tirada de lesiones para este combatiente sea «Muerto», puedes tratar la tirada de lesiones como «Recuperación total». Después, este objeto se retira.
 
 ### 63 - Fuego de alquimista
 *Curiosidad, Objeto, Consumible, 3d6 de plata*
 
 *Un brebaje alquímico de olor agrio que, al escupirlo, brota de la boca en una llamarada.*
 
-Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar una acción de ataque a distancia con la siguiente arma:
+Mientras este combatiente no esté trabado en combate cuerpo a cuerpo, puede usar este objeto para realizar una acción de ataque a distancia con la siguiente arma:
 
 | Alcance | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Llamas | 1 | - | 1d3 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), [Miedo](/docs/battles/weapon-traits-and-templates#miedo) |
+| Llamas | 1 | - | 1d3 | - | [Llamas](/docs/battles/weapon-traits-and-templates#llamas), [Aterradora](/docs/battles/weapon-traits-and-templates#aterradora) |
 
 **Recordatorio de rasgos de arma**
 
 | Rasgo | Efecto |
 | :--- | :--- |
 | [Llamas](/docs/battles/weapon-traits-and-templates#llamas) | Plantilla de llamas. Impacta automáticamente |
-| [Miedo](/docs/battles/weapon-traits-and-templates#miedo) | Guerreros no trabados superan [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o se dispersan 1d6" |
+| [Aterradora](/docs/battles/weapon-traits-and-templates#aterradora) | Combatientes no trabados superan [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o se dispersan 1d6" |
 
 ### 64 - Mapa del tesoro
 *Curiosidad, Objeto de alijo, 2d6×5 de plata*
@@ -282,7 +282,7 @@ Puedes usar este objeto al explorar la Ciudad. En lugar de realizar una [tirada 
 
 *Un artefacto metálico sin mecha; al presionar la parte superior comienza a sonar un mecanismo oculto con un tictac ominoso.*
 
-Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar una acción de ataque a distancia con la siguiente arma:
+Mientras este combatiente no esté trabado en combate cuerpo a cuerpo, puede usar este objeto para realizar una acción de ataque a distancia con la siguiente arma:
 
 | Alcance | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -291,11 +291,11 @@ Mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este obje
 ### 66 - Balas de plata grabadas
 *Curiosidad, Objeto, Consumible, 1d6 de plata por bala*
 
-El objeto contiene 3+1d3 balas de plata. Lleva la cuenta de cuántas quedan durante la campaña. Mientras un guerrero esté equipado con este objeto y con un arma válida (ver más abajo), puede usar 1 bala de plata para realizar la acción adicional siguiente. El objeto se retira cuando no queden balas de plata.
+El objeto contiene 3+1d3 balas de plata. Lleva la cuenta de cuántas quedan durante la campaña. Mientras un combatiente esté equipado con este objeto y con un arma válida (ver más abajo), puede usar 1 bala de plata para realizar la acción adicional siguiente. El objeto se retira cuando no queden balas de plata.
 
 **Armas válidas:** Pistola de pólvora negra, Rifle de pólvora negra, Par de pistolas, Pistola de duelo heredada, Rifle largo, Pistola de repetición.
 
-**Cargar bala de plata [Acción adicional]:** Para el siguiente ataque a distancia que realice este guerrero en esta activación con un arma válida, se aplica lo siguiente:
+**Cargar bala de plata [Acción adicional]:** Para el siguiente ataque a distancia que realice este combatiente en esta activación con un arma válida, se aplica lo siguiente:
 - Mejora en 1 el valor de Penetración.
 - Obtiene el rasgo de arma Arcana.
 

@@ -8,15 +8,15 @@ sidebar_position: 5
 
 > Dotados de un talento innato o ganado tras décadas de estudio, hay quienes dominan las magias del mundo. Son muy buscados como aliados por algunos y cazados sin piedad como enemigos por otros.
 
-Los guerreros que son Hechiceros o Sacerdotes pueden realizar una acción arcana. Cuando un guerrero realiza una acción arcana, el jugador que lo controla elige si va a canalizar poder o a lanzar un hechizo.
+Los combatientes que son Hechiceros o Sacerdotes pueden realizar una acción arcana. Cuando un combatiente realiza una acción arcana, el jugador que lo controla elige si va a canalizar poder o a lanzar un hechizo.
 
 ### Canalizar poder
 
-Cuando un guerrero canaliza poder, coloca un marcador junto al guerrero para indicar que ha canalizado poder. Una vez que un guerrero ha canalizado poder, en su siguiente activación, si lanza un hechizo, se tira 1 dado adicional para la tirada de lanzamiento (véase más abajo). Si no lanza un hechizo en su siguiente activación, el poder canalizado se pierde; retira el marcador cuando termine su siguiente activación.
+Cuando un combatiente canaliza poder, coloca un marcador junto al combatiente para indicar que ha canalizado poder. Una vez que un combatiente ha canalizado poder, en su siguiente activación, si lanza un hechizo, se tira 1 dado adicional para la tirada de lanzamiento (véase más abajo). Si no lanza un hechizo en su siguiente activación, el poder canalizado se pierde; retira el marcador cuando termine su siguiente activación.
 
 ### Lanzar un hechizo
 
-Cuando un guerrero intenta lanzar un hechizo, el jugador que lo controla elige un hechizo que tenga preparado y realiza una tirada de lanzamiento. Al guerrero se le denomina lanzador.
+Cuando un combatiente intenta lanzar un hechizo, el jugador que lo controla elige un hechizo que tenga preparado y realiza una tirada de lanzamiento. Al combatiente se le denomina lanzador.
 
 Cada hechizo tiene un valor de Lanzamiento (por ejemplo, 6+). Para realizar una tirada de lanzamiento, tira un dado y suma el valor de Voluntad del lanzador al resultado. Si el lanzador ha canalizado poder, tira 2d6 en su lugar y suma el valor de Voluntad del lanzador al resultado.
 
@@ -34,8 +34,8 @@ Si el hechizo sufre una disfunción mágica, realiza una tirada de disfunción m
 
 | 2d6 | Tirada de disfunción mágica |
 | :---: | :--- |
-| **2** | **Infierno de hechicería:** El lanzador estalla en una explosión de fuego maldito.<br />El hechizo falla y el lanzador es abatido inmediatamente. Antes de retirar al lanzador del campo de batalla, centra la [plantilla de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) sobre él. Todos los demás guerreros dentro del área sufren 1d6 de daño. |
-| **3-5** | **Explosión arcana:** El aire alrededor del lanzador arde con llamas sobrenaturales.<br />El hechizo falla. Además, centra la plantilla de explosión sobre el lanzador. Todos los guerreros dentro del área sufren 1d3 de daño. |
+| **2** | **Infierno de hechicería:** El lanzador estalla en una explosión de fuego maldito.<br />El hechizo falla y el lanzador es abatido inmediatamente. Antes de retirar al lanzador del campo de batalla, centra la [plantilla de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) sobre él. Todos los demás combatientes dentro del área sufren 1d6 de daño. |
+| **3-5** | **Explosión arcana:** El aire alrededor del lanzador arde con llamas sobrenaturales.<br />El hechizo falla. Además, centra la plantilla de explosión sobre el lanzador. Todos los combatientes dentro del área sufren 1d3 de daño. |
 | **6-7** | **Magia agotada:** El pozo de energía arcana al que acude este lanzador se seca.<br />El hechizo falla. El lanzador no puede usar acciones arcanas durante el resto de la batalla. |
 | **8+** | **Estallido de poder descontrolado:** El lanzador grita de dolor mientras intenta domar la hechicería que recorre su cuerpo.<br />El lanzador sufre 1d3 de daño. Si no es abatido, el hechizo se lanza de forma crítica. |
 
@@ -59,9 +59,9 @@ Aquí tienes un ejemplo de hechizo, Translocación crepuscular del Saber de la N
 > *Hechizo menor*
 > **Valor de lanzamiento [7+]**
 >
-> Elige otro guerrero amigo visible a 6" o menos del lanzador como objetivo, retíralo del campo de batalla y vuelve a colocarlo, en cualquier punto del campo de batalla a 15" o menos del lanzador y no trabado en cuerpo a cuerpo.
+> Elige otro combatiente amigo visible a 6" o menos del lanzador como objetivo, retíralo del campo de batalla y vuelve a colocarlo, en cualquier punto del campo de batalla a 15" o menos del lanzador y no trabado en combate cuerpo a cuerpo.
 >
-> **Lanzamiento crítico [12+]:** Al colocar al guerrero, aumenta el alcance a 18".
+> **Lanzamiento crítico [12+]:** Al colocar al combatiente, aumenta el alcance a 18".
 
 ### Palabras clave de hechizo
 

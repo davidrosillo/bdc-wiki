@@ -6,25 +6,25 @@ title: Conceptos básicos
 
 > *La Ciudad es un lugar peligroso por el que transitar, con peligros acechando en cada una de sus oscuras calles. Antes de poner un pie en este dominio maldito, primero debes aprender lo básico.*
 
-Este capítulo explica los principios básicos de Black Death City, incluyendo cómo se miden las distancias, los tipos de tiradas de dados que harán los jugadores, qué es un guerrero y con qué equipo puede equiparse.
+Este capítulo explica los principios básicos de Black Death City, incluyendo cómo se miden las distancias, los tipos de tiradas de dados que harán los jugadores, qué es un combatiente y con qué equipo puede equiparse.
 
-## Bandas y guerreros
+## Bandas y combatientes
 
-En Black Death City, cada jugador comanda una banda. Las bandas están formadas por guerreros. Cada guerrero está representado por una miniatura adecuada.
+En Black Death City, cada jugador comanda una banda. Las bandas están formadas por combatientes. Cada combatiente está representado por una miniatura adecuada.
 
-### Guerreros amigos y enemigos
+### Combatientes amigos y enemigos
 
-Muchas reglas hacen referencia a **guerreros amigos** y **guerreros enemigos**. Un jugador considera guerreros amigos a todos los guerreros de su banda y guerreros enemigos a todos los guerreros de otras bandas. Del mismo modo, un guerrero considera guerreros amigos a todos los guerreros de su banda y guerreros enemigos a todos los guerreros de otras bandas.
+Muchas reglas hacen referencia a **combatientes amigos** y **combatientes enemigos**. Un jugador considera combatientes amigos a todos los combatientes de su banda y combatientes enemigos a todos los combatientes de otras bandas. Del mismo modo, un combatiente considera combatientes amigos a todos los combatientes de su banda y combatientes enemigos a todos los combatientes de otras bandas.
 
-Si una regla de un guerrero se refiere a «otros guerreros amigos» u «otro guerrero amigo», significa guerreros de la banda de ese guerrero, excluyéndose a sí mismo.
+Si una regla de un combatiente se refiere a «otros combatientes amigos» u «otro combatiente amigo», significa combatientes de la banda de ese combatiente, excluyéndose a sí mismo.
 
 ## Medir distancias
 
 Las distancias se miden en pulgadas (`"`). Durante la batalla puedes medir cualquier distancia siempre que lo desees.
 
-Al medir entre dos guerreros, utiliza los puntos más cercanos de las peanas de los guerreros desde y hasta los que estás midiendo. Por lo general, medir distancias tendrá en cuenta tanto la distancia vertical como la horizontal entre dos puntos, pero en algunos casos una regla puede especificar que se mida únicamente la distancia horizontal o únicamente la distancia vertical.
+Al medir entre dos combatientes, utiliza los puntos más cercanos de las peanas de los combatientes desde y hasta los que estás midiendo. Por lo general, medir distancias tendrá en cuenta tanto la distancia vertical como la horizontal entre dos puntos, pero en algunos casos una regla puede especificar que se mida únicamente la distancia horizontal o únicamente la distancia vertical.
 
-> *La distancia entre estos dos guerreros es de 5". La distancia vertical es de 3" y la distancia horizontal es de 4".*
+> *La distancia entre estos dos combatientes es de 5". La distancia vertical es de 3" y la distancia horizontal es de 4".*
 
 
 ![Medición de distancias horizontales y verticales](/img/diagrams/es/measuring-distances.png)
@@ -77,7 +77,7 @@ Algunas reglas te permiten **repetir** una tirada de dados (por ejemplo, al hace
 
 Cuando una regla indica que algo se **dispersa**, significa que se mueve en una dirección aleatoria. Cuando algo se dispersa, determina la dirección tirando el dado de dirección y luego muévelo horizontalmente la distancia especificada.
 
-Existen reglas adicionales para los guerreros que se dispersan y para las [plantillas de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) que se dispersan.
+Existen reglas adicionales para los combatientes que se dispersan y para las [plantillas de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) que se dispersan.
 
 :::note[Nota del diseñador]
 Algunos dados de dirección tienen una cara marcada como «HIT». Estas caras no se usan de forma diferente; utiliza la pequeña flecha encima de HIT para determinar la dirección.
@@ -87,25 +87,25 @@ Si no tienes un dado de dirección, puedes usar un dado de doce caras (d12) en s
 
 ## Visibilidad
 
-A menudo necesitarás determinar si un guerrero es visible para otro.
+A menudo necesitarás determinar si un combatiente es visible para otro.
 
-Un guerrero es **visible** si se puede trazar una línea recta desde cualquier parte de su cuerpo (cabeza, torso o extremidades) hasta la cabeza del guerrero observador, sin que la línea atraviese escenografía sólida ni a otro guerrero. La dirección hacia la que mira el guerrero observador no importa; se supone que todos los guerreros tienen un campo de visión de 360°.
+Un combatiente es **visible** si se puede trazar una línea recta desde cualquier parte de su cuerpo (cabeza, torso o extremidades) hasta la cabeza del combatiente observador, sin que la línea atraviese escenografía sólida ni a otro combatiente. La dirección hacia la que mira el combatiente observador no importa; se supone que todos los combatientes tienen un campo de visión de 360°.
 
-Si las únicas partes de un guerrero visibles para el guerrero observador son sus armas, estandartes, plumas, pinchos o cola, el guerrero no se considera visible.
+Si las únicas partes de un combatiente visibles para el combatiente observador son sus armas, estandartes, plumas, pinchos o cola, el combatiente no se considera visible.
 
-A veces las reglas de visibilidad harán referencia a un punto del campo de batalla (p. ej., «Elige un punto visible del campo de batalla»). Esto se determina de la misma manera; un punto del campo de batalla es visible para un guerrero si se puede trazar una línea recta desde él hasta la cabeza del guerrero observador, sin que la línea atraviese escenografía sólida ni a otro guerrero.
+A veces las reglas de visibilidad harán referencia a un punto del campo de batalla (p. ej., «Elige un punto visible del campo de batalla»). Esto se determina de la misma manera; un punto del campo de batalla es visible para un combatiente si se puede trazar una línea recta desde él hasta la cabeza del combatiente observador, sin que la línea atraviese escenografía sólida ni a otro combatiente.
 
-Por último, los guerreros son visibles para sí mismos (por ejemplo, si una regla dice: «Elige un guerrero visible a 6" o menos de este guerrero», se podría elegir al propio guerrero al que se refiere la regla).
+Por último, los combatientes son visibles para sí mismos (por ejemplo, si una regla dice: «Elige un combatiente visible a 6" o menos de este combatiente», se podría elegir al propio combatiente al que se refiere la regla).
 
 
-![Diagrama de visibilidad y guerreros parcialmente ocultos](/img/diagrams/es/visibility.png)
+![Diagrama de visibilidad y combatientes parcialmente ocultos](/img/diagrams/es/visibility.png)
 
 ### Parcialmente oculto
 
-Si algunas partes del cuerpo de un guerrero (cabeza, torso o extremidades) son visibles, pero otras partes quedan ocultas a la vista del guerrero observador, ya sea debido a escenografía sólida interpuesta o a otro guerrero, ese guerrero está **parcialmente oculto** para el observador. Los guerreros parcialmente ocultos están en cobertura frente a ataques a distancia.
+Si algunas partes del cuerpo de un combatiente (cabeza, torso o extremidades) son visibles, pero otras partes quedan ocultas a la vista del combatiente observador, ya sea debido a escenografía sólida interpuesta o a otro combatiente, ese combatiente está **parcialmente oculto** para el observador. Los combatientes parcialmente ocultos están en cobertura frente a ataques a distancia.
 
-> *Este guerrero es visible para el guerrero observador; sin embargo, como parte de su cuerpo queda oculta a la vista debido al muro interpuesto, este guerrero está parcialmente oculto para el guerrero observador.*
+> *Este combatiente es visible para el combatiente observador; sin embargo, como parte de su cuerpo queda oculta a la vista debido al muro interpuesto, este combatiente está parcialmente oculto para el combatiente observador.*
 
 ## Secuencia de resolución
 
-En la mayoría de los casos, las reglas se resolverán de una en una. Sin embargo, de vez en cuando, puede parecer que varias reglas entran en juego al mismo tiempo y no quedar claro cuál se resuelve primero. Si esto ocurre durante una ronda, el jugador cuyo turno sea activar a un guerrero elige el orden en que se resuelven las reglas. En cualquier otro caso, los jugadores realizan un desempate y el ganador elige.
+En la mayoría de los casos, las reglas se resolverán de una en una. Sin embargo, de vez en cuando, puede parecer que varias reglas entran en juego al mismo tiempo y no quedar claro cuál se resuelve primero. Si esto ocurre durante una ronda, el jugador cuyo turno sea activar a un combatiente elige el orden en que se resuelven las reglas. En cualquier otro caso, los jugadores realizan un desempate y el ganador elige.

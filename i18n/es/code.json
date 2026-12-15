@@ -3,7 +3,7 @@
     "message": "Conceptos básicos y Batallas"
   },
   "home.card.core.desc": {
-    "message": "Medición, dados, pergaminos de guerrero, acciones, combate cuerpo a cuerpo y a distancia, rasgos de arma, plantillas y hechizos."
+    "message": "Medición, dados, pergaminos de combatiente, acciones, combate cuerpo a cuerpo y a distancia, rasgos de arma, plantillas y hechizos."
   },
   "home.card.scenarios.title": {
     "message": "Escenarios"
@@ -21,7 +21,7 @@
     "message": "Campañas y reliquias"
   },
   "home.card.campaigns.desc": {
-    "message": "Bonificaciones por desventaja, bastiones y posesiones, secuencia posterior a la batalla, heridas, curiosidades y reliquias."
+    "message": "Bonificaciones por desventaja, bastiones y posesiones, secuencia posterior a la batalla, lesiones, curiosidades y reliquias."
   },
   "home.meta.title": {
     "message": "Wiki de reglas de Black Death City"

@@ -15,17 +15,17 @@ Esta sección incluye todas las reglas para reclutar una banda del Claustro Corr
 - Orígenes
 - Bastiones
 - Mejoras de bastión
-- Lista de guerreros del Claustro Corrompido
+- Lista de combatientes del Claustro Corrompido
 - La Armería del Claustro
 - Saberes de hechizos del Claustro Corrompido
 - Habilidades del Claustro Corrompido
-- Pergaminos de guerrero del Claustro Corrompido
+- Pergaminos de combatiente del Claustro Corrompido
 
 ---
 
 ## Orígenes
 
-Antes de contratar guerreros, elige un origen para tu banda y anótalo en tu [Lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles). Cada origen incluye distintas reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
+Antes de contratar combatientes, elige un origen para tu banda y anótalo en tu [Lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-combatiente-imprimibles). Cada origen incluye distintas reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
 
 ### Caballeros Militantes
 
@@ -45,7 +45,7 @@ Antaño célebre por iluminar manuscritos de gran belleza, este sacerdocio corro
 
 ### El Ungido
 
-De los círculos más internos del Claustro surge un guerrero que porta la marca de un patrón demoníaco. A cambio de ejecutar sus oscuros designios en la Ciudad, recibe dones profanos que deforman tanto su carne como su alma.
+De los círculos más internos del Claustro surge un combatiente que porta la marca de un patrón demoníaco. A cambio de ejecutar sus oscuros designios en la Ciudad, recibe dones profanos que deforman tanto su carne como su alma.
 
 - **Líder:** Debes reclutar a un **Caballero Abad** para liderar tu banda al comienzo de la campaña.
 - **Bastión:** Empiezas la campaña con el bastión **Altar profano**.
@@ -70,7 +70,7 @@ Antaño abandonado, este torreón desgastado por el tiempo ha sido recuperado po
 
 **Reglas especiales**
 
-- **Entrenamiento marcial:** En el paso 3 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence) puedes elegir hasta 3 guerreros Caballero amigos para que participen en el entrenamiento marcial. Cada uno de esos guerreros gana d6 de experiencia adicional.
+- **Entrenamiento marcial:** En el paso 3 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence) puedes elegir hasta 3 combatientes Caballero amigos para que participen en el entrenamiento marcial. Cada uno de esos combatientes gana d6 de experiencia adicional.
 - **Registrar la Ciudad:** En el paso 4 de la secuencia posterior a la batalla, si ganaste la batalla, obtienes 1 repetición de [tirada de exploración](/docs/campaigns/aftermath-sequence#la-tirada-de-exploración).
 
 ### Scriptorium aislado
@@ -106,7 +106,7 @@ Cada noche, bajo este púlpito curtido por la intemperie, los aquejados por la P
 **Reglas especiales**
 
 - **Venerar a los Santos Vivientes:** Cada vez que un Cultista Desecho de esta banda gane un nivel de Putrefacción Negra, gana 5 de experiencia adicional.
-- **Canonizar a los caídos:** Cada vez que un guerrero de esta banda muera, todos los Cultistas Desecho de esta banda ganan 10 de experiencia adicional en el paso 3 de la secuencia posterior a la batalla.
+- **Canonizar a los caídos:** Cada vez que un combatiente de esta banda muera, todos los Cultistas Desecho de esta banda ganan 10 de experiencia adicional en el paso 3 de la secuencia posterior a la batalla.
 
 ---
 
@@ -116,9 +116,9 @@ Durante la campaña, las bandas del Claustro Corrompido podrán mejorar su basti
 
 ### Hospicio
 
-Estableces un hospicio al que se lleva a los enfermos y afligidos para recibir los cuidados de los devotos asistentes del Claustro. Aquí se atienden las heridas y se alivia el sufrimiento, aunque allí donde se halla la Putrefacción Negra, se la alimenta.
+Estableces un hospicio al que se lleva a los enfermos y afligidos para recibir los cuidados de los devotos asistentes del Claustro. Aquí se atienden las lesiones y se alivia el sufrimiento, aunque allí donde se halla la Putrefacción Negra, se la alimenta.
 
-- **Cultivar la enfermedad:** En el paso 6 de la secuencia posterior a la batalla, puedes elegir 1 guerrero amigo con alguna herida temporal. Elimina 1 de sus heridas temporales y gana 1 nivel de Putrefacción Negra.
+- **Cultivar la enfermedad:** En el paso 6 de la secuencia posterior a la batalla, puedes elegir 1 combatiente amigo con alguna lesión temporal. Elimina 1 de sus lesiones temporales y gana 1 nivel de Putrefacción Negra.
 
 ### Jardín del herbolario
 
@@ -136,8 +136,8 @@ En lo profundo del Claustro consagras una cámara a los poderes profanos. Se gra
 
 Construyes un colosal campanario sobre tu bastión. Cuando tañe su campana, el sonido puede oírse en toda la Ciudad.
 
-- **Doblan las campanas:** Una vez por batalla, cuando actives a tu Líder, puedes declarar que tañe el Campanario. Si lo haces, los guerreros amigos ganan la regla **Inquebrantable** hasta el final de la ronda:
-  - **Inquebrantable:** Este guerrero ignora la regla especial [Miedo](/docs/battles/weapon-traits-and-templates#miedo) y cualquier regla que le obligue a dispersarse (por ejemplo, el rasgo de arma Aterrador).
+- **Doblan las campanas:** Una vez por batalla, cuando actives a tu Líder, puedes declarar que tañe el Campanario. Si lo haces, los combatientes amigos ganan la regla **Inquebrantable** hasta el final de la ronda:
+  - **Inquebrantable:** Este combatiente ignora la regla especial [Aterradora](/docs/battles/weapon-traits-and-templates#aterradora) y cualquier regla que le obligue a dispersarse (por ejemplo, el rasgo de arma Aterrador).
 
 ### Cuidador de moscas
 
@@ -153,18 +153,18 @@ Se instala un cepillo de limosnas de roble ennegrecido bajo el púlpito. En tiem
 
 ---
 
-## Lista de guerreros del Claustro Corrompido
+## Lista de combatientes del Claustro Corrompido
 
 ### Líderes (1)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :--- |
 | Caballero Abad | 190p |
 | Sumo Hechicero | 175p |
 
 ### Campeones (0-3)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :--- |
 | 0-1 Hechicero del Claustro | 140p |
 | Campeón del Claustro | 145p |
@@ -173,7 +173,7 @@ Se instala un cepillo de limosnas de roble ennegrecido bajo el púlpito. En tiem
 
 ### Secuaces (5+)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :--- |
 | 0-3 Caballero del Claustro | 95p |
 | Cultista Desecho | 30p |
@@ -182,14 +182,14 @@ Se instala un cepillo de limosnas de roble ennegrecido bajo el púlpito. En tiem
 
 ### Brutos (0-2)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :--- |
 | Engendro Demoníaco de la Putrefacción | 130p |
 | Coloso Demoníaco de la Putrefacción | 200p |
 
 ### Bestias (0-3)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :--- |
 | Mosca Hinchada | 50p |
 | Pútrido | 25p |
@@ -198,7 +198,7 @@ Se instala un cepillo de limosnas de roble ennegrecido bajo el púlpito. En tiem
 
 ## Nombres del Claustro Corrompido
 
-Puedes usar la tabla siguiente para generar rápidamente un nombre para un guerrero del Claustro Corrompido.
+Puedes usar la tabla siguiente para generar rápidamente un nombre para un combatiente del Claustro Corrompido.
 
 | d66 | 1 | 2 | 3 | 4 | 5 | 6 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -211,7 +211,7 @@ Puedes usar la tabla siguiente para generar rápidamente un nombre para un guerr
 
 ## Epítetos del Claustro Corrompido
 
-Puedes usar la tabla siguiente para generar rápidamente un epíteto para un guerrero renombrado o un demonio del Claustro Corrompido.
+Puedes usar la tabla siguiente para generar rápidamente un epíteto para un combatiente renombrado o un demonio del Claustro Corrompido.
 
 | d66 | 1 | 2 | 3 | 4 | 5 | 6 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |

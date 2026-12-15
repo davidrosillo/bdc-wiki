@@ -27,9 +27,9 @@ Para determinar el escenario, tira en la siguiente tabla:
 
 ## Grupos de batalla
 
-En muchos de los escenarios las bandas se dividen en grupos de batalla. Un grupo de batalla es una agrupación de guerreros de una banda. Al dividir una banda en grupos de batalla, el número de guerreros en cada grupo de batalla debe ser lo más equitativo posible.
+En muchos de los escenarios las bandas se dividen en grupos de batalla. Un grupo de batalla es una agrupación de combatientes de una banda. Al dividir una banda en grupos de batalla, el número de combatientes en cada grupo de batalla debe ser lo más equitativo posible.
 
-Por ejemplo, si el escenario indica que la banda de un jugador debe dividirse en 3 grupos de batalla, una banda de 10 guerreros tendría dos grupos de 3 guerreros y uno de 4.
+Por ejemplo, si el escenario indica que la banda de un jugador debe dividirse en 3 grupos de batalla, una banda de 10 combatientes tendría dos grupos de 3 combatientes y uno de 4.
 
 ## Reserva
 
@@ -39,13 +39,13 @@ En muchos de los escenarios uno o más de los grupos de batalla de una banda com
 
 Si algún grupo de batalla comienza en reserva, el escenario indicará cuándo empiezan a llegar.
 
-Los refuerzos llegan en el paso de Inicio de ronda. El jugador con la prioridad elige 1 de sus grupos de batalla en reserva y realiza una tirada de refuerzos en la tabla siguiente para cada guerrero de ese grupo de batalla. Después, su oponente hace lo mismo.
+Los refuerzos llegan en el paso de Inicio de ronda. El jugador con la prioridad elige 1 de sus grupos de batalla en reserva y realiza una tirada de refuerzos en la tabla siguiente para cada combatiente de ese grupo de batalla. Después, su oponente hace lo mismo.
 
 | d6 | Tabla de refuerzos |
 | :--- | :--- |
-| 1-2 | **Retrasado:** El guerrero no llega esta ronda. Llega automáticamente en la siguiente ronda usando el resultado de «Llegada» indicado más abajo. |
-| 3-5 | **Llegada:** Despliega al guerrero a 3" o menos en horizontal de un borde del campo de batalla conectado a su punto de entrada y a más de 6" de todos los guerreros enemigos. |
-| 6 | **Flanqueo:** Despliega al guerrero en cualquier lugar del campo de batalla completamente dentro de 3" de un borde del campo de batalla y a más de 6" de todos los guerreros enemigos. |
+| 1-2 | **Retrasado:** El combatiente no llega esta ronda. Llega automáticamente en la siguiente ronda usando el resultado de «Llegada» indicado más abajo. |
+| 3-5 | **Llegada:** Despliega al combatiente a 3" o menos en horizontal de un borde del campo de batalla conectado a su punto de entrada y a más de 6" de todos los combatientes enemigos. |
+| 6 | **Flanqueo:** Despliega al combatiente en cualquier lugar del campo de batalla completamente dentro de 3" de un borde del campo de batalla y a más de 6" de todos los combatientes enemigos. |
 
 ## Tesoro
 
@@ -53,33 +53,33 @@ En algunos escenarios se coloca tesoro en el campo de batalla. El tesoro se repr
 
 ### Recoger tesoro
 
-Mientras un guerrero realiza un Movimiento normal, puede recoger un tesoro si se encuentra a ½" o menos de él. Hacerlo reduce en 1" la distancia máxima que puede mover en ese Movimiento normal (si le queda menos de 1" de movimiento, no puede recoger el tesoro).
+Mientras un combatiente realiza un Movimiento normal, puede recoger un tesoro si se encuentra a ½" o menos de él. Hacerlo reduce en 1" la distancia máxima que puede mover en ese Movimiento normal (si le queda menos de 1" de movimiento, no puede recoger el tesoro).
 
-Cuando un guerrero recoge un tesoro, retira el marcador de tesoro del campo de batalla. Ese guerrero pasa a llevar el tesoro.
+Cuando un combatiente recoge un tesoro, retira el marcador de tesoro del campo de batalla. Ese combatiente pasa a llevar el tesoro.
 
-Los guerreros solo pueden llevar 1 pieza de tesoro a la vez.
+Los combatientes solo pueden llevar 1 pieza de tesoro a la vez.
 
 Las Bestias no pueden recoger ni llevar tesoro.
 
 ### Soltar tesoro
 
-Cuando un guerrero que lleva un tesoro es abatido, suelta el tesoro que lleva.
+Cuando un combatiente que lleva un tesoro es abatido, suelta el tesoro que lleva.
 
-Además, siempre que un guerrero sufra daño, pero no sea abatido, tira un dado al final de la activación. Con un 1, suelta el tesoro que lleva.
+Además, siempre que un combatiente sufra daño, pero no sea abatido, tira un dado al final de la activación. Con un 1, suelta el tesoro que lleva.
 
-Cuando un guerrero suelta un tesoro, el jugador que lo controla coloca un marcador de tesoro en el campo de batalla a ½" o menos del guerrero.
+Cuando un combatiente suelta un tesoro, el jugador que lo controla coloca un marcador de tesoro en el campo de batalla a ½" o menos del combatiente.
 
 ## Reclamar tesoro
 
-Cuando termina la batalla, la banda reclama cada tesoro que lleve uno de sus guerreros.
+Cuando termina la batalla, la banda reclama cada tesoro que lleve uno de sus combatientes.
 
 ### Escapar con tesoro
 
-Si un guerrero que lleva un tesoro termina un movimiento a 1" o menos de un borde del campo de batalla y no está trabado en cuerpo a cuerpo, puede escapar con el tesoro. Los guerreros que escapan con un tesoro se retiran del juego y la banda reclama el tesoro que llevan.
+Si un combatiente que lleva un tesoro termina un movimiento a 1" o menos de un borde del campo de batalla y no está trabado en combate cuerpo a cuerpo, puede escapar con el tesoro. Los combatientes que escapan con un tesoro se retiran del juego y la banda reclama el tesoro que llevan.
 
 ### Huir con tesoro
 
-Si una banda huye (incluso si huye voluntariamente), tira un dado por cada guerrero que lleve un tesoro. Con un 1, suelta el tesoro en el campo de batalla mientras corre. Con un 2+, escapa con el tesoro y su banda lo reclama.
+Si una banda huye (incluso si huye voluntariamente), tira un dado por cada combatiente que lleve un tesoro. Con un 1, suelta el tesoro en el campo de batalla mientras corre. Con un 2+, escapa con el tesoro y su banda lo reclama.
 
 ### Tesoro sin reclamar
 

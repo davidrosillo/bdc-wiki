@@ -11,62 +11,62 @@ title: Habilidades de los Nachtwraiths
 
 ### Golpe Fantasmal
 
-Una vez por batalla, mientras este guerrero esté realizando ataques cuerpo a cuerpo, después de hacer las tiradas de ataque, puedes elegir 1 de sus impactos críticos. Ese impacto crítico no puede ser parado.
+Una vez por batalla, mientras este combatiente esté realizando ataques cuerpo a cuerpo, después de hacer las tiradas de ataque, puedes elegir 1 de sus impactos críticos. Ese impacto crítico no puede ser parado.
 
 ### Pastorear a los Perdidos
 
-Una vez por batalla, si este guerrero no está trabado, puede usar la siguiente acción adicional:
+Una vez por batalla, si este combatiente no está trabado, puede usar la siguiente acción adicional:
 
-- **Pastorear a los Perdidos [Acción adicional]:** Realiza un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) para este guerrero. Si lo supera, elige a un guerrero Secuaz aliado que haya sido abatido. Despliega a ese guerrero aliado a 1" o menos de este guerrero, sin estar trabado en cuerpo a cuerpo. Ese guerrero recupera d3 puntos de vida.
+- **Pastorear a los Perdidos [Acción adicional]:** Realiza un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) para este combatiente. Si lo supera, elige a un combatiente Secuaz aliado que haya sido abatido. Despliega a ese combatiente aliado a 1" o menos de este combatiente, sin estar trabado en combate cuerpo a cuerpo. Ese combatiente recupera d3 puntos de vida.
 
 ### Alimentarse del Dolor
 
-Cada vez que otro guerrero sea abatido a 6" o menos de este guerrero, este guerrero puede curar 1 punto de vida.
+Cada vez que otro combatiente sea abatido a 6" o menos de este combatiente, este combatiente puede curar 1 punto de vida.
 
 ### Rostro Espantoso
 
-Este guerrero causa miedo. Los guerreros enemigos que comiencen su activación trabados en cuerpo a cuerpo con un guerrero que causa miedo deben superar un chequeo de Voluntad. Si fallan, su activación termina inmediatamente.
+Este combatiente causa miedo. Los combatientes enemigos que comiencen su activación trabados en combate cuerpo a cuerpo con un combatiente que causa miedo deben superar un chequeo de Voluntad. Si fallan, su activación termina inmediatamente.
 
-Los guerreros enemigos que también causen miedo pueden ignorar esta regla.
+Los combatientes enemigos que también causen miedo pueden ignorar esta regla.
 
 ### Inmune al Acero
 
-Este guerrero tiene un valor de Armadura de 4+.
+Este combatiente tiene un valor de Armadura de 4+.
 
 ### Encabezar la Procesión
 
-Puedes repetir las tiradas de correr realizadas para este guerrero y para los Secuaces aliados mientras estén a 12" o menos de este guerrero.
+Puedes repetir las tiradas de correr realizadas para este combatiente y para los Secuaces aliados mientras estén a 12" o menos de este combatiente.
 
 ---
 
 ## Dones de Ultratumba
 
-*Cualquier guerrero Espectro*
+*Cualquier combatiente Espectro*
 
 ### Esencia Persistente
 
-Cada vez que este guerrero se active, si ha sufrido algún daño, tira un dado. Con un 4+, recupera 1 punto de vida.
+Cada vez que este combatiente se active, si ha sufrido algún daño, tira un dado. Con un 4+, recupera 1 punto de vida.
 
 ### Alzarse desde Abajo
 
-Cuando realices una [tirada de refuerzos](/docs/scenarios#llegada-de-refuerzos) para este guerrero, Flanquea automáticamente (no tires ningún dado). Además, puedes desplegarlo en cualquier lugar del suelo del campo de batalla, a más de 6" de todos los guerreros enemigos.
+Cuando realices una [tirada de refuerzos](/docs/scenarios#llegada-de-refuerzos) para este combatiente, Flanquea automáticamente (no tires ningún dado). Además, puedes desplegarlo en cualquier lugar del suelo del campo de batalla, a más de 6" de todos los combatientes enemigos.
 
 ### Segador
 
-Si este guerrero está equipado con una Guadaña o una Guadaña Encantada, suma 1 a su valor de Ataques.
+Si este combatiente está equipado con una Guadaña o una Guadaña Encantada, suma 1 a su valor de Ataques.
 
 ### Desvanecerse de la Existencia
 
-Una vez por batalla, este guerrero puede usar la siguiente acción adicional:
+Una vez por batalla, este combatiente puede usar la siguiente acción adicional:
 
-- **Desvanecerse de la Existencia [Acción adicional]:** La activación de este guerrero termina. Marca su posición con un marcador y retíralo del campo de batalla. Al comienzo de la siguiente ronda, despliégalo en el campo de batalla, en su posición anterior o lo más cerca posible de ella.
+- **Desvanecerse de la Existencia [Acción adicional]:** La activación de este combatiente termina. Marca su posición con un marcador y retíralo del campo de batalla. Al comienzo de la siguiente ronda, despliégalo en el campo de batalla, en su posición anterior o lo más cerca posible de ella.
 
 ### Guardián Espectral
 
 Esta habilidad no puede elegirse para un Líder.
 
-Suma 1 al valor de Ataques de las armas cuerpo a cuerpo de este guerrero mientras esté a 3" o menos del Líder de tu banda.
+Suma 1 al valor de Ataques de las armas cuerpo a cuerpo de este combatiente mientras esté a 3" o menos del Líder de tu banda.
 
 ### Incorpóreo
 
-Este guerrero puede moverse a través de elementos de escenografía como si no estuvieran ahí. No puede terminar su movimiento dentro de un elemento de escenografía.
+Este combatiente puede moverse a través de elementos de escenografía como si no estuvieran ahí. No puede terminar su movimiento dentro de un elemento de escenografía.

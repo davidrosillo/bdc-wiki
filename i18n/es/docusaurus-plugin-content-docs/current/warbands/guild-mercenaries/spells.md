@@ -10,7 +10,7 @@ title: Saberes de hechizos del Gremio de Mercenarios
 ### 1 - Proyectil arcano
 *Hechizo de ataque* — **Valor de lanzamiento [7+]**
 
-Elige como objetivo al guerrero enemigo visible más cercano a 15" o menos del lanzador. Ese guerrero recibe el impacto del siguiente ataque:
+Elige como objetivo al combatiente enemigo visible más cercano a 15" o menos del lanzador. Ese combatiente recibe el impacto del siguiente ataque:
 
 | Penetración | Daño |
 | --- | --- |
@@ -23,7 +23,7 @@ Elige como objetivo al guerrero enemigo visible más cercano a 15" o menos del l
 ### 2 - Arma llameante
 *Hechizo de encantamiento* — **Valor de lanzamiento [7+]**
 
-Elige como objetivo a un guerrero amigo visible a 6" o menos del lanzador y luego elige 1 de las armas cuerpo a cuerpo del objetivo para que arda en llamas hasta el final de la ronda. Mientras un arma arda en llamas:
+Elige como objetivo a un combatiente amigo visible a 6" o menos del lanzador y luego elige 1 de las armas cuerpo a cuerpo del objetivo para que arda en llamas hasta el final de la ronda. Mientras un arma arda en llamas:
 
 - Gana el rasgo de arma Arcana.
 - Mejora su atributo de Penetración en 1.
@@ -40,7 +40,7 @@ Elige 2 puntos visibles en una plataforma o en el suelo del campo de batalla, ca
 La barrera permanece en juego hasta el final de la ronda o hasta que el lanzador sea abatido. Mientras la barrera esté en juego:
 
 - Resta 1 a las tiradas de ataque de los ataques a distancia que atraviesen la barrera.
-- Los guerreros que se activen dentro de la barrera o se muevan a través de ella sufren d3 de daño.
+- Los combatientes que se activen dentro de la barrera o se muevan a través de ella sufren d3 de daño.
 
 **Lanzamiento crítico [10+]:** Los 2 puntos pueden colocarse a 9" o menos entre sí en lugar de a 6".
 
@@ -49,7 +49,7 @@ La barrera permanece en juego hasta el final de la ronda o hasta que el lanzador
 ### 4 - Silencio
 *Hechizo de maldición* — **Valor de lanzamiento [7+]**
 
-Elige como objetivo a un Hechicero o Sacerdote enemigo visible a 12" o menos. Hasta el final de la ronda, ese guerrero no puede realizar [acciones arcanas](/docs/battles/magic-and-spells#acción-arcana).
+Elige como objetivo a un Hechicero o Sacerdote enemigo visible a 12" o menos. Hasta el final de la ronda, ese combatiente no puede realizar [acciones arcanas](/docs/battles/magic-and-spells#acción-arcana).
 
 **Lanzamiento crítico [10+]:** Aumenta el alcance de 12" a 18".
 
@@ -58,7 +58,7 @@ Elige como objetivo a un Hechicero o Sacerdote enemigo visible a 12" o menos. Ha
 ### 5 - Torrente de fuego
 *Hechizo de ataque* — **Valor de lanzamiento [8+]**
 
-Coloca la [plantilla de llamas](/docs/battles/weapon-traits-and-templates#plantilla-de-llamas). Cada guerrero dentro de su área es objetivo y recibe el impacto del siguiente ataque:
+Coloca la [plantilla de llamas](/docs/battles/weapon-traits-and-templates#plantilla-de-llamas). Cada combatiente dentro de su área es objetivo y recibe el impacto del siguiente ataque:
 
 | Penetración | Daño |
 | --- | --- |
@@ -73,7 +73,7 @@ Coloca la [plantilla de llamas](/docs/battles/weapon-traits-and-templates#planti
 
 Coloca la [plantilla de explosión](/docs/battles/weapon-traits-and-templates#plantilla-de-explosión) centrada en un punto visible a 15" o menos del lanzador; a continuación, se dispersa d6".
 
-Cada guerrero dentro de su área recibe el impacto del siguiente ataque:
+Cada combatiente dentro de su área recibe el impacto del siguiente ataque:
 
 | Penetración | Daño |
 | --- | --- |
@@ -81,7 +81,7 @@ Cada guerrero dentro de su área recibe el impacto del siguiente ataque:
 
 Una vez resueltos los ataques, la plantilla de explosión permanece donde está. Representa un vórtice que permanece en juego hasta el final de la ronda.
 
-No se puede trazar línea de visión a través del vórtice para guerreros que estén a la misma altura. Además, los guerreros que comiencen su activación dentro del vórtice o se muevan a través de él reciben el impacto del mismo ataque.
+No se puede trazar línea de visión a través del vórtice para combatientes que estén a la misma altura. Además, los combatientes que comiencen su activación dentro del vórtice o se muevan a través de él reciben el impacto del mismo ataque.
 
 Al final de la ronda, retira el vórtice.
 
@@ -94,7 +94,7 @@ Al final de la ronda, retira el vórtice.
 ### 1 - Esencia curativa
 *Hechizo de curación* — **Valor de lanzamiento [6+]**
 
-Elige como objetivo a un guerrero amigo visible a 15" o menos del lanzador. El objetivo recupera d3 puntos de vida.
+Elige como objetivo a un combatiente amigo visible a 15" o menos del lanzador. El objetivo recupera d3 puntos de vida.
 
 **Lanzamiento crítico [9+]:** Recupera 3 puntos de vida en lugar de d3.
 
@@ -103,16 +103,16 @@ Elige como objetivo a un guerrero amigo visible a 15" o menos del lanzador. El o
 ### 2 - Bendecir el filo
 *Hechizo de encantamiento* — **Valor de lanzamiento [7+]**
 
-Elige a un guerrero amigo visible a 9" o menos del lanzador para que tenga filos bendecidos hasta el final de la ronda. Mientras un guerrero tenga filos bendecidos, suma 1 a las tiradas de impacto de sus ataques cuerpo a cuerpo.
+Elige a un combatiente amigo visible a 9" o menos del lanzador para que tenga filos bendecidos hasta el final de la ronda. Mientras un combatiente tenga filos bendecidos, suma 1 a las tiradas de impacto de sus ataques cuerpo a cuerpo.
 
-**Lanzamiento crítico [10+]:** Si se lanza de forma crítica, pueden elegirse hasta 2 guerreros amigos en lugar de 1.
+**Lanzamiento crítico [10+]:** Si se lanza de forma crítica, pueden elegirse hasta 2 combatientes amigos en lugar de 1.
 
 ---
 
 ### 3 - Celeridad divina
 *Hechizo de aura* — **Valor de lanzamiento [6+]**
 
-Hasta el final de la ronda, el lanzador tiene un aura de celeridad divina de 9". Los guerreros amigos que comiencen un movimiento mientras estén dentro del aura suman 1" a la distancia máxima que pueden mover.
+Hasta el final de la ronda, el lanzador tiene un aura de celeridad divina de 9". Los combatientes amigos que comiencen un movimiento mientras estén dentro del aura suman 1" a la distancia máxima que pueden mover.
 
 **Lanzamiento crítico [10+]:** Aumenta el alcance del aura de 9" a 12".
 
@@ -121,16 +121,16 @@ Hasta el final de la ronda, el lanzador tiene un aura de celeridad divina de 9".
 ### 4 - Voluntad de los Santos
 *Hechizo de encantamiento* — **Valor de lanzamiento [7+]**
 
-Elige a un guerrero amigo visible a 15" o menos del lanzador. Ese guerrero posee la Voluntad de los Santos hasta el final de la ronda. Mientras un guerrero posea la Voluntad de los Santos, mejora su valor de Armadura en 1, hasta un máximo de 2+ (por ejemplo, 6+ pasa a ser 5+).
+Elige a un combatiente amigo visible a 15" o menos del lanzador. Ese combatiente posee la Voluntad de los Santos hasta el final de la ronda. Mientras un combatiente posea la Voluntad de los Santos, mejora su valor de Armadura en 1, hasta un máximo de 2+ (por ejemplo, 6+ pasa a ser 5+).
 
-**Lanzamiento crítico [10+]:** Si se lanza de forma crítica, pueden elegirse hasta 2 guerreros amigos en lugar de 1.
+**Lanzamiento crítico [10+]:** Si se lanza de forma crítica, pueden elegirse hasta 2 combatientes amigos en lugar de 1.
 
 ---
 
 ### 5 - Fuerza sagrada
 *Hechizo de aura* — **Valor de lanzamiento [7+]**
 
-Hasta el final de la ronda, el lanzador tiene un aura de fuerza sagrada de 6". Suma 1 a los valores de Daño crítico de las armas cuerpo a cuerpo usadas por guerreros amigos mientras estén dentro del aura.
+Hasta el final de la ronda, el lanzador tiene un aura de fuerza sagrada de 6". Suma 1 a los valores de Daño crítico de las armas cuerpo a cuerpo usadas por combatientes amigos mientras estén dentro del aura.
 
 **Lanzamiento crítico [10+]:** Aumenta el alcance del aura de 6" a 9".
 
@@ -139,10 +139,10 @@ Hasta el final de la ronda, el lanzador tiene un aura de fuerza sagrada de 6". S
 ### 6 - Suelo consagrado
 *Hechizo de aura* — **Valor de lanzamiento [8+]**
 
-Elige un punto visible en el suelo del campo de batalla a 12" o menos del lanzador. Mientras un guerrero amigo esté a 3" o menos de ese punto, su valor de armadura mejora en 1.
+Elige un punto visible en el suelo del campo de batalla a 12" o menos del lanzador. Mientras un combatiente amigo esté a 3" o menos de ese punto, su valor de armadura mejora en 1.
 
 El hechizo permanece en juego. Mientras este hechizo esté en juego, el lanzador debe superar un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) al inicio de su activación; de lo contrario, el hechizo termina. Si intenta lanzar este hechizo de nuevo mientras sigue en juego, la primera instancia del mismo termina (incluso si falla al lanzarlo de nuevo).
 
 Si el lanzador es abatido, el hechizo termina.
 
-**Lanzamiento crítico [12+]:** Mientras el hechizo esté en juego, los guerreros amigos se ven afectados mientras estén a 6" o menos de ese punto, en lugar de 3".
+**Lanzamiento crítico [12+]:** Mientras el hechizo esté en juego, los combatientes amigos se ven afectados mientras estén a 6" o menos de ese punto, en lugar de 3".

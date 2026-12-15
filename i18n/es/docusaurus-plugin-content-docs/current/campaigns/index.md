@@ -4,7 +4,7 @@ slug: /campaigns
 title: Campañas
 ---
 
-> *Para cada banda que entra en la Ciudad, se teje un relato. Un hilo entrelazado con batallas libradas, heridas sufridas y fortunas halladas. ¿Cuál será el destino de tu banda? ¿Tendrán el coraje, la suerte o la providencia de los Santos para sobrevivir donde otros perecieron?*
+> *Para cada banda que entra en la Ciudad, se teje un relato. Un hilo entrelazado con batallas libradas, lesiones sufridas y fortunas halladas. ¿Cuál será el destino de tu banda? ¿Tendrán el coraje, la suerte o la providencia de los Santos para sobrevivir donde otros perecieron?*
 >
 > *Es hora de entrar en la Ciudad y decidir su destino.*
 
@@ -22,15 +22,15 @@ Al inicio de la campaña, las bandas no controlan ninguna posesión. Después de
 
 ### La secuencia posterior a la batalla
 
-Después de cada batalla de la campaña, ambos jugadores resolverán una secuencia de siete pasos denominada [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence). Cada paso abarca un aspecto distinto, desde determinar qué posesión pasa a controlar el vencedor hasta tirar por las heridas que sufren los guerreros, y mucho más.
+Después de cada batalla de la campaña, ambos jugadores resolverán una secuencia de siete pasos denominada [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence). Cada paso abarca un aspecto distinto, desde determinar qué posesión pasa a controlar el vencedor hasta tirar por las lesiones que sufren los combatientes, y mucho más.
 
-### Heridas
+### Lesiones
 
-Los guerreros abatidos en batalla no mueren necesariamente en el acto. En su lugar, los jugadores realizan [tiradas de heridas](/docs/campaigns/aftermath-sequence#paso-dos---determinar-heridas) por cada guerrero abatido al final de la batalla. Si tienen suerte, el guerrero se recuperará por completo. Los menos afortunados sufrirán diversas heridas, desde perder un ojo o sucumbir a la Putrefacción Negra hasta morir en el acto (en cuyo caso el guerrero se retira permanentemente de la banda para el resto de la campaña).
+Los combatientes abatidos en batalla no mueren necesariamente en el acto. En su lugar, los jugadores realizan [tiradas de lesiones](/docs/campaigns/aftermath-sequence#paso-dos---determinar-lesiones) por cada combatiente abatido al final de la batalla. Si tienen suerte, el combatiente se recuperará por completo. Los menos afortunados sufrirán diversas lesiones, desde perder un ojo o sucumbir a la Putrefacción Negra hasta morir en el acto (en cuyo caso el combatiente se retira permanentemente de la banda para el resto de la campaña).
 
 ### Experiencia y avances
 
-Los guerreros que sobreviven a la batalla y realizan gestas de valor serán recompensados con experiencia. A medida que los guerreros ganan experiencia obtendrán nuevos rangos y, cada vez que lo hagan, podrás tirar por ellos en la tabla de avances, otorgándoles un aumento permanente en uno de sus valores (como sus valores de Filo o de Arco) o concediéndoles una habilidad.
+Los combatientes que sobreviven a la batalla y realizan gestas de valor serán recompensados con experiencia. A medida que los combatientes ganan experiencia obtendrán nuevos rangos y, cada vez que lo hagan, podrás tirar por ellos en la tabla de avances, otorgándoles un aumento permanente en uno de sus valores (como sus valores de Filo o de Arco) o concediéndoles una habilidad.
 
 ### Explorar la Ciudad
 
@@ -40,7 +40,7 @@ En el cuarto paso de la secuencia posterior a la batalla podrás enviar una part
 
 A medida que la campaña avanza, tu banda ganará más plata. La plata se puede obtener recaudando ingresos de las posesiones, reclamando tesoros en batalla y encontrando alijos ocultos al explorar la Ciudad.
 
-Con esta plata ganada, la banda puede reclutar nuevos guerreros y mejorar sus armas y equipo.
+Con esta plata ganada, la banda puede reclutar nuevos combatientes y mejorar sus armas y equipo.
 
 ### Curiosidades y reliquias
 
@@ -147,8 +147,8 @@ Si es así, la banda en desventaja tira en la tabla de Bonificaciones por desven
 | d6 | Bonificación por desventaja |
 | --- | --- |
 | **1** | **Por tu cuenta...:** Tus aliados no han respondido a tu llamada de auxilio esta vez. Sin bonificación. |
-| **2** | **Susurros y espías:** Escuchas rumores sobre la ubicación de tu enemigo y te mueves para rodearlo. Puedes repetir las [tiradas de refuerzos](/docs/scenarios#llegada-de-refuerzos) de tus guerreros amigos en esta batalla. |
-| **3** | **Un paquete de veneno:** Un remitente desconocido entrega viales de veneno a tu banda. Recibes d3 Viales de veneno que puedes equipar de inmediato a guerreros amigos (cualquiera que no equipes se guarda en tu alijo). |
-| **4** | **Una tintura a elegir:** Un poderoso benefactor consigue que un alquimista prepare una poción para ayudarte en la batalla venidera. Elige 1 de los siguientes objetos y equípalo a un guerrero amigo o guárdalo en tu alijo:<br/>• Tónico de velocidad<br/>• Tónico de fuerza<br/>• Tónico de puntería firme<br/>• Tónico de entereza<br/>• Tónico de mente<br/>• Tónico de levitación<br/>Estos objetos se encuentran. |
-| **5** | **Recompensa de plata:** Un enemigo de tu enemigo contacta contigo en la víspera de la batalla. Pagará buena plata por ver a la otra banda derrotada y expulsada. En el paso 5 de la secuencia posterior a la batalla, tu banda gana d6 monedas de plata por cada guerrero enemigo abatido durante la batalla. Por cada guerrero enemigo muerto en la secuencia posterior a la batalla, tu banda gana 25 monedas de plata adicionales. |
+| **2** | **Susurros y espías:** Escuchas rumores sobre la ubicación de tu enemigo y te mueves para rodearlo. Puedes repetir las [tiradas de refuerzos](/docs/scenarios#llegada-de-refuerzos) de tus combatientes amigos en esta batalla. |
+| **3** | **Un paquete de veneno:** Un remitente desconocido entrega viales de veneno a tu banda. Recibes d3 Viales de veneno que puedes equipar de inmediato a combatientes amigos (cualquiera que no equipes se guarda en tu alijo). |
+| **4** | **Una tintura a elegir:** Un poderoso benefactor consigue que un alquimista prepare una poción para ayudarte en la batalla venidera. Elige 1 de los siguientes objetos y equípalo a un combatiente amigo o guárdalo en tu alijo:<br/>• Tónico de velocidad<br/>• Tónico de fuerza<br/>• Tónico de puntería firme<br/>• Tónico de entereza<br/>• Tónico de mente<br/>• Tónico de levitación<br/>Estos objetos se encuentran. |
+| **5** | **Recompensa de plata:** Un enemigo de tu enemigo contacta contigo en la víspera de la batalla. Pagará buena plata por ver a la otra banda derrotada y expulsada. En el paso 5 de la secuencia posterior a la batalla, tu banda gana d6 monedas de plata por cada combatiente enemigo abatido durante la batalla. Por cada combatiente enemigo muerto en la secuencia posterior a la batalla, tu banda gana 25 monedas de plata adicionales. |
 | **6** | **La posesión oculta:** Te enteras de la existencia de una posesión en esta zona de la Ciudad; si logras expulsar a tus rivales, será tuya. Busca 2 dados de distinto color y designa 1 como decenas y el otro como unidades. Luego, haz una tirada de d66 con esos dados y mantenla oculta a tu oponente (por ejemplo, colocándola bajo un cubilete). El resultado de esa tirada es otra Posesión, cuya ubicación solo tú conoces. Si ganas esta batalla y eliges «Reclamar el botín», puedes tomar el control de esta posesión en lugar de la posesión de recompensa. |

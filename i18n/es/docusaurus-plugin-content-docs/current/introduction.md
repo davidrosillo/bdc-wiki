@@ -13,7 +13,7 @@ title: Introducción
 
 ## Introducción
 
-![Guerrero esqueleto](/img/art/skeleton-spearman.png)
+![Combatiente esqueleto](/img/art/skeleton-spearman.png)
 
 ### ¡Bienvenidos a la prueba de juego de Black Death City!
 
@@ -35,7 +35,7 @@ La portada del documento indicará su número de versión (empezando por la 1.00
 
 ### Lista de banda
 
-Además de este documento, os convendrá imprimir algunas copias de la [Lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles) (que podéis encontrar como descarga aparte). Es fundamental para anotar en ella los detalles de vuestra banda.
+Además de este documento, os convendrá imprimir algunas copias de la [Lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-combatiente-imprimibles) (que podéis encontrar como descarga aparte). Es fundamental para anotar en ella los detalles de vuestra banda.
 
 ### Hoja de referencia rápida
 
@@ -61,7 +61,7 @@ Black Death City es un wargame de escaramuzas donde bandas de facciones rivales 
 
 ### Recluta una banda
 
-En Black Death City, cada jugador toma el mando de una banda de alrededor de una docena de guerreros. Cada banda pertenece a una de las distintas facciones del trasfondo y dispone de una lista única de guerreros y equipo entre los que elegir. Los jugadores comienzan con 1000 monedas de plata con las que reclutar su banda inicial.
+En Black Death City, cada jugador toma el mando de una banda de alrededor de una docena de combatientes. Cada banda pertenece a una de las distintas facciones del trasfondo y dispone de una lista única de combatientes y equipo entre los que elegir. Los jugadores comienzan con 1000 monedas de plata con las que reclutar su banda inicial.
 
 ### Libra batallas
 
@@ -69,7 +69,7 @@ Una vez que un jugador ha reclutado su banda, está listo para librar batallas c
 
 ### Explora la Ciudad
 
-Estas batallas están conectadas en una narrativa continua llamada campaña, donde el resultado de cada batalla afecta a la siguiente. Tu banda crecerá y cambiará a lo largo de la campaña. Los guerreros pueden ganar experiencia y nuevas habilidades. Pueden sufrir heridas permanentes o incluso morir y ser eliminados de tu banda. Además, cada banda competirá por el control de las muchas posesiones de la Ciudad, con las que podrá ganar más plata para reclutar nuevos guerreros y comprar equipo adicional.
+Estas batallas están conectadas en una narrativa continua llamada campaña, donde el resultado de cada batalla afecta a la siguiente. Tu banda crecerá y cambiará a lo largo de la campaña. Los combatientes pueden ganar experiencia y nuevas habilidades. Pueden sufrir lesiones permanentes o incluso morir y ser eliminados de tu banda. Además, cada banda competirá por el control de las muchas posesiones de la Ciudad, con las que podrá ganar más plata para reclutar nuevos combatientes y comprar equipo adicional.
 
 ---
 
@@ -77,7 +77,7 @@ Estas batallas están conectadas en una narrativa continua llamada campaña, don
 
 Para jugar a Black Death City, necesitarás lo siguiente:
 
-- **Miniaturas:** Los guerreros de la banda de un jugador se representan mediante miniaturas. El juego está diseñado para miniaturas a escala de 25 mm a 30 mm. Una vez que el jugador haya elegido a qué facción pertenece su banda, puede usar cualquier miniatura adecuada de su colección para representar a los guerreros. Los guerreros de tamaño humano deben montarse en peanas de 25 mm a 40 mm. Los guerreros más grandes (como los Ogros Mercenarios y otros brutos) pueden montarse en peanas de 40 mm a 60 mm. Las peanas pueden ser circulares o cuadradas.
+- **Miniaturas:** Los combatientes de la banda de un jugador se representan mediante miniaturas. El juego está diseñado para miniaturas a escala de 25 mm a 30 mm. Una vez que el jugador haya elegido a qué facción pertenece su banda, puede usar cualquier miniatura adecuada de su colección para representar a los combatientes. Los combatientes de tamaño humano deben montarse en peanas de 25 mm a 40 mm. Los combatientes más grandes (como los Ogros Mercenarios y otros brutos) pueden montarse en peanas de 40 mm a 60 mm. Las peanas pueden ser circulares o cuadradas.
 - **Un campo de batalla y escenografía:** El juego está diseñado para jugarse en un campo de batalla de 36 pulgadas por 36 pulgadas (3 pies por 3 pies), aunque también funciona en un campo de batalla de 30 pulgadas por 44 pulgadas. Ambos son tamaños estándar utilizados en otros juegos y se puede encontrar una gran variedad de tapetes de juego a la venta.
 
   Black Death City es un lugar de calles retorcidas, ruinas desmoronadas y edificios incendiados. La escenografía de estilo bajomedieval es la que mejor encaja con la temática del juego.
@@ -109,11 +109,11 @@ El libro se divide en varios capítulos para facilitar su consulta:
 
 ### Capítulo 1 - Conceptos básicos
 
-El primer capítulo explica los principios básicos del juego: cómo funcionan las mediciones, los distintos tipos de tiradas de dados, los valores de un guerrero y otros fundamentos.
+El primer capítulo explica los principios básicos del juego: cómo funcionan las mediciones, los distintos tipos de tiradas de dados, los valores de un combatiente y otros fundamentos.
 
 ### Capítulo 2 - Batallas
 
-Este capítulo detalla las reglas para librar batallas, incluyendo cómo se juegan las rondas de una batalla, cómo se turnan los jugadores para activar guerreros de su banda y cómo los guerreros pueden moverse y realizar acciones, como atacar o lanzar un hechizo.
+Este capítulo detalla las reglas para librar batallas, incluyendo cómo se juegan las rondas de una batalla, cómo se turnan los jugadores para activar combatientes de su banda y cómo los combatientes pueden moverse y realizar acciones, como atacar o lanzar un hechizo.
 
 ### Capítulo 3 - Escenarios
 
@@ -125,7 +125,7 @@ Este capítulo se centra en reclutar tu banda y detalla todas las diferentes opc
 
 ### Capítulo 5 - Campañas
 
-Las batallas que libras se enlazan en una historia continua llamada campaña. En la práctica, esto significa que después de cada batalla ambos jugadores resuelven una serie de pasos llamada [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence). Esta secuencia determina cosas como las heridas que sufren tus guerreros caídos, la experiencia y las nuevas habilidades que obtienen, así como el cálculo de los ingresos que tu banda recibe de sus posesiones en la Ciudad.
+Las batallas que libras se enlazan en una historia continua llamada campaña. En la práctica, esto significa que después de cada batalla ambos jugadores resuelven una serie de pasos llamada [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence). Esta secuencia determina cosas como las lesiones que sufren tus combatientes caídos, la experiencia y las nuevas habilidades que obtienen, así como el cálculo de los ingresos que tu banda recibe de sus posesiones en la Ciudad.
 
 ### Capítulo 6 - Referencia
 

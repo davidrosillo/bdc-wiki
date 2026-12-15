@@ -20,17 +20,17 @@ Esta sección incluye todas las reglas para reclutar una banda del Gremio de Mer
 - [**Orígenes**](#orígenes)
 - [**Bastiones**](#bastiones)
 - **Mejoras de bastión**
-- **Lista de guerreros del Gremio de Mercenarios**
+- **Lista de combatientes del Gremio de Mercenarios**
 - **[La Armería del Gremio](./armoury)**
 - **[Saberes de hechizos del Gremio de Mercenarios](./spells)**
 - **[Habilidades del Gremio de Mercenarios](./skills)**
-- **[Pergaminos de guerrero del Gremio de Mercenarios](./scrolls)**
+- **[Pergaminos de combatiente del Gremio de Mercenarios](./scrolls)**
 
 ---
 
 ## Orígenes
 
-Antes de contratar a ningún guerrero, elige un origen para tu banda y anótalo en tu [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles). Cada origen incluye diferentes reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
+Antes de contratar a ningún combatiente, elige un origen para tu banda y anótalo en tu [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-combatiente-imprimibles). Cada origen incluye diferentes reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
 
 ### Espadas a sueldo
 
@@ -72,7 +72,7 @@ Toda banda del Gremio de Mercenarios controla uno de los siguientes bastiones du
 
 **Reglas especiales:**
 
-- **Instrucción de combate:** En el paso 3 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence) puedes elegir hasta 3 Secuaces amigos para entrenar. Cada uno de esos guerreros gana d6 de experiencia adicional.
+- **Instrucción de combate:** En el paso 3 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence) puedes elegir hasta 3 Secuaces amigos para entrenar. Cada uno de esos combatientes gana d6 de experiencia adicional.
 - **Deseosos de demostrar su valía:** En el paso 6 de la secuencia posterior a la batalla, tira un dado. Con un 6, un Recluta del Gremio llega al Cuartel del Gremio. Puedes reclutar a un Recluta del Gremio para tu banda por 0 monedas de plata.
 
 ### Mansión en ruinas
@@ -130,7 +130,7 @@ Durante la campaña, las bandas del Gremio de Mercenarios podrán mejorar su bas
 
 *Al otro lado del patio construyes un taller para el mantenimiento y reparación de armas de pólvora negra. Se contrata a un hábil armero para mantener en buen estado las armas de fuego de la banda.*
 
-- **Armas de fuego mantenidas:** En cada batalla puedes ignorar el primer encasquillamiento sufrido por un guerrero amigo.
+- **Armas de fuego mantenidas:** En cada batalla puedes ignorar el primer encasquillamiento sufrido por un combatiente amigo.
 
 ### Consulta de cirujano
 
@@ -147,11 +147,11 @@ Durante la campaña, las bandas del Gremio de Mercenarios podrán mejorar su bas
 
 ---
 
-## Lista de guerreros del Gremio de Mercenarios
+## Lista de combatientes del Gremio de Mercenarios
 
 ### Líderes (1)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | --- | --- |
 | Capitán del Gremio | 140p |
 | Noble | 150p |
@@ -160,7 +160,7 @@ Durante la campaña, las bandas del Gremio de Mercenarios podrán mejorar su bas
 
 ### Campeones (0-3)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | --- | --- |
 | 0-1 Hechicero del Gremio | 120p |
 | 0-1 Clérigo del Gremio | 120p |
@@ -170,19 +170,19 @@ Durante la campaña, las bandas del Gremio de Mercenarios podrán mejorar su bas
 
 ### Secuaces (5+)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | --- | --- |
 | Mercenario del Gremio | 50p |
 | Recluta del Gremio | 30p |
 
 ### Brutos (0-2)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | --- | --- |
 | Ogro Mercenario | 100p |
 
 ### Bestias (0-3)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | --- | --- |
 | Perro de Caza | 30p |

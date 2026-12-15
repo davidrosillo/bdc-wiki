@@ -20,17 +20,17 @@ Esta sección incluye todas las reglas para reclutar una banda de los Aquelarres
 - Orígenes
 - Bastiones
 - Mejoras del bastión
-- Lista de guerreros de los Aquelarres de la Muerte
+- Lista de combatientes de los Aquelarres de la Muerte
 - Armería del Aquelarre
 - Saberes mágicos de los Aquelarres de la Muerte
 - Habilidades de los Aquelarres de la Muerte
-- Pergaminos de guerrero de los Aquelarres de la Muerte
+- Pergaminos de combatiente de los Aquelarres de la Muerte
 
 ---
 
 ## Orígenes
 
-Antes de contratar a ningún guerrero, elige un origen para tu banda y anótalo en tu [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles). Cada origen incluye diferentes reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
+Antes de contratar a ningún combatiente, elige un origen para tu banda y anótalo en tu [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-combatiente-imprimibles). Cada origen incluye diferentes reglas especiales y restricciones. Puedes consultar los bastiones más abajo.
 
 ### Aristócratas de la Sangre
 
@@ -74,7 +74,7 @@ Situada en el distrito noble, esta hacienda parece haber sobrevivido intacta a l
 
 **Reglas especiales**
 
-- **Banquete de Sangre:** En el paso 3 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), elige hasta 3 guerreros **Vampiro** aliados para que se sienten a la mesa. Cada uno de esos guerreros gana d6 de experiencia adicional. Si ganaste la batalla, cada uno de esos guerreros gana 2d6 de experiencia adicional en su lugar.
+- **Banquete de Sangre:** En el paso 3 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), elige hasta 3 combatientes **Vampiro** aliados para que se sienten a la mesa. Cada uno de esos combatientes gana d6 de experiencia adicional. Si ganaste la batalla, cada uno de esos combatientes gana 2d6 de experiencia adicional en su lugar.
 
 ### Salón del Embalsamador
 
@@ -130,7 +130,7 @@ Los huesos de generaciones pasadas se acumulan en esta cámara mórbida, apilado
 
 ### Cripta Exhumada
 
-En lo profundo bajo tu bastión yacen los restos de un guerrero antiguo y poderoso. Exhumas su cripta con la esperanza de hallar una poderosa reliquia en su interior...
+En lo profundo bajo tu bastión yacen los restos de un combatiente antiguo y poderoso. Exhumas su cripta con la esperanza de hallar una poderosa reliquia en su interior...
 
 - **Tesoro de la Cripta:** Cuando se elige esta mejora, puedes tirar una vez en la [tabla de Reliquias](/docs/campaigns/relics).
 
@@ -144,7 +144,7 @@ Contratas a un criado con conocimientos sobre diversas toxinas. Al caer cada noc
 
 Esta elevada torre es un lugar al que ningún mortal se atrevería a ascender, pues sus almenas albergan una bandada de gárgolas. Desde aquí alzan el vuelo, describiendo círculos en lo alto sobre la Ciudad antes de lanzarse sobre su presa.
 
-- **Sobrevolar los Cielos:** Si una **Gárgola** aliada comienza la batalla en reserva, en lugar de hacer una [tirada de refuerzos](/docs/scenarios#llegada-de-refuerzos) por ella, puedes declarar que está sobrevolando los cielos. Si lo haces, llega en el paso de Inicio de ronda de la siguiente ronda, antes de que se realice ninguna tirada de refuerzos. Puede desplegarse en cualquier lugar del campo de batalla a más de 9" de todos los guerreros enemigos.
+- **Sobrevolar los Cielos:** Si una **Gárgola** aliada comienza la batalla en reserva, en lugar de hacer una [tirada de refuerzos](/docs/scenarios#llegada-de-refuerzos) por ella, puedes declarar que está sobrevolando los cielos. Si lo haces, llega en el paso de Inicio de ronda de la siguiente ronda, antes de que se realice ninguna tirada de refuerzos. Puede desplegarse en cualquier lugar del campo de batalla a más de 9" de todos los combatientes enemigos.
 
 ### Mausoleo del Nigromante
 
@@ -154,11 +154,11 @@ Los restos de un poderoso nigromante son traídos a tu Bastión y consagrados de
 
 ---
 
-## Lista de guerreros de los Aquelarres de la Muerte
+## Lista de combatientes de los Aquelarres de la Muerte
 
 ### Líderes (1)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
 | Noble Maldito por la Sangre | 185p |
 | Nigromante | 165p |
@@ -167,7 +167,7 @@ Los restos de un poderoso nigromante son traídos a tu Bastión y consagrados de
 
 ### Campeones (0-3)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
 | 0-1 Cortesana Maldita por la Sangre | 125p |
 | 0-1 Caballero Maldito por la Sangre | 95p |
@@ -177,7 +177,7 @@ Los restos de un poderoso nigromante son traídos a tu Bastión y consagrados de
 
 ### Secuaces (5+)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
 | 0-1 Criado | 45p |
 | Guerrero Esqueleto | 40p |
@@ -185,14 +185,14 @@ Los restos de un poderoso nigromante son traídos a tu Bastión y consagrados de
 
 ### Brutos (0-2)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
 | Ogro Zombi | 95p |
 | Gárgola | 150p |
 
 ### Bestias (0-3)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
 | Lobo Terrible | 50p |
 | Murciélago Terrible | 60p |

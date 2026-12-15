@@ -142,7 +142,7 @@ Consulta las reglas completas en el Capítulo 2.
 | :--- | :--- |
 | **[Arcana](/docs/battles/weapon-traits-and-templates#arcana)** | Impactos críticos con 5+ |
 | **[Contundente](/docs/battles/weapon-traits-and-templates#contundente)** | Los impactos críticos infligen 1 de daño aunque se salven |
-| **[Preparada](/docs/battles/weapon-traits-and-templates#preparada)** | Iniciativa contra guerreros que cargan |
+| **[Preparada](/docs/battles/weapon-traits-and-templates#preparada)** | Iniciativa contra combatientes que cargan |
 | **[Guardia](/docs/battles/weapon-traits-and-templates#guardia)** | 1 fallo puede parar un impacto |
 | **[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
 | **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
@@ -150,8 +150,8 @@ Consulta las reglas completas en el Capítulo 2.
 | **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana Aparatosa |
 | **Rara** | Limitada por el número indicado |
 | **[Recarga](/docs/battles/weapon-traits-and-templates#recarga)** | Renuncia a un Movimiento o Acción para recargar |
-| **Barrido** | Los impactos críticos también infligen 1 de daño a otro guerrero enemigo a 2" o menos del atacante |
-| **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque en mano torpe |
+| **Barrido** | Los impactos críticos también infligen 1 de daño a otro combatiente enemigo a 2" o menos del atacante |
+| **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por combatiente. Sin ataque en mano torpe |
 | **[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)** | -1 a las tiradas de ataque |
 | **[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)** | No puede parar ni ser parada |
 
@@ -162,42 +162,42 @@ Consulta las reglas completas en el Capítulo 2.
 ### Candelabro Maldito
 *Objeto sostenido, Raro: 0-1, 15 monedas de plata*
 
-Los guerreros Humanos y Semihumanos no pueden curarse mientras estén a 6" o menos de cualquier guerrero equipado con este objeto.
+Los combatientes Humanos y Semihumanos no pueden curarse mientras estén a 6" o menos de cualquier combatiente equipado con este objeto.
 
 ### Reloj de Arena Oscuro
 *Objeto, Raro: 0-1, 30 monedas de plata*
 
-Una vez por batalla, este guerrero puede usar este objeto durante su activación. Si lo hace, puede realizar 1 movimiento adicional.
+Una vez por batalla, este combatiente puede usar este objeto durante su activación. Si lo hace, puede realizar 1 movimiento adicional.
 
 ### Campana Encantada
 *Objeto, Raro: 0-1, 10 monedas de plata*
 
-Una vez por batalla, puedes repetir una tirada de fallo de lanzamiento realizada para este guerrero.
+Una vez por batalla, puedes repetir una tirada de fallo de lanzamiento realizada para este combatiente.
 
 ### Grimorio
 *Objeto, Raro: 0-1, 15 monedas de plata*
 
-Una vez por batalla, después de que este guerrero haya realizado una tirada de lanzamiento, puedes repetir la tirada de lanzamiento.
+Una vez por batalla, después de que este combatiente haya realizado una tirada de lanzamiento, puedes repetir la tirada de lanzamiento.
 
 ### Estandarte Espectral
 *Objeto sostenido, Raro: 0-1, 25 monedas de plata*
 
-Mientras este guerrero esté en el campo de batalla, puedes repetir las tiradas de huida.
+Mientras este combatiente esté en el campo de batalla, puedes repetir las tiradas de huida.
 
-Puedes repetir los [chequeos de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) realizados por guerreros aliados mientras estén a 12" o menos de este guerrero y este guerrero sea visible para ellos.
+Puedes repetir los [chequeos de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) realizados por combatientes aliados mientras estén a 12" o menos de este combatiente y este combatiente sea visible para ellos.
 
 ### Farol del Crepúsculo
 *Objeto sostenido, 4 monedas de plata*
 
-Empeora en 1 el valor de Armadura de los guerreros enemigos Humanos y Semihumanos mientras estén trabados con cualquier guerrero equipado con este objeto.
+Empeora en 1 el valor de Armadura de los combatientes enemigos Humanos y Semihumanos mientras estén trabados con cualquier combatiente equipado con este objeto.
 
 ### Fuegos Fatuos Protectores
 *Objeto, 10 monedas de plata*
 
-Una vez por batalla, puedes repetir una [tirada de armadura](/docs/battles/combat-and-actions#1-realizar-una-tirada-de-armadura) realizada para este guerrero.
+Una vez por batalla, puedes repetir una [tirada de armadura](/docs/battles/combat-and-actions#1-realizar-una-tirada-de-armadura) realizada para este combatiente.
 
 :::info Objetos sostenidos
-Algunos objetos tienen la palabra clave **Objeto sostenido** (p. ej., Escudos). Estos objetos cuentan para el número de armas cuerpo a cuerpo con las que puede equiparse un guerrero en lugar del número de objetos. Además, tienen la siguiente regla:
+Algunos objetos tienen la palabra clave **Objeto sostenido** (p. ej., Escudos). Estos objetos cuentan para el número de armas cuerpo a cuerpo con las que puede equiparse un combatiente en lugar del número de objetos. Además, tienen la siguiente regla:
 
-- **Armas a dos manos y Objetos sostenidos:** Un guerrero no puede equiparse con un objeto sostenido y un arma a dos manos, a menos que el arma sea un arma de asta (p. ej., una Lanza y un Escudo).
+- **Armas a dos manos y Objetos sostenidos:** Un combatiente no puede equiparse con un objeto sostenido y un arma a dos manos, a menos que el arma sea un arma de asta (p. ej., una Lanza y un Escudo).
 :::

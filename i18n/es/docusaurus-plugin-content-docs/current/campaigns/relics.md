@@ -14,17 +14,17 @@ De forma similar a las curiosidades, las reglas pueden pedirte que tires en esta
 
 ### Objetos de alijo
 
-Ciertas reliquias tienen la palabra clave **Objeto de alijo**. Los objetos de alijo no son equipo de combate y los guerreros no pueden equiparse con ellos. En su lugar, los objetos de alijo se guardan en el alijo de tu banda hasta que se vendan o se usen.
+Ciertas reliquias tienen la palabra clave **Objeto de alijo**. Los objetos de alijo no son equipo de combate y los combatientes no pueden equiparse con ellos. En su lugar, los objetos de alijo se guardan en el alijo de tu banda hasta que se vendan o se usen.
 
 **Usar objetos de alijo:** Ciertos objetos de alijo pueden usarse. Cada objeto de alijo indicará si puede usarse y cómo hacerlo. Retira el objeto de tu alijo después de usarlo.
 
 ### Armas reliquia
 
-Ciertas reliquias son armas cuerpo a cuerpo o armas a distancia. Su entrada detallará qué guerreros pueden equiparse con ellas.
+Ciertas reliquias son armas cuerpo a cuerpo o armas a distancia. Su entrada detallará qué combatientes pueden equiparse con ellas.
 
 ### Reliquias y Valoración de banda
 
-Sí debes incluir el coste de las reliquias con las que esté equipado un guerrero al calcular la [Valoración de banda](/docs/warbands#paso-6---calcular-la-valoración-de-tu-banda) de tu banda.
+Sí debes incluir el coste de las reliquias con las que esté equipado un combatiente al calcular la [Valoración de banda](/docs/warbands#paso-6---calcular-la-valoración-de-tu-banda) de tu banda.
 
 :::note[Nota del diseñador]
 Esto difiere de las curiosidades, cuyo coste no se incluye.
@@ -74,67 +74,67 @@ Esto difiere de las curiosidades, cuyo coste no se incluye.
 
 *El santo patrón de los carteristas y ladrones; quien porta este amuleto es capaz de ejecutar elaborados juegos de manos.*
 
-Al final de la activación de este guerrero, si no lleva ningún tesoro y está trabado en cuerpo a cuerpo con un guerrero enemigo que sí lo lleve, puedes tirar un dado. Con un 4+, ese guerrero enemigo deja de llevar ese tesoro y pasa a llevarlo este guerrero en su lugar.
+Al final de la activación de este combatiente, si no lleva ningún tesoro y está trabado en combate cuerpo a cuerpo con un combatiente enemigo que sí lo lleve, puedes tirar un dado. Con un 4+, ese combatiente enemigo deja de llevar ese tesoro y pasa a llevarlo este combatiente en su lugar.
 
 ### 13-14 - Bolsa de monedas encantada
 *Objeto, Reliquia, 15 de plata*
 
 *Aunque nunca equivaldrá al rescate de un noble, cada atardecer aparece un puñado de monedas de plata en el interior de esta modesta bolsa.*
 
-En el paso 3 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), si este guerrero participó en la batalla, su banda gana 2d6 de plata adicionales.
+En el paso 3 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), si este combatiente participó en la batalla, su banda gana 2d6 de plata adicionales.
 
 ### 15-16 - Reloj de bolsillo Von Zikmund
 *Objeto, Reliquia, 20 de plata*
 
 *Este reloj finamente labrado lleva la marca del taller Von Zikmund, antaño célebre en toda la Ciudad y más allá.*
 
-Puedes repetir las [tiradas de refuerzos](/docs/scenarios#llegada-de-refuerzos) realizadas para este guerrero.
+Puedes repetir las [tiradas de refuerzos](/docs/scenarios#llegada-de-refuerzos) realizadas para este combatiente.
 
 ### 21-22 - Anillo de rosas
 *Objeto, Reliquia, 25 de plata*
 
 *Hecho de plata moldeada con forma de pétalos de rosa, este anillo es un talismán capaz de mantener a raya la Putrefacción Negra.*
 
-Este guerrero no puede quedar envenenado. Además, en el paso 7 de cada secuencia posterior a la batalla, puedes retirar 1 nivel de Putrefacción Negra de este guerrero.
+Este combatiente no puede quedar envenenado. Además, en el paso 7 de cada secuencia posterior a la batalla, puedes retirar 1 nivel de Putrefacción Negra de este combatiente.
 
 ### 23-24 - Ojo del peregrino
 *Objeto, Reliquia, 25 de plata*
 
 *Cuando se hace rodar este extraño ojo de porcelana por el suelo, su mirada se posa sobre su próximo destino, o eso dicen.*
 
-Este objeto otorga 1 [repetición de exploración](/docs/campaigns/aftermath-sequence#la-tirada-de-exploración) (solo el dado de las decenas) si este guerrero forma parte de la partida de exploración.
+Este objeto otorga 1 [repetición de exploración](/docs/campaigns/aftermath-sequence#la-tirada-de-exploración) (solo el dado de las decenas) si este combatiente forma parte de la partida de exploración.
 
 Si el dado repetido saca un 1, el objeto se hace añicos.
 
 ### 25-26 - Amuleto de Santa Restoria
 *Objeto, Reliquia, 25 de plata*
 
-*Este amuleto es cálido al tacto y las heridas comienzan a cerrarse al sostenerlo. Pronto se enfría y permanece así hasta la mañana siguiente.*
+*Este amuleto es cálido al tacto y las lesiones comienzan a cerrarse al sostenerlo. Pronto se enfría y permanece así hasta la mañana siguiente.*
 
-Una vez por batalla, mientras este guerrero no esté trabado en cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
+Una vez por batalla, mientras este combatiente no esté trabado en combate cuerpo a cuerpo, puede usar este objeto para realizar la siguiente acción adicional:
 
-**Sostener amuleto [Acción adicional]:** Cura 1d6 de Vida a este guerrero.
+**Sostener amuleto [Acción adicional]:** Cura 1d6 de Vida a este combatiente.
 
 ### 31-32 - Piedra de afilar enana
 *Objeto de alijo, Reliquia, 30 de plata*
 
 *Grabada con extrañas runas geométricas, esta piedra de afilar puede dar a una hoja un filo muy superior al que lograría una común.*
 
-Al inicio de cada batalla, elige un arma cuerpo a cuerpo con la que esté equipado un guerrero aliado y tira un dado. Con un 1, la piedra de afilar se ha desgastado: retira la Piedra de afilar enana de tu alijo. Con un 2+, mejora en 1 el valor de Penetración de esa arma durante el resto de la batalla.
+Al inicio de cada batalla, elige un arma cuerpo a cuerpo con la que esté equipado un combatiente aliado y tira un dado. Con un 1, la piedra de afilar se ha desgastado: retira la Piedra de afilar enana de tu alijo. Con un 2+, mejora en 1 el valor de Penetración de esa arma durante el resto de la batalla.
 
 ### 33-34 - Vela de rosa negra
 *Objeto de alijo, Reliquia, 30 de plata*
 
 *Estas velas negras son muy codiciadas, pues se dice que inhalar sus vapores puede curar cualquier dolencia.*
 
-Puedes usar este objeto en el paso 6 de la secuencia posterior a la batalla. Elige un guerrero aliado que tenga una herida y tira un dado. Con un 2+, deja de tener esa herida.
+Puedes usar este objeto en el paso 6 de la secuencia posterior a la batalla. Elige un combatiente aliado que tenga una lesión y tira un dado. Con un 2+, deja de tener esa lesión.
 
 ### 35-36 - Frasco peculiar
 *Objeto, Reliquia, 20 de plata*
 
 *Cada amanecer este frasco aparece rellenado con un brebaje desconocido.*
 
-La primera vez que este guerrero se active en cada batalla, tira en la tabla siguiente para determinar en qué Tónico prodigioso se convierte el frasco.
+La primera vez que este combatiente se active en cada batalla, tira en la tabla siguiente para determinar en qué Tónico prodigioso se convierte el frasco.
 
 | 1d6 | Frasco peculiar |
 | :--- | :--- |
@@ -156,21 +156,21 @@ Las reglas de cada tónico pueden consultarse en la página de [Curiosidades](./
 
 *La factura de estas botas de cuero supera cuanto se halla en los talleres de la Ciudad. Su cuero flexible y sus suelas robustas llevan al portador sobre terreno abrupto con una facilidad prodigiosa.*
 
-Suma 1" al valor de Movimiento de este guerrero.
+Suma 1" al valor de Movimiento de este combatiente.
 
 ### 42 - Amuleto de Santa Fortuna
 *Objeto, Reliquia, 25 de plata*
 
 *Se dice que Santa Fortuna sonríe en ocasiones a quienes llevan su efigie. Quienes portan este amuleto ven cómo la suerte gira a su favor en los momentos más insospechados.*
 
-Cada vez que este guerrero realice un ataque a distancia o un ataque cuerpo a cuerpo, puedes repetir 1 dado de ataque.
+Cada vez que este combatiente realice un ataque a distancia o un ataque cuerpo a cuerpo, puedes repetir 1 dado de ataque.
 
 ### 43 - Estandarte de las almas perdidas
 *Objeto empuñado, Reliquia, 40 de plata*
 
 *Un viento extraño agita este estandarte desgarrado. Cuando se alza, las almas perdidas se remueven y quienes han caído pueden regresar aún a la lucha.*
 
-**[Acción]** Una vez por batalla, mientras el portador no esté trabado en cuerpo a cuerpo, puede usar este objeto empuñado como una acción. Si lo hace, tira un dado. Con un 1, no ocurre nada. Con un 2+, elige un guerrero aliado que haya sido abatido. Coloca a ese guerrero aliado a 1" o menos de este guerrero, sin estar trabado en cuerpo a cuerpo. Ese guerrero recupera 1d3 de Vida.
+**[Acción]** Una vez por batalla, mientras el portador no esté trabado en combate cuerpo a cuerpo, puede usar este objeto empuñado como una acción. Si lo hace, tira un dado. Con un 1, no ocurre nada. Con un 2+, elige un combatiente aliado que haya sido abatido. Coloca a ese combatiente aliado a 1" o menos de este combatiente, sin estar trabado en combate cuerpo a cuerpo. Ese combatiente recupera 1d3 de Vida.
 
 ### 44 - Tritón dorado
 *Objeto, Reliquia, 35 de plata*
@@ -179,23 +179,23 @@ Cada vez que este guerrero realice un ataque a distancia o un ataque cuerpo a cu
 
 Solo los Hechiceros y Sacerdotes pueden equiparse con este objeto.
 
-Una vez por batalla, cuando este guerrero realice una Acción arcana para lanzar un hechizo, puede usar el Tritón dorado. Si lo hace, se considera que ha canalizado poder.
+Una vez por batalla, cuando este combatiente realice una Acción arcana para lanzar un hechizo, puede usar el Tritón dorado. Si lo hace, se considera que ha canalizado poder.
 
 ### 45 - Escudo de espinas
 *Objeto empuñado, Reliquia, 20 de plata*
 
 *Espinas nudosas y retorcidas brotan de la madera de este escudo. Quienes sean lo bastante necios como para golpear a su portador pueden ver su propia carne atravesada a cambio.*
 
-Mejora en 1 el valor de Armadura de este guerrero, hasta un máximo de 2+ (por ejemplo, 6+ pasa a ser 5+).
+Mejora en 1 el valor de Armadura de este combatiente, hasta un máximo de 2+ (por ejemplo, 6+ pasa a ser 5+).
 
-Además, cada vez que este guerrero obtenga un 6 natural en una [tirada de armadura](/docs/battles/combat-and-actions#1-realizar-una-tirada-de-armadura) contra un ataque cuerpo a cuerpo, el guerrero atacante sufre 1 de daño.
+Además, cada vez que este combatiente obtenga un 6 natural en una [tirada de armadura](/docs/battles/combat-and-actions#1-realizar-una-tirada-de-armadura) contra un ataque cuerpo a cuerpo, el combatiente atacante sufre 1 de daño.
 
 ### 46 - Custodia de hierro
 *Objeto, Reliquia, 50 de plata*
 
 *Grabado con antiguas runas protectoras y pulido por generaciones de uso, se dice que este talismán desvía golpes que de otro modo resultarían mortales. Su protección es sutil, pero quienes lo llevan rara vez se separan de él por voluntad propia.*
 
-Mejora en 1 el valor de Armadura del guerrero (hasta un máximo de 2+).
+Mejora en 1 el valor de Armadura del combatiente (hasta un máximo de 2+).
 
 ---
 
@@ -208,21 +208,21 @@ Mejora en 1 el valor de Armadura del guerrero (hasta un máximo de 2+).
 
 *Blasonada con la heráldica de una casa noble y provista de un pomo contrapesado, esta pistola de pólvora negra finamente labrada está muy por encima de las armas de fuego comunes.*
 
-Cualquier guerrero que pueda equiparse con una pistola de pólvora negra puede equiparse con una Pistola de duelo heredada.
+Cualquier combatiente que pueda equiparse con una pistola de pólvora negra puede equiparse con una Pistola de duelo heredada.
 
 #### 52 - Carcaj envenenado y arco
 *Arma a distancia, Reliquia, 35 de plata*
 
 *Las flechas guardadas en este carcaj están untadas con una toxina letal, preparadas para derribar incluso al enemigo más recio.*
 
-Cualquier guerrero que pueda equiparse con un arma a distancia (que tenga acceso a una o más armas a distancia en sus listas de equipo) puede equiparse con un Carcaj envenenado y arco.
+Cualquier combatiente que pueda equiparse con un arma a distancia (que tenga acceso a una o más armas a distancia en sus listas de equipo) puede equiparse con un Carcaj envenenado y arco.
 
 #### 53 - Ballesta de repetición
 *Arma a distancia, Reliquia, 40 de plata*
 
 *Este ingenioso artilugio procede de Oriente y está diseñado para soltar una rápida sucesión de virotes. Un cargador montado sobre la culata alimenta los virotes en el mecanismo, permitiendo al tirador disparar una y otra vez sin detenerse a recargar tras cada tiro.*
 
-Cualquier guerrero que pueda equiparse con un arma a distancia (que tenga acceso a una o más armas a distancia en sus listas de equipo) puede equiparse con una Ballesta de repetición.
+Cualquier combatiente que pueda equiparse con un arma a distancia (que tenga acceso a una o más armas a distancia en sus listas de equipo) puede equiparse con una Ballesta de repetición.
 
 #### Tabla de armas reliquia a distancia
 
@@ -230,7 +230,7 @@ Cualquier guerrero que pueda equiparse con un arma a distancia (que tenga acceso
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Pistola de duelo heredada | 16" | 1 | -1 | 2 | 1d6+2 | [Recarga](/docs/battles/weapon-traits-and-templates#recarga) | 30p |
 | Carcaj envenenado y arco | 16" | 1 | - | 1 | 1d6 | [Veneno](/docs/battles/weapon-traits-and-templates#veneno), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 35p |
-| Ballesta de repetición | 20" | 3 | -1 | 1 | 1d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Descarga](/docs/battles/weapon-traits-and-templates#descarga) | 40p |
+| Ballesta de repetición | 20" | 3 | -1 | 1 | 1d3+1 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Salva](/docs/battles/weapon-traits-and-templates#salva) | 40p |
 
 **Recordatorio de rasgos de arma**
 
@@ -238,8 +238,8 @@ Cualquier guerrero que pueda equiparse con un arma a distancia (que tenga acceso
 | :--- | :--- |
 | [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Hasta ser curado o quedar con 1 de Vida |
 | [Recarga](/docs/battles/weapon-traits-and-templates#recarga) | Renuncia a un movimiento o acción para recargar |
-| [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 1 por guerrero. Sin ataque con mano torpe |
-| [Descarga](/docs/battles/weapon-traits-and-templates#descarga) | Múltiples objetivos a 3" o menos |
+| [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 1 por combatiente. Sin ataque con mano torpe |
+| [Salva](/docs/battles/weapon-traits-and-templates#salva) | Múltiples objetivos a 3" o menos |
 
 ---
 
@@ -303,12 +303,12 @@ Cualquier Líder o Campeón puede equiparse con una Alabarda de la Ciudad.
 | Rasgo | Efecto |
 | :--- | :--- |
 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente) | Los impactos críticos causan 1 de daño aunque se salven |
-| [Preparada](/docs/battles/weapon-traits-and-templates#preparada) | Iniciativa contra guerreros que cargan |
+| [Preparada](/docs/battles/weapon-traits-and-templates#preparada) | Iniciativa contra combatientes que cargan |
 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia) | 1 fallo puede parar un impacto |
 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | Puede usarse en mano torpe: 1 ataque |
 | [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Hasta ser curado o quedar con 1 de Vida |
 | [Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta) | Puede equiparse con un objeto empuñado, gana Aparatosa |
-| [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 1 por guerrero. Sin ataque con mano torpe |
+| [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 1 por combatiente. Sin ataque con mano torpe |
 | [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | -1 a las tiradas de ataque |
 | [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | No puede parar ni ser parada |
 
@@ -348,12 +348,12 @@ Por ejemplo, si sacas un 3 y luego un 1 en la tabla «Hojas de los Santos», la 
 | :--- | :--- |
 | [Arcana](/docs/battles/weapon-traits-and-templates#arcana) | Impactos críticos con 5+ |
 | [Contundente](/docs/battles/weapon-traits-and-templates#contundente) | Los impactos críticos causan 1 de daño aunque se salven |
-| [Preparada](/docs/battles/weapon-traits-and-templates#preparada) | Iniciativa contra guerreros que cargan |
+| [Preparada](/docs/battles/weapon-traits-and-templates#preparada) | Iniciativa contra combatientes que cargan |
 | [Guardia](/docs/battles/weapon-traits-and-templates#guardia) | 1 fallo puede parar un impacto |
 | [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural) | No puede parar |
 | [Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe) | Puede usarse en mano torpe: 1 ataque |
 | [Veneno](/docs/battles/weapon-traits-and-templates#veneno) | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Hasta ser curado o quedar con 1 de Vida |
-| [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 1 por guerrero. Sin ataque con mano torpe |
+| [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 1 por combatiente. Sin ataque con mano torpe |
 | [Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa) | -1 a las tiradas de ataque |
 | [Envolvente](/docs/battles/weapon-traits-and-templates#envolvente) | No puede parar ni ser parada |
 
@@ -365,8 +365,8 @@ Por ejemplo, si sacas un 3 y luego un 1 en la tabla «Hojas de los Santos», la 
 | 2 | La Argentada (Azogue) | Aumenta el valor de Ataques a 4. | Castigadora | Tiene el rasgo de arma Contundente. |
 | 3 | La Argéntea | Mejora en 1 el valor de Penetración. | Gran Hoja | - Tiene los rasgos de arma A dos manos y Aparatosa.<br/>- Aumenta en 1 los valores de Daño y Daño crítico. |
 | 4 | La Justa | Aumenta en 1 el valor de Daño crítico. | del Exorcismo | **Regla especial:** Exorcismo: Puedes repetir las tiradas de ataque de 1 natural en ataques cuyo objetivo sea un No muerto. |
-| 5 | La Piadosa | **Regla especial:** Piadosa: Un guerrero no puede quedar envenenado mientras esté equipado con esta arma. | Azote de Demonios | **Regla especial:** Azote de Demonios: Puedes repetir las tiradas de ataque de 1 natural en ataques cuyo objetivo sea un Demonio. |
-| 6 | La Bendita por los Santos | **Regla especial:** Bendita por los Santos: Cada vez que un guerrero equipado con esta arma se active, puede curar 1 de Vida. | del Mártir | **Regla especial:** Mártir: Si un guerrero equipado con esta arma es abatido durante una acción de ataque cuerpo a cuerpo, no es abatido hasta que termine la acción y puede seguir realizando ataques y paradas. |
+| 5 | La Piadosa | **Regla especial:** Piadosa: Un combatiente no puede quedar envenenado mientras esté equipado con esta arma. | Azote de Demonios | **Regla especial:** Azote de Demonios: Puedes repetir las tiradas de ataque de 1 natural en ataques cuyo objetivo sea un Demonio. |
+| 6 | La Bendita por los Santos | **Regla especial:** Bendita por los Santos: Cada vez que un combatiente equipado con esta arma se active, puede curar 1 de Vida. | del Mártir | **Regla especial:** Mártir: Si un combatiente equipado con esta arma es abatido durante una acción de ataque cuerpo a cuerpo, no es abatido hasta que termine la acción y puede seguir realizando ataques y paradas. |
 
 #### Hojas de la Ruina
 
@@ -375,6 +375,6 @@ Por ejemplo, si sacas un 3 y luego un 1 en la tabla «Hojas de los Santos», la 
 | 1 | La Espectral | Tiene el rasgo de arma Envolvente. | Maza | Tiene el rasgo de arma Contundente. |
 | 2 | La Maldita | Tiene el rasgo de arma Veneno. | Segadora | Aumenta el valor de Ataques a 4. |
 | 3 | La Impía | Mejora en 1 el valor de Penetración. | Gran Hoja | - Tiene los rasgos de arma A dos manos y Aparatosa.<br/>- Aumenta en 1 los valores de Daño y Daño crítico. |
-| 4 | La Frenética | **Regla especial:** Frenética: Suma 3 a las tiradas de carga de los guerreros equipados con esta arma. | Blasfemia | Aumenta en 1 el valor de Daño crítico. |
-| 5 | La Velada | **Regla especial:** Velada: Resta 1 a las tiradas de ataque cuerpo a cuerpo cuyo objetivo sea un guerrero equipado con esta arma. | Matabrujas | **Regla especial:** Matabrujas: Puedes repetir las tiradas de ataque de 1 natural en ataques cuyo objetivo sea un Hechicero o Sacerdote. |
-| 6 | La Forjada en Plaga | **Regla especial:** Forjada en Plaga: Al realizar [tiradas de heridas](/docs/campaigns/aftermath-sequence#paso-dos---determinar-heridas) para un guerrero abatido con esta arma, gana 1 nivel de Putrefacción Negra además de la tirada de heridas. | Bebedora de Almas | **Regla especial:** Bebedora de Almas: Cada vez que un ataque realizado con esta arma logre un impacto crítico, el guerrero equipado con esta arma cura 1 de Vida. |
+| 4 | La Frenética | **Regla especial:** Frenética: Suma 3 a las tiradas de carga de los combatientes equipados con esta arma. | Blasfemia | Aumenta en 1 el valor de Daño crítico. |
+| 5 | La Velada | **Regla especial:** Velada: Resta 1 a las tiradas de ataque cuerpo a cuerpo cuyo objetivo sea un combatiente equipado con esta arma. | Matabrujas | **Regla especial:** Matabrujas: Puedes repetir las tiradas de ataque de 1 natural en ataques cuyo objetivo sea un Hechicero o Sacerdote. |
+| 6 | La Forjada en Plaga | **Regla especial:** Forjada en Plaga: Al realizar [tiradas de lesiones](/docs/campaigns/aftermath-sequence#paso-dos---determinar-lesiones) para un combatiente abatido con esta arma, gana 1 nivel de Putrefacción Negra además de la tirada de lesiones. | Bebedora de Almas | **Regla especial:** Bebedora de Almas: Cada vez que un ataque realizado con esta arma logre un impacto crítico, el combatiente equipado con esta arma cura 1 de Vida. |

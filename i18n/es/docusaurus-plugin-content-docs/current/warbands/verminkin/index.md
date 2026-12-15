@@ -17,17 +17,17 @@ Esta sección incluye todas las reglas para reclutar una banda de las Alimañas:
 - Orígenes
 - Bastiones
 - Mejoras de bastión
-- Lista de guerreros de las Alimañas
+- Lista de combatientes de las Alimañas
 - La Armería de las Alimañas
 - Saberes mágicos de las Alimañas
 - Habilidades de las Alimañas
-- Pergaminos de guerrero de las Alimañas
+- Pergaminos de combatiente de las Alimañas
 
 ---
 
 ## Orígenes
 
-Antes de contratar a ningún guerrero, elige un origen para tu banda y anótalo en tu [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-guerrero-imprimibles). Cada origen conlleva diferentes reglas especiales y restricciones. Puedes encontrar los bastiones más abajo.
+Antes de contratar a ningún combatiente, elige un origen para tu banda y anótalo en tu [lista de banda](/docs/reference#lista-de-banda-y-tarjetas-de-combatiente-imprimibles). Cada origen conlleva diferentes reglas especiales y restricciones. Puedes encontrar los bastiones más abajo.
 
 ### Acólitos de la Plaga
 
@@ -72,7 +72,7 @@ Este lugar antaño sagrado tiene ahora las paredes ennegrecidas por el moho y go
 **Reglas especiales**
 
 - **Plegarias de Plaga:** En cada batalla, antes de determinar los hechizos preparados, puedes elegir 1 Sacerdote amigo de tu banda. En lugar de determinar aleatoriamente el hechizo que tiene preparado de un Saber mágico, puedes elegirlo.
-- **Vector de Plaga:** En cada batalla, cuando un guerrero amigo gana un nivel de Putrefacción Negra, obtiene 5 de experiencia adicional.
+- **Vector de Plaga:** En cada batalla, cuando un combatiente amigo gana un nivel de Putrefacción Negra, obtiene 5 de experiencia adicional.
 
 ### Atalaya Oculta
 
@@ -80,7 +80,7 @@ Situada cerca del antiguo distrito del mercado de la Ciudad, esta torre en ruina
 
 **Reglas especiales**
 
-- **Correr por los tejados:** Cada vez que un guerrero amigo obtenga el resultado «Flanquear» en la tabla de refuerzos, puedes desplegar al guerrero en cualquier lugar del campo de batalla que esté a 3" o más verticalmente por encima del suelo del campo de batalla y a más de 6" de todos los guerreros enemigos.
+- **Correr por los tejados:** Cada vez que un combatiente amigo obtenga el resultado «Flanquear» en la tabla de refuerzos, puedes desplegar al combatiente en cualquier lugar del campo de batalla que esté a 3" o más verticalmente por encima del suelo del campo de batalla y a más de 6" de todos los combatientes enemigos.
 
 ### Taller Destartalado
 
@@ -88,18 +88,18 @@ Surgiendo de una sima en las calles de la ciudad, esta choza improvisada de plat
 
 **Reglas especiales**
 
-- **Chatarreros locos:** Antes de que comience cada batalla, puedes elegir 1 Vidente de la Chispa amigo. Ese guerrero comienza la batalla con 3 puntos de ingeniería en lugar de d3.
-- **Remendarlos:** Al hacer una tirada de herida para un Artefacto amigo, puedes tirar dos veces y elegir cualquiera de los resultados.
+- **Chatarreros locos:** Antes de que comience cada batalla, puedes elegir 1 Vidente de la Chispa amigo. Ese combatiente comienza la batalla con 3 puntos de ingeniería en lugar de d3.
+- **Remendarlos:** Al hacer una tirada de lesión para un Artefacto amigo, puedes tirar dos veces y elegir cualquiera de los resultados.
 
 ### Madriguera Fortificada
 
-Cada noche, los guerreros de la madriguera fortificada se reúnen para ver a sus congéneres luchar en los pozos de combate. El Señor de la Guerra Colmillo de Hierro fomenta tales contiendas, pues cada rival muerto es una hoja menos apuntando a su espalda.
+Cada noche, los combatientes de la madriguera fortificada se reúnen para ver a sus congéneres luchar en los pozos de combate. El Señor de la Guerra Colmillo de Hierro fomenta tales contiendas, pues cada rival muerto es una hoja menos apuntando a su espalda.
 
 **Reglas especiales**
 
-- **Pozos de combate:** En el paso 6 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), puedes elegir 2 guerreros amigos Campeones o Secuaces que no hayan sido abatidos en la batalla para luchar en los pozos. Resuelve el combate del siguiente modo:
+- **Pozos de combate:** En el paso 6 de la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), puedes elegir 2 combatientes amigos Campeones o Secuaces que no hayan sido abatidos en la batalla para luchar en los pozos. Resuelve el combate del siguiente modo:
 
-  Elige 1 de los guerreros para controlarlo tú y deja que tu oponente controle al otro. Los 2 guerreros se colocan trabados en combate cuerpo a cuerpo. Haced una tirada enfrentada y empezad a alternar [acciones de ataque cuerpo a cuerpo](/docs/battles/combat-and-actions#acción-de-ataque-cuerpo-a-cuerpo) comenzando por el ganador. Los guerreros no pueden realizar ninguna otra acción (incluidas acciones adicionales) ni movimiento. Alternad acciones de ataque cuerpo a cuerpo hasta que 1 guerrero sea abatido. Ese guerrero sufre una herida de la forma habitual. El otro guerrero es el vencedor y gana 10 de experiencia adicional.
+  Elige 1 de los combatientes para controlarlo tú y deja que tu oponente controle al otro. Los 2 combatientes se colocan trabados en combate cuerpo a cuerpo. Haced una tirada enfrentada y empezad a alternar [acciones de ataque cuerpo a cuerpo](/docs/battles/combat-and-actions#acción-de-ataque-cuerpo-a-cuerpo) comenzando por el ganador. Los combatientes no pueden realizar ninguna otra acción (incluidas acciones adicionales) ni movimiento. Alternad acciones de ataque cuerpo a cuerpo hasta que 1 combatiente sea abatido. Ese combatiente sufre una lesión de la forma habitual. El otro combatiente es el vencedor y gana 10 de experiencia adicional.
 
 ---
 
@@ -129,9 +129,9 @@ Construyes una segunda guarida de brujo que te permite traer a otro a tu dominio
 
 Un Vidente de la Chispa trastornado, conocido por realizar extraños experimentos con Ratas Mutantes, es capturado por tu banda. Suplica clemencia y promete «mejorar» a tus propias criaturas, siempre que se le suministren los materiales necesarios...
 
-- **Coser y empalmar:** Cada vez que un guerrero amigo que no sea Bestia resulte «muerto» en la secuencia posterior a la batalla, puedes elegir 1 de las siguientes opciones:
-  - **Órganos de repuesto:** En el paso 2 de la misma secuencia posterior a la batalla, al hacer una tirada de herida para una Rata Mutante amiga, tira dos veces y elige cualquiera de los resultados.
-  - **Miembros cosidos:** En el paso 6 de la misma secuencia posterior a la batalla, elige una Rata Mutante amiga y elimina una herida de ella (temporal o permanente).
+- **Coser y empalmar:** Cada vez que un combatiente amigo que no sea Bestia resulte «muerto» en la secuencia posterior a la batalla, puedes elegir 1 de las siguientes opciones:
+  - **Órganos de repuesto:** En el paso 2 de la misma secuencia posterior a la batalla, al hacer una tirada de lesión para una Rata Mutante amiga, tira dos veces y elige cualquiera de los resultados.
+  - **Miembros cosidos:** En el paso 6 de la misma secuencia posterior a la batalla, elige una Rata Mutante amiga y elimina una lesión de ella (temporal o permanente).
   - **Cerebros empalmados:** En el paso 3 de la misma secuencia posterior a la batalla, elige una Rata Mutante amiga; gana 5 de experiencia adicional.
 
 ### Pasarelas de Tejados
@@ -142,18 +142,18 @@ Tus Alimañas construyen una red de vigas de madera, puentes de cuerda y barras 
 
 ### Armero de chatarrería
 
-Una montaña de chatarra y metal viejo se apila junto a tu bastión. Pones a tus alimañas a trabajar forjando armaduras para que tus guerreros las vistan en batalla.
+Una montaña de chatarra y metal viejo se apila junto a tu bastión. Pones a tus alimañas a trabajar forjando armaduras para que tus combatientes las vistan en batalla.
 
 - **Alimañas acorazadas:** Hasta 3 Secuaces de tu banda pueden equiparse con armadura de Coraza.
   Además, lleva un registro de armero en tu lista de banda. En el paso 6 de la secuencia posterior a la batalla, tira un dado y súmalo al registro. Luego, si el registro es de 5 o más, puedes añadir una Coraza a tu alijo y reiniciar el registro a cero.
 
 ---
 
-## Lista de guerreros de las Alimañas
+## Lista de combatientes de las Alimañas
 
 ### Líderes (1)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
 | Sacerdote de la Viruela | 170p |
 | Asesino Colmillo Nocturno | 140p |
@@ -162,7 +162,7 @@ Una montaña de chatarra y metal viejo se apila junto a tu bastión. Pones a tus
 
 ### Campeones (0-3)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
 | 0-1 Brujo Alimaña | 125p |
 | 0-1 Aprendiz de Sacerdote de la Viruela | 125p |
@@ -172,20 +172,20 @@ Una montaña de chatarra y metal viejo se apila junto a tu bastión. Pones a tus
 
 ### Secuaces (5+)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
-| Guerrero Alimaña | 40p |
+| Combatiente Alimaña | 40p |
 
 ### Brutos (0-2)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
 | Rata Mutante | 105p |
 | 0-1 Artefacto Rodante | 150p |
 
 ### Bestias (0-3)
 
-| Guerrero | Coste |
+| Combatiente | Coste |
 | :--- | :---: |
 | Rata Gigante | 20p |
 
@@ -193,7 +193,7 @@ Una montaña de chatarra y metal viejo se apila junto a tu bastión. Pones a tus
 
 ## Nombres de las Alimañas
 
-Puedes usar la tabla siguiente para generar rápidamente un nombre para un guerrero Alimaña:
+Puedes usar la tabla siguiente para generar rápidamente un nombre para un combatiente Alimaña:
 
 | d66 | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |

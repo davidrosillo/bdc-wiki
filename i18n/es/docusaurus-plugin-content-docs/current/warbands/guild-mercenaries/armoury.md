@@ -61,7 +61,7 @@ title: Armería del Gremio
 | Arbalesta | 90p |
 | Lanzallamas | 70p |
 | Bombas incendiarias | 34p |
-| Rifle de descargas | 75p |
+| Rifle de salvas | 75p |
 
 **Objetos:**
 
@@ -226,12 +226,12 @@ Consulta las reglas completas.
 | --- | --- |
 | **[Arcana](/docs/battles/weapon-traits-and-templates#arcana)** | Impacto crítico con 5+ |
 | **[Contundente](/docs/battles/weapon-traits-and-templates#contundente)** | Los impactos críticos infligen 1 de daño aunque se salven |
-| **[Preparada](/docs/battles/weapon-traits-and-templates#preparada)** | Iniciativa contra guerreros que cargan |
+| **[Preparada](/docs/battles/weapon-traits-and-templates#preparada)** | Iniciativa contra combatientes que cargan |
 | **[Guardia](/docs/battles/weapon-traits-and-templates#guardia)** | 1 fallo puede parar un impacto |
 | **[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
 | **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
 | **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana Aparatosa |
-| **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque en mano torpe |
+| **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por combatiente. Sin ataque en mano torpe |
 | **[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)** | -1 a las tiradas de ataque |
 | **[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)** | No puede parar ni ser parada |
 
@@ -257,7 +257,7 @@ Consulta las reglas completas.
 | Pistola de ogro | 16" | 1 | -1 | 3 | d6+2 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), [Recarga](/docs/battles/weapon-traits-and-templates#recarga) | 30p |
 | Pistola de repetición | 12" | 1 | -1 | 2 | d6+1 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento) | 30p |
 | Arco corto | 16" | 1 | - | 1 | d6 | [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos) | 16p |
-| Rifle de descargas | 16" | 3 | -1 | 2 | d6+1 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), Rara 0-1, [Recarga](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Descarga](/docs/battles/weapon-traits-and-templates#descarga) | 75p |
+| Rifle de salvas | 16" | 3 | -1 | 2 | d6+1 | [Encasquillamiento](/docs/battles/weapon-traits-and-templates#encasquillamiento), Rara 0-1, [Recarga](/docs/battles/weapon-traits-and-templates#recarga), [A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos), [Salva](/docs/battles/weapon-traits-and-templates#salva) | 75p |
 
 ### Recordatorio de rasgos de armas a distancia
 
@@ -272,9 +272,9 @@ Consulta las reglas completas.
 | **Un solo uso** | 1 ataque por batalla |
 | **Rara** | Limitada al número indicado |
 | **[Recarga](/docs/battles/weapon-traits-and-templates#recarga)** | Renuncia a un Movimiento o Acción para recargar |
-| **Terror** | Los guerreros no trabados superan un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o se dispersan d6" |
-| **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque en mano torpe |
-| **[Descarga](/docs/battles/weapon-traits-and-templates#descarga)** | Múltiples objetivos en un radio de 3" |
+| **Terror** | Los combatientes no trabados superan un [chequeo de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) o se dispersan d6" |
+| **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por combatiente. Sin ataque en mano torpe |
+| **[Salva](/docs/battles/weapon-traits-and-templates#salva)** | Múltiples objetivos en un radio de 3" |
 
 ---
 
@@ -288,12 +288,12 @@ Consulta las reglas completas.
 #### Placas completas
 *Valor de Armadura 4+, 40 monedas de plata*
 
-Los guerreros equipados con esta armadura no pueden equiparse con armas a distancia a dos manos, a excepción de un Par de pistolas.
+Los combatientes equipados con esta armadura no pueden equiparse con armas a distancia a dos manos, a excepción de un Par de pistolas.
 
 #### Túnica protegida
 *Valor de Armadura 6+, 10 monedas de plata*
 
-Tira un dado cada vez que un guerrero equipado con esta armadura sea objetivo de un hechizo lanzado por un guerrero enemigo. Con un 4+, el hechizo no tiene efecto sobre este guerrero.
+Tira un dado cada vez que un combatiente equipado con esta armadura sea objetivo de un hechizo lanzado por un combatiente enemigo. Con un 4+, el hechizo no tiene efecto sobre este combatiente.
 
 #### Armadura de ogro
 *Valor de Armadura 5+, 30 monedas de plata*
@@ -305,9 +305,9 @@ Tira un dado cada vez que un guerrero equipado con esta armadura sea objetivo de
 #### Virote bomba
 *Objeto, Raro 0-1, 25 monedas de plata*
 
-Este objeto requiere que el guerrero esté equipado con una Ballesta.
+Este objeto requiere que el combatiente esté equipado con una Ballesta.
 
-Una vez por batalla, este guerrero puede realizar una acción de Ataque a distancia con la siguiente arma:
+Una vez por batalla, este combatiente puede realizar una acción de Ataque a distancia con la siguiente arma:
 
 | Alcance | Ataques | Penetración | Daño | Daño crítico | Rasgos de arma |
 | --- | --- | --- | --- | --- | --- |
@@ -316,19 +316,19 @@ Una vez por batalla, este guerrero puede realizar una acción de Ataque a distan
 #### Garfio de escalada
 *Objeto, Raro: 0-2, 5 monedas de plata*
 
-Este guerrero puede trepar muros altos del mismo modo que si hubiera escaleras.
+Este combatiente puede trepar muros altos del mismo modo que si hubiera escaleras.
 
 #### Grimorio
 *Objeto, Raro: 0-1, 15 monedas de plata*
 
-Una vez por batalla, después de que este guerrero haya realizado una tirada de lanzamiento, puedes repetir la tirada de lanzamiento.
+Una vez por batalla, después de que este combatiente haya realizado una tirada de lanzamiento, puedes repetir la tirada de lanzamiento.
 
 #### Estandarte del Gremio
 *Objeto sostenido, Raro: 0-1, 15 monedas de plata*
 
-Mientras este guerrero esté en el campo de batalla, puedes repetir los [chequeos de huida](/docs/battles#5-chequeo-de-huida).
+Mientras este combatiente esté en el campo de batalla, puedes repetir los [chequeos de huida](/docs/battles#5-chequeo-de-huida).
 
-Puedes repetir los chequeos de Voluntad realizados por guerreros amigos mientras estén a 12" o menos de este guerrero y este sea visible para ellos.
+Puedes repetir los chequeos de Voluntad realizados por combatientes amigos mientras estén a 12" o menos de este combatiente y este sea visible para ellos.
 
 #### Compañero leal
 *Objeto, Raro: 0-1, 20 monedas de plata*
@@ -340,18 +340,18 @@ Cada vez que el portador realice un ataque cuerpo a cuerpo, puede realizar 1 ata
 | -1 | 1 | d3 | [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural) |
 
 :::note Nota del diseñador
-Este objeto está pensado para miniaturas que incluyen otras criaturas, como perros de ataque atados con correa en la misma peana. El Compañero leal no se considera un guerrero independiente para ninguna regla.
+Este objeto está pensado para miniaturas que incluyen otras criaturas, como perros de ataque atados con correa en la misma peana. El Compañero leal no se considera un combatiente independiente para ninguna regla.
 :::
 
 #### Escudo
 *Objeto sostenido, 10 monedas de plata*
 
-Mejora el valor de Armadura de este guerrero en 1, hasta un máximo de 2+ (por ejemplo, 6+ pasa a ser 5+).
+Mejora el valor de Armadura de este combatiente en 1, hasta un máximo de 2+ (por ejemplo, 6+ pasa a ser 5+).
 
 #### Balas de plata
 *Objeto, 20 monedas de plata*
 
-Si el guerrero está equipado con alguna de las siguientes armas a distancia, dichas armas ganan el rasgo de arma Arcana:
+Si el combatiente está equipado con alguna de las siguientes armas a distancia, dichas armas ganan el rasgo de arma Arcana:
 
 - Pistola de pólvora negra
 - Par de pistolas
@@ -361,19 +361,19 @@ Si el guerrero está equipado con alguna de las siguientes armas a distancia, di
 #### Antorcha/Farol
 *Objeto sostenido, 4 monedas de plata*
 
-Empeora en 1 el valor de Armadura de los guerreros enemigos Demonio y No Muerto mientras estén trabados en combate con cualquier guerrero equipado con este objeto.
+Empeora en 1 el valor de Armadura de los combatientes enemigos Demonio y No Muerto mientras estén trabados en combate con cualquier combatiente equipado con este objeto.
 
 #### Estacas de madera
 *Objeto, Raro: 0-1, 5 monedas de plata*
 
-Una vez por batalla, mientras este guerrero esté trabado en combate cuerpo a cuerpo con un guerrero Demonio o No Muerto que esté [malherido](/docs/core-concepts/fighter-scrolls-and-values#malherido), puede usar la siguiente acción adicional:
+Una vez por batalla, mientras este combatiente esté trabado en combate cuerpo a cuerpo con un combatiente Demonio o No Muerto que esté [malherido](/docs/core-concepts/fighter-scrolls-and-values#malherido), puede usar la siguiente acción adicional:
 
-**Clavar la estaca [Acción adicional]:** Elige como objetivo a un guerrero enemigo Demonio o No Muerto con el que este guerrero esté trabado en combate cuerpo a cuerpo y que esté malherido. Tira un dado. Con un 2+, el objetivo es abatido de inmediato. En la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), este guerrero gana 10 de experiencia adicional.
+**Clavar la estaca [Acción adicional]:** Elige como objetivo a un combatiente enemigo Demonio o No Muerto con el que este combatiente esté trabado en combate cuerpo a cuerpo y que esté malherido. Tira un dado. Con un 2+, el objetivo es abatido de inmediato. En la [secuencia posterior a la batalla](/docs/campaigns/aftermath-sequence), este combatiente gana 10 de experiencia adicional.
 
 ---
 
 ### Objetos sostenidos
 
-Algunos objetos tienen la palabra clave Objeto sostenido (p. ej., Escudos). Estos objetos cuentan para el límite de armas cuerpo a cuerpo que un guerrero puede equipar en lugar de contar para el límite de objetos. Además, tienen la siguiente regla:
+Algunos objetos tienen la palabra clave Objeto sostenido (p. ej., Escudos). Estos objetos cuentan para el límite de armas cuerpo a cuerpo que un combatiente puede equipar en lugar de contar para el límite de objetos. Además, tienen la siguiente regla:
 
-**Armas a dos manos y objetos sostenidos:** Un guerrero no puede equiparse con un objeto sostenido y un arma a dos manos, a menos que el arma sea un arma de asta (p. ej., una Lanza y un Escudo).
+**Armas a dos manos y objetos sostenidos:** Un combatiente no puede equiparse con un objeto sostenido y un arma a dos manos, a menos que el arma sea un arma de asta (p. ej., una Lanza y un Escudo).

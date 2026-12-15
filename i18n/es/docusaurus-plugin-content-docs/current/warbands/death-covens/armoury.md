@@ -168,14 +168,14 @@ Consulta las reglas completas en las Reglas básicas.
 | :--- | :--- |
 | **[Arcana](/docs/battles/weapon-traits-and-templates#arcana)** | Impactos críticos con 5+ |
 | **[Contundente](/docs/battles/weapon-traits-and-templates#contundente)** | Los impactos críticos infligen 1 de daño aunque se salven |
-| **[Preparada](/docs/battles/weapon-traits-and-templates#preparada)** | Iniciativa contra guerreros que cargan |
+| **[Preparada](/docs/battles/weapon-traits-and-templates#preparada)** | Iniciativa contra combatientes que cargan |
 | **[Guardia](/docs/battles/weapon-traits-and-templates#guardia)** | 1 fallo puede parar un impacto |
 | **[Pesada](/docs/battles/weapon-traits-and-templates#pesada)** | Mover o Atacar |
 | **[Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural)** | No puede parar |
 | **[Mano torpe](/docs/battles/weapon-traits-and-templates#mano-torpe)** | Puede usarse en mano torpe: 1 ataque |
 | **[Veneno](/docs/battles/weapon-traits-and-templates#veneno)** | Los impactos críticos envenenan. Sufre 1 de daño al activarse. Termina al curarse o quedar con 1 de vida |
 | **[Arma de asta](/docs/battles/weapon-traits-and-templates#arma-de-asta)** | Puede equiparse con un Objeto sostenido, gana Aparatosa |
-| **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por guerrero. Sin ataque en mano torpe |
+| **[A dos manos](/docs/battles/weapon-traits-and-templates#a-dos-manos)** | 1 por combatiente. Sin ataque en mano torpe |
 | **[Aparatosa](/docs/battles/weapon-traits-and-templates#aparatosa)** | -1 a las tiradas de ataque |
 | **[Envolvente](/docs/battles/weapon-traits-and-templates#envolvente)** | No puede parar ni ser parada |
 
@@ -189,52 +189,52 @@ Consulta las reglas completas en las Reglas básicas.
 
 **Placas completas** — *Valor de Armadura 4+, 40 monedas de plata*
 
-Los guerreros equipados con esta armadura no pueden equiparse con armas a distancia a dos manos, a excepción de un Par de pistolas.
+Los combatientes equipados con esta armadura no pueden equiparse con armas a distancia a dos manos, a excepción de un Par de pistolas.
 
 **Túnica protegida** — *Valor de Armadura 6+, 10 monedas de plata*
 
-Tira un dado cada vez que un guerrero equipado con esta armadura sea objetivo de un hechizo lanzado por un guerrero enemigo. Con un 4+, el hechizo no tiene efecto sobre este guerrero.
+Tira un dado cada vez que un combatiente equipado con esta armadura sea objetivo de un hechizo lanzado por un combatiente enemigo. Con un 4+, el hechizo no tiene efecto sobre este combatiente.
 
 ### Objetos
 
 **Estandarte Antiguo** — *Objeto sostenido, Raro: 0-1, 15 monedas de plata*
 
-Mientras este guerrero esté en el campo de batalla, puedes repetir las tiradas de huida.
+Mientras este combatiente esté en el campo de batalla, puedes repetir las tiradas de huida.
 
-Puedes repetir los [chequeos de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) realizados por guerreros aliados mientras estén a 12" o menos de este guerrero y este guerrero sea visible para ellos.
+Puedes repetir los [chequeos de Voluntad](/docs/core-concepts/fighter-scrolls-and-values#voluntad) realizados por combatientes aliados mientras estén a 12" o menos de este combatiente y este combatiente sea visible para ellos.
 
 **Compañero Bestial** — *Objeto, Raro: 0-1, 30 monedas de plata*
 
-Cada vez que este guerrero realice un ataque cuerpo a cuerpo, puede hacer 1 ataque adicional con la siguiente arma:
+Cada vez que este combatiente realice un ataque cuerpo a cuerpo, puede hacer 1 ataque adicional con la siguiente arma:
 
 | Penetración | Daño | Daño crítico | Rasgos de arma |
 | :---: | :---: | :---: | :--- |
 | -1 | 2 | d3+1 | [Arma natural](/docs/battles/weapon-traits-and-templates#arma-natural) |
 
 :::note Nota del diseñador
-Este objeto está pensado para miniaturas que incluyen otras criaturas, como lobos terribles, en la misma peana. El Compañero Bestial no se considera un guerrero independiente para ninguna regla.
+Este objeto está pensado para miniaturas que incluyen otras criaturas, como lobos terribles, en la misma peana. El Compañero Bestial no se considera un combatiente independiente para ninguna regla.
 :::
 
 **Grimorio** — *Objeto, Raro: 0-1, 15 monedas de plata*
 
-Una vez por batalla, después de que este guerrero haya realizado una tirada de lanzamiento, puedes repetir la tirada de lanzamiento.
+Una vez por batalla, después de que este combatiente haya realizado una tirada de lanzamiento, puedes repetir la tirada de lanzamiento.
 
 **Guardián Espiritual** — *Objeto, Raro: 0-1, 45 monedas de plata*
 
-Una vez por batalla, este guerrero puede usar la siguiente acción adicional:
+Una vez por batalla, este combatiente puede usar la siguiente acción adicional:
 
-- **Invocar Protección Etérea [Acción adicional]:** Hasta el final de la ronda, ignora el valor de Penetración de los ataques que tengan como objetivo a este guerrero, a menos que el arma tenga el rasgo de arma Arcana. Además, cada vez que supere una [tirada de armadura](/docs/battles/combat-and-actions#1-realizar-una-tirada-de-armadura) contra un ataque cuerpo a cuerpo, el guerrero atacante sufre 1 de daño.
+- **Invocar Protección Etérea [Acción adicional]:** Hasta el final de la ronda, ignora el valor de Penetración de los ataques que tengan como objetivo a este combatiente, a menos que el arma tenga el rasgo de arma Arcana. Además, cada vez que supere una [tirada de armadura](/docs/battles/combat-and-actions#1-realizar-una-tirada-de-armadura) contra un ataque cuerpo a cuerpo, el combatiente atacante sufre 1 de daño.
 
 :::note Nota del diseñador
-Este objeto está pensado para miniaturas que incluyen otras criaturas, como espíritus y fantasmas, en la misma peana. El Guardián Espiritual no se considera un guerrero independiente para ninguna regla.
+Este objeto está pensado para miniaturas que incluyen otras criaturas, como espíritus y fantasmas, en la misma peana. El Guardián Espiritual no se considera un combatiente independiente para ninguna regla.
 :::
 
 **Escudo** — *Objeto sostenido, 10 monedas de plata*
 
-Mejora el valor de Armadura de este guerrero en 1, hasta un máximo de 2+. (Por ejemplo, 6+ pasa a ser 5+).
+Mejora el valor de Armadura de este combatiente en 1, hasta un máximo de 2+. (Por ejemplo, 6+ pasa a ser 5+).
 
 **Familiar Alado** — *Objeto, Raro: 0-1, 12 monedas de plata*
 
-Una vez por batalla, este guerrero puede usar la siguiente acción adicional:
+Una vez por batalla, este combatiente puede usar la siguiente acción adicional:
 
-- **Hostigar [Acción adicional]:** Elige a un guerrero enemigo visible a 24" o menos. Hasta el final de la ronda, ese guerrero enemigo está hostigado. Mientras un guerrero esté hostigado, cada vez que realice un Movimiento o una Acción debe superar un chequeo de Voluntad o perderá ese Movimiento o Acción.
+- **Hostigar [Acción adicional]:** Elige a un combatiente enemigo visible a 24" o menos. Hasta el final de la ronda, ese combatiente enemigo está hostigado. Mientras un combatiente esté hostigado, cada vez que realice un Movimiento o una Acción debe superar un chequeo de Voluntad o perderá ese Movimiento o Acción.
